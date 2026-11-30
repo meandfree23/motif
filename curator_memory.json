@@ -1,6 +1,6 @@
 {
   "schema": "motif-curator-memory/v1",
-  "updatedAt": "2026-11-27T00:46:32+09:00",
+  "updatedAt": "2026-11-30T09:38:13+09:00",
   "mission": "한 페스티벌의 목록이 아니라 세계의 미디어아트를 읽고, 작업 사이의 흐름(Signals)과 연출자가 가져갈 도구(Toolkit)를 축적하는 저널.",
   "editorial_rules": [
     "모든 item은 insight(mechanism/whyNow/directorPoint/critique), tags(sense/tech/theme/scale), origin(artistBase/region/venue)을 가진다. 어휘는 SPEC 고정 목록만.",
@@ -318,6 +318,14 @@
     {
       "date": "2026-11-27",
       "note": "기존96호·537개 보존. 특정 작품6개·Focus4단락2출처. 2026신작1·현재/올해 재소개5·아카이브0, 확인3권역과 전시지역미상1을 구분. 제작연도·판본·사진/스크린샷/영화스틸·협업 크레딧 수동 대조."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "11월28~30일 누락을 원본/라이브로 확인하고 30일 실제 조사한 서로 다른18작품·Focus3개로 보충. 과거97호543개 보존. 신작6·올해재소개12·아카이브0. 미확인 제작연도는 공개표기. 렌더링/실물설치/영화스틸/스크린샷 구분, 기관 설명과 제작자 직접 기록의 역할 구분."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "11월29일 일요일 Signals/Toolkit 미실행분을 30일 보완. 11월23–29일만 검토하여 기존7신호 보존·근거3개 추가·새신호0. Toolkit기존94카드 보존·3카드 추가. 검토예정일과 실제완료일을 분리."
     }
   ],
   "source_notes": [
@@ -512,6 +520,10 @@
     {
       "date": "2026-11-27",
       "note": "Ex Nihilo (Cosmos)는 Art Blocks·Feral File의 2026-03-10 공동 공개·256출력·키조작 명세와 인터뷰를 대조, 공식 #0 소프트웨어 프리뷰 사용. 같은 전시의 플로터 드로잉/표지·작가 초상/다른 작가 도해를 이미지로 쓰지 않음; 지역미상은 작가LA거주지와 분리. Double2024 작가원장·SDU의ZKM2026수록과CodyLukas공식사진 대조, 압력/센서/AI/감정인식 추정없음. Whitney2026가이드의Frank2025/Apartment2020을 현재 재소개로 구분, 데이터주간갱신의 실제현황을 독립검증했다고 주장안함. Zero One은 작가의2018-06제작·Processing/Premiere·MikeGao협업을복원하고 FILE2026 비상호작용 상영과분리. Richter/Belz는2019–2024판본·공식영화스틸·Saunders음악/Blaauw트럼펫/Schottke음향/Heinen편집역할확인, 현재전시의라이브연주추정없음. DIATOMA/PSXHE는 여전히 공식세부원리 근거부족으로보류. Aside세션종료후공식검색/원문다운로드로조사; Substack403·REAS NFT429는우회하지않고ArtBlocks/FeralFile본문근거사용."
+    },
+    {
+      "date": "2026-11-30",
+      "note": "Unfold X의 매체·재료·제작연도와 작가 직접 자료 대조. 고휘Largo 단채널영상과 라이브센서운영을 구별, 과공명/행위하는물질의 계획렌더링을 현장사진으로 주장하지 않음. 읊는기계의 실제콘솔사진·김병주협업과 에이전트명령/타임라인 기록 확인. FILE 행사2026은 제작연도가 아니며 6개 해당자료 제작연도미확인; Looney의짧은설명에서 센서/기상데이터추정하지않음. Discrete Cosine Transform의Columbina캡션불일치후보 제외. Electric Sheep Blue/Red를 분리계수하지않음. Exoskeleton은 작가공식브라우저원문에서공압6다리/팔제어및제작협업확인;HTTP406일반다운로드거절우회없이정상브라우저로읽음. Segall은작가메타설명의7:48·카메라SteveRomano·사운드IddoAharony와ZKM스틸대조. Tate의추가쿠키설정변경은자동승인차단되어수행하지않고 충분한원문/이미지를확보한SpencerChang별도작품으로교체. WAVE는11월8일기발행작품으로확인되어제외하고LiquidCrystal2023의현재재전시원장·실제스크린샷을대조해교체. Whitney원래공개기간과현재artport재전시분리."
     }
   ],
   "dedup_policy": {

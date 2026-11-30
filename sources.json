@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-30",
   "rule": "하루 한 출처(도메인) 최대 2개, 한 이슈에 최소 3개 권역, 30일 기준 한 권역 50% 이하",
   "sources": [
     {
@@ -596,6 +596,20 @@
       "region": "글로벌",
       "place": "작가 기록 / 전시지역은 항목별 확인",
       "type": "작가 아카이브"
+    },
+    {
+      "name": "Unfold X / 서울문화재단",
+      "url": "https://unfoldx.org/",
+      "region": "동아시아",
+      "place": "서울, 한국",
+      "type": "페스티벌"
+    },
+    {
+      "name": "OH Myungseok — artist record",
+      "url": "https://hearenzo.github.io/",
+      "region": "동아시아",
+      "place": "서울 전시·작가 작업 원장",
+      "type": "작가"
     }
   ]
 }

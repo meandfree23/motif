@@ -1,0 +1,657 @@
+{
+  "date": "2026-11-30",
+  "dates": [
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+  ],
+  "researchedAt": "2026-11-30T09:40:07+09:00",
+  "backfilledDates": [
+    "2026-11-28",
+    "2026-11-29"
+  ],
+  "baseCommit": "5f49378e8f72b7b92c2dc343998057b3cdccbfd4",
+  "previousIssuesPreserved": 97,
+  "previousItemsPreserved": 543,
+  "missionAndPoliciesPreserved": true,
+  "manualIdentityAndImageReview": true,
+  "newWorks": 6,
+  "reintroductions": 12,
+  "archives": 0,
+  "unknownWorkYears": 7,
+  "imageReview": {
+    "count": 18,
+    "renders": [
+      "2026-11-28-01",
+      "2026-11-29-01"
+    ],
+    "officialPreviewWithUnconfirmedCaptureContext": [
+      "2026-11-30-02"
+    ],
+    "filmDetail": "2026-11-29-02",
+    "newPhysicalConsolePhoto": "2026-11-30-01",
+    "artworkNotLogoBannerPortrait": true,
+    "noCropsOrColorChanges": true
+  },
+  "sourceRoles": "Focus28/29 작품표기와 관람안내는 동일기관의 서로 다른 역할. Focus30 기관 설명과 작가직접제작기록 대조. 스키마통과를 사실/사진검증과 동일시하지 않음.",
+  "excludedCandidates": [
+    {
+      "name": "WAVE",
+      "reason": "11월8일 기발행작품 중복. Liquid Crystal로 교체."
+    },
+    {
+      "name": "Discrete Cosine Transform",
+      "reason": "공식캡션이 Columbina로 남아 있어 사진/제목 일치판정 보류."
+    },
+    {
+      "name": "Columbina",
+      "reason": "구체적 작동설명 보강 부족."
+    },
+    {
+      "name": "Derek Jarman Blue",
+      "reason": "본문 추가 확인을 확정하지 못해 보류. 충분한 공식본문/이미지의 Spencer Chang 별도 작품으로 교체."
+    }
+  ],
+  "warnings": {
+    "sameCreator": [
+      {
+        "date": "2026-11-29",
+        "count": 1
+      },
+      {
+        "date": "2026-11-30",
+        "count": 1
+      }
+    ],
+    "reason": "mole^3의 다른 원제·원문URL·이미지·변환규칙을 대조했다. Changes는 네상태 누적흔적, Reincarnation은 동일정점수의형태변환; Atomic-Color Automatism과 구분. 경고회피용크레딧변경없음."
+  },
+  "items": [
+    {
+      "id": "2026-11-30-01",
+      "title": "The Reciting Machine",
+      "researchMeta": {
+        "kind": "new-work",
+        "workYear": 2026,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "The Reciting Machine",
+        "identityRationale": "서울역 뉴스·문화영화의 나레이션을 세 AI 에이전트가 자르고 붙이며 연주하는 사운드 설치다. 장소의 부재와 기록된 목소리의 권위를 하나의 공유 악기 안에서 다룬다. 세 에이전트는 아카이브의 출처, 방에서 울리는 소리, 현재 관객이라는 서로 다른 판단 기준으로 하나의 모듈러 신시사이저를 제어한다. 화면에는 명령·문장과 자료의 타임라인이 나타난다.",
+        "evidence": [
+          "https://unfoldx.org/program/%ec%98%a4%eb%aa%85%ec%84%9d/",
+          "https://hearenzo.github.io/works/reciting-machine-2026/",
+          "https://unfoldx.org/visit/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시",
+        "productionCredits": {
+          "systemCoDesignDevelopment": "김병주"
+        }
+      },
+      "imageMeta": {
+        "sourcePage": "https://hearenzo.github.io/works/reciting-machine-2026/",
+        "sourceUrl": "https://hearenzo.github.io/assets/img/works/reciting-machine-2026/installation-console-28.jpg",
+        "kind": "installation",
+        "credit": "오명석 / 공동 시스템 설계·개발 김병주 / 작가 공식 전시 사진",
+        "caption": "작가가 공개한 빨간 콘솔 안 모듈러 신시사이저의 실물 사진. 세 에이전트가 공유하는 악기의 케이블·버튼·표시부가 보인다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "빨간 콘솔 안 모듈러 신시사이저의 검은 패치 케이블과 파란 버튼·주황 표시부"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-30-02",
+      "title": "LIMBO: Stasis",
+      "researchMeta": {
+        "kind": "new-work",
+        "workYear": 2026,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "LIMBO: Stasis",
+        "identityRationale": "약 70개의 전자종이 모듈로 이루어진 세 시리즈가 물질인 동시에 이미지인 표면의 상태를 드러낸다. 화면의 변화는 입자의 재배열이라는 물리적 사건이기도 하다. 서로 다른 순간은 한 장면으로 합쳐지지 않고 표면에 겹쳐 머물거나 사라진다. 네트워크와 케이스·프레임을 포함한 구조가 정보와 물질의 질서를 함께 구성한다.",
+        "evidence": [
+          "https://unfoldx.org/program/%eb%af%bc%ea%b2%bd%ec%98%a4/",
+          "https://unfoldx.org/visit/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시"
+      },
+      "imageMeta": {
+        "sourcePage": "https://unfoldx.org/program/%eb%af%bc%ea%b2%bd%ec%98%a4/",
+        "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-7-22.jpg",
+        "kind": "artwork",
+        "credit": "민경오(Minkyoungoh) / 공식 작품 자료",
+        "caption": "전자종이 모듈과 프레임을 보여 주는 공식 작품 프리뷰. 촬영·제작 시점이 따로 명시되지 않아 현장 설치 사진으로 주장하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "회색 배경에 여러 전자종이 패널이 격자로 배치된 두 개의 독립 프레임"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-30-03",
+      "title": "The Electric Sheep",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": null,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "The Electric Sheep",
+        "identityRationale": "수학적 언어·오픈소스·스크린세이버와 관객의 선호가 함께 작동하는 장기 소프트웨어 프로젝트다. FILE에서는 특정 작품의 비상호작용 상영으로 재소개됐다. 작가가 만든 수학적 언어로 사람과 알고리즘이 형상을 설계하고 여러 컴퓨터가 스크린세이버로 재생한다. 관객의 반응이 다음 형상을 고르는 과정에 관여한다는 설명이다.",
+        "evidence": [
+          "https://archive.file.org.br/obras-artisticas/the-electric-sheep/",
+          "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료"
+      },
+      "imageMeta": {
+        "sourcePage": "https://archive.file.org.br/obras-artisticas/the-electric-sheep/",
+        "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06153215/file-sao-paulo-2026-scott-draves-the-eletric-sheep-dimensao-randomica.jpg",
+        "kind": "artwork",
+        "credit": "Scott Draves / 공식 작품 자료",
+        "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "파랑·초록·분홍의 점과 곡선이 회전하는 듯한 추상 애니메이션 프리뷰"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-30-04",
+      "title": "Reincarnation",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": null,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Reincarnation",
+        "identityRationale": "같은 수의 정점으로 구성된 형태가 여러 배열로 변형됐다가 원래 상태로 돌아오는 비상호작용 영상이다. 동일성과 변화의 관계를 기하학적 전환으로 읽는다. 정점 수가 유지되는 동안 구성은 점차 바뀌고 결국 출발 상태로 돌아온다. 전환 과정이 지속되면서 구조의 연속성과 외형의 차이를 함께 드러낸다.",
+        "evidence": [
+          "https://archive.file.org.br/obras-artisticas/reincarnation/",
+          "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료"
+      },
+      "imageMeta": {
+        "sourcePage": "https://archive.file.org.br/obras-artisticas/reincarnation/",
+        "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06152640/file-sao-paulo-2026-mole%5E3-reincarnation-dimensao-randomica.jpg",
+        "kind": "artwork",
+        "credit": "mole^3 / 공식 작품 자료",
+        "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "연한 회색 바탕에서 청록과 흰색의 각진 면들이 여러 방향으로 갈라지는 화면"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-30-05",
+      "title": "we were browsing",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": null,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "we were browsing",
+        "identityRationale": "일상의 웹 탐색 데이터를 커서·선·창·문장으로 바꾸는 브라우저 기반 작품이다. 보이지 않는 추적을 눈앞의 자기 초상으로 바꾸는 과정에 주목한다. 사용자 정의 확장 프로그램이 스와이프·스크롤·클릭·드래그를 기록하고 화면의 그림으로 변환한다. 조작의 궤적과 데이터가 시각적 구성이 된다.",
+        "evidence": [
+          "https://ars.electronica.art/negotiatinghumanity/en/view/we-were-browsing-38c38ddb450c816c8424e0a1cb97b39a/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "제작 연도 미확인 / Ars Electronica 2026 재소개·행사 종료"
+      },
+      "imageMeta": {
+        "sourcePage": "https://ars.electronica.art/negotiatinghumanity/en/view/we-were-browsing-38c38ddb450c816c8424e0a1cb97b39a/",
+        "sourceUrl": "https://ars.electronica.art/negotiatinghumanity/files/2026/08/we-were-browsing-a-spencer-chang.jpg",
+        "kind": "artwork",
+        "credit": "Spencer Chang / Courtesy of the artist / Ars Electronica 공식 자료",
+        "caption": "작가가 제공한 작품 화면. 브라우저 커서와 이동 궤적을 보여 주며 작가 초상·행사 로고가 아니다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "흰 바탕에 여러 커서와 빨강·파랑·초록의 선·원형 클릭 자취가 겹친 화면"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-30-06",
+      "title": "A Realistic Day In My Life Living In New York City",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": 2024,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "A Realistic Day In My Life Living In New York City",
+        "identityRationale": "TikTok의 일상 영상에서 시간과 관련된 문장을 추출해 정시에 보여 주는 생성형 웹 작품이다. 진짜 같은 일상을 연출하는 말과 반응의 구조를 읽는다. 특정 시간을 언급한 문장이 큰 글자로 나타나고 원본 영상의 댓글이 뒤따른다. 작가는 영상의 시각 요소를 덜어 내고 문장의 시간표와 관객의 응답을 전면에 놓는다.",
+        "evidence": [
+          "https://whitney.org/exhibitions/maya-man",
+          "https://whitney.org/guides/147"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2024 / artport 2026 현재 재전시"
+      },
+      "imageMeta": {
+        "sourcePage": "https://whitney.org/exhibitions/maya-man",
+        "sourceUrl": "https://whitneymedia.org/assets/image/831496/large_ARealisticDayInMyLifeLivingInNewYorkCity_FinalScreenshot_MayaMan.png",
+        "kind": "artwork",
+        "credit": "Maya Man / 공식 작품 자료",
+        "caption": "Whitney가 2024년 오전7시 장면으로 제공한 공식 스크린샷. 오늘 실시간 게시물이나 현재 정시 작품의 캡처가 아니다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "Whitney 페이지 위에 오전7시 필라테스와 출근을 이야기하는 큰 분홍 글자와 댓글이 겹친 화면"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-29-01",
+      "title": "Behaving Matter",
+      "researchMeta": {
+        "kind": "new-work",
+        "workYear": 2026,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Behaving Matter",
+        "identityRationale": "금속 삼각 구조와 탄성 천이 연속된 표면을 이루는 키네틱 설치다. 이웃한 부분으로 번지는 움직임이 관계를 보이는 사건으로 만든다. 리니어 모터·프로젝션·다채널 사운드·전자제어장치를 사용한다. 한 부분의 변화가 이웃 구조로 전달되고 다른 움직임과 중첩되며 전체 흐름이 바뀐다.",
+        "evidence": [
+          "https://unfoldx.org/program/%ea%b9%80%ec%a0%95%ed%99%98/",
+          "https://unfoldx.org/visit/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://unfoldx.org/program/%ea%b9%80%ec%a0%95%ed%99%98/",
+        "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-3-2.jpg",
+        "kind": "artwork",
+        "credit": "김정환(KIM Jeong Hwan) / 공식 작품 자료",
+        "caption": "삼각 구조와 연속 표면의 관계를 보여 주는 공식 계획 프리뷰. 현장 촬영 사진으로 설명하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "검정 공간에 삼각형으로 접힌 긴 흰 표면과 관객의 실루엣이 놓인 렌더링"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-29-02",
+      "title": "Blurscape for Walla",
+      "researchMeta": {
+        "kind": "new-work",
+        "workYear": 2026,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Blurscape for Walla",
+        "identityRationale": "광학 장치를 실은 기차 모델이 필름 레일을 지나며 공간에 영상을 투사하는 키네틱·프로젝션 설치다. 두 기차의 흐려진 풍경이 서로 겹친다. 필름을 영사기 안에서 이동시키는 원리를 뒤집어 영사 장치가 이동하게 한다. 개조된 기차·슬라이드 프로젝터·모터와 핸드 드로잉 필름이 이미지와 실제 공간을 연결한다.",
+        "evidence": [
+          "https://unfoldx.org/program/%ea%b9%80%ed%98%b8%eb%82%a8/",
+          "https://unfoldx.org/visit/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+        "productionCredits": {
+          "deviceConstruction": "엄기순",
+          "animation": "정해진"
+        },
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://unfoldx.org/program/%ea%b9%80%ed%98%b8%eb%82%a8/",
+        "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/작품사진김호남.jpg",
+        "kind": "artwork",
+        "credit": "김호남 / 장치 제작 엄기순·애니메이션 정해진 / Unfold X 공식 자료",
+        "caption": "공식 페이지의 필름 세부 이미지. 기차 모델·프로젝터 전체의 현장 설치 사진으로 혼용하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "여러 줄의 필름 구멍과 인물 이미지가 겹쳐 놓인 세부 사진"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-29-03",
+      "title": "Spike",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": null,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Spike",
+        "identityRationale": "전자음악과 반응·확산 시스템을 참조한 생성형 영상을 결합한 협업이다. 생물 같은 형태가 피드백을 거치며 변형되는 비상호작용 영상으로 수록한다. 공식 기록은 다중 리듬 전자음악과 자기 조직화하는 추상 형태의 결합을 설명한다. 형태가 자라고 변형되는 과정을 제어와 예측 불가능성 사이의 운동으로 제시한다.",
+        "evidence": [
+          "https://archive.file.org.br/obras-artisticas/spike/",
+          "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://archive.file.org.br/obras-artisticas/spike/",
+        "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06153518/file-sao-paulo-2026-yoshi-sodeoka-spike-dimensao-randomica.jpg",
+        "kind": "artwork",
+        "credit": "Yoshi Sodeoka(영상) · Max Cooper(음악) / 공식 작품 자료",
+        "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "분홍·검정·흰 곡면과 작은 유기체 같은 형태가 뒤얽힌 추상 화면"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-29-04",
+      "title": "Changes, Cycles, and Emergent Shapes",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": null,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Changes, Cycles, and Emergent Shapes",
+        "identityRationale": "네 시각 상태의 순환을 통해 이미지 사이의 공간을 탐색하는 생성형 영상이다. 순간을 따로 재현하는 대신 누적된 흔적으로 형태를 만든다. 같은 시스템에서 나온 상태들을 순환시키고 그 변환의 궤적을 중첩한다. 고정된 이미지보다 여러 상태가 겹치는 과정에서 예상하지 못한 형태가 드러난다.",
+        "evidence": [
+          "https://archive.file.org.br/obras-artisticas/changes-cycles-and-emergent-shapes/",
+          "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://archive.file.org.br/obras-artisticas/changes-cycles-and-emergent-shapes/",
+        "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06152510/file-sao-paulo-2026-mole%5E3-changes-cycles-and-emergent-shapes-dimensao-randomica.jpg",
+        "kind": "artwork",
+        "credit": "mole^3 / 공식 작품 자료",
+        "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "밝은 바탕 위에 색 선과 작은 조각이 중첩되며 복잡한 자취를 이루는 화면"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-29-05",
+      "title": "(un)common intimacy",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": 2018,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "(un)common intimacy",
+        "identityRationale": "사유 야생동물 보호구역에서 촬영한 7분48초 두 채널 비디오 설치다. 인간과 포식자의 신체적 근접을 통해 보호와 소유가 뒤얽힌 조건을 묻는 영상·퍼포먼스 경계 사례다. 작가는 동물 취급 훈련을 거쳐 촬영 장소에 들어갔다고 기록한다. Steve Romano의 촬영과 Iddo Aharony의 사운드가 신체의 접촉을 매체 경험으로 구성한다.",
+        "evidence": [
+          "https://www.jessicasegall.com/video",
+          "https://zkm.de/de/presse/silver-egg-die-sinnlichkeit-der-medienkunst"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2018 / ZKM Silver Egg 현재 재전시 / 2026-11-30 조사·보충",
+        "productionCredits": {
+          "camera": "Steve Romano",
+          "sound": "Iddo Aharony"
+        },
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://zkm.de/de/presse/silver-egg-die-sinnlichkeit-der-medienkunst",
+        "sourceUrl": "https://zkm.de/system/files/field_media_image/2026/06/05/142126/Jessica-Segall_uncommon-intimacy_2018_still-C-Jessica_Segall_ZKM-SE.jpg",
+        "kind": "film-still",
+        "credit": "© Jessica Segall / 촬영 Steve Romano·사운드 Iddo Aharony / ZKM 공식 스틸",
+        "caption": "(un)common intimacy, 2018의 공식 영화 스틸. 2026 현장이나 야생동물 교감 기술 시연 사진이 아니다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "푸른 물속에서 호랑이의 발과 인간의 손이 가까이 마주하는 장면"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-29-06",
+      "title": "Morning Mirror/Evening Mirror",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": 2021,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Morning Mirror/Evening Mirror",
+        "identityRationale": "가상 거울 프레임 안에서 3D 아파트를 통과하는 열네 영상으로 구성된 웹 작품이다. 아바타가 거주하는 공간과 실제 컴퓨터 앞의 공간을 겹쳐 읽는다. 일출·일몰용 일곱 장면씩이 요일에 따라 섞여 재생되도록 구성됐다. 웹사이트 위에 겹친 거울은 반사 표면인 동시에 다른 방을 보는 창이 된다.",
+        "evidence": [
+          "https://whitney.org/exhibitions/laturbo-avedon",
+          "https://whitney.org/guides/147"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2021 / artport 2026 현재 재전시 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://whitney.org/exhibitions/laturbo-avedon",
+        "sourceUrl": "https://whitneymedia.org/assets/image/826161/large_AP_2021_1.jpg",
+        "kind": "artwork",
+        "credit": "LaTurbo Avedon / 공식 작품 자료",
+        "caption": "Whitney가 제공한 2021년 일출 장면 스크린샷. 거울 안의 가상 방과 바깥 웹페이지가 모두 작품의 맥락이다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "Whitney 웹사이트 위 황금빛 타원 거울 안에 책상 앞 아바타의 뒷모습이 비치는 화면"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-28-01",
+      "title": "Over-Resonance",
+      "researchMeta": {
+        "kind": "new-work",
+        "workYear": 2026,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Over-Resonance",
+        "identityRationale": "48채널 음장 안에서 관객 사이의 연결과 감지에서 벗어나는 몸짓을 경험하는 사운드 설치다. 연결의 강요와 주체성이라는 질문을 청취 위치로 옮긴다. 뎁스 카메라가 위치를 포착하면 스피커 배열이 관객 사이에 음향선을 구성한다. 선 위에서는 소리가 커지고 벗어나면 작아지며, 몸을 웅크리거나 눕는 자세가 감지 관계를 바꾼다.",
+        "evidence": [
+          "https://unfoldx.org/program/%eb%91%98/",
+          "https://unfoldx.org/visit/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://unfoldx.org/program/%eb%91%98/",
+        "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-5-thumb.jpg",
+        "kind": "artwork",
+        "credit": "둘(dul) / 공식 작품 자료",
+        "caption": "주최기관이 제공한 스피커 구조와 관객의 관계를 보여 주는 작품 프리뷰. 계획 렌더링으로 읽으며 실제 설치 촬영으로 주장하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "트러스와 여러 스피커가 둘러싼 구조 안에서 사람이 걷는 회색 계획 렌더링"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-28-02",
+      "title": "Largo",
+      "researchMeta": {
+        "kind": "new-work",
+        "workYear": 2026,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Largo",
+        "identityRationale": "주변 소리를 축적해 가상의 파사드로 만드는 3분 단채널 영상이다. 도시 스크린의 빠르고 일방적인 송출을 느린 수신이라는 구상으로 전환한다. 소리가 시간에 따라 쌓이며 이미지의 표면과 텍스처를 형성한다. 멀리서 하나의 면으로 보이는 표면을 가까이에서는 관계의 층으로 읽게 한다.",
+        "evidence": [
+          "https://unfoldx.org/program/%ea%b3%a0%ed%9c%98/",
+          "https://www.kohui.xyz/",
+          "https://unfoldx.org/visit/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://unfoldx.org/program/%ea%b3%a0%ed%9c%98/",
+        "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-1-1.jpg",
+        "kind": "artwork",
+        "credit": "고휘(KoHui) / 공식 작품 자료",
+        "caption": "Largo의 공식 영상 프리뷰. 현장 파사드나 라이브 소리 센서 사진과 구분한다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "회색 반투명한 곡선과 표면이 겹쳐 만들어진 영상 화면"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-28-03",
+      "title": "Troposphere",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": null,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Troposphere",
+        "identityRationale": "소리와 이미지가 매우 천천히 변하는 장시간 비상호작용 작품이다. 사건의 밀도보다 관객이 변화에 머무는 속도를 살피는 사례로 수록한다. 공식 설명이 확인하는 것은 장시간의 구성과 느리게 변하는 시청각 요소다. 특정 기상 관측값이나 센서 입력은 제시돼 있지 않다.",
+        "evidence": [
+          "https://archive.file.org.br/obras-artisticas/troposphere/",
+          "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://archive.file.org.br/obras-artisticas/troposphere/",
+        "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/07/05230550/file-sao-paulo-2026-damien-looney-troposphere-dimensao-randomica.jpg",
+        "kind": "artwork",
+        "credit": "Damien Looney / 공식 작품 자료",
+        "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "짙은 빨강에서 분홍으로 층이 겹치는 추상 영상 프리뷰"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-28-04",
+      "title": "Q(a,v,7,m,m2,d4a-21,7,16,13,31,55)",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": null,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Q(a,v,7,m,m2,d4a-21,7,16,13,31,55)",
+        "identityRationale": "실제 양자 컴퓨터의 데이터를 작가의 코드로 탐색한 드로잉이다. 수학적 증명 대신 계산 결과와 감각적으로 만나는 비상호작용 작업이다. FILE는 얽힌 큐비트와 탈동조화 잡음의 데이터를 시각 패턴으로 탐색한다고 설명한다. 출력은 수치 자체가 아니라 작가가 설계한 시각적 해석이다.",
+        "evidence": [
+          "https://archive.file.org.br/obras-artisticas/qav7mm2d4a-21716133155/",
+          "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://archive.file.org.br/obras-artisticas/qav7mm2d4a-21716133155/",
+        "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/07/05230809/file-sao-paulo-2026-david-young-qav7mm2d4a-21716133155-dimensao-randomica.jpg",
+        "kind": "artwork",
+        "credit": "David Young / 공식 작품 자료",
+        "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "노란 선이 겹치며 곡선과 짙은 밀도 차이를 만드는 드로잉"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-28-05",
+      "title": "Exoskeleton",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": 1998,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Exoskeleton",
+        "identityRationale": "몸을 중심에 둔 공압식 여섯 다리 보행 장치다. 신체의 동작과 기계의 이동이 맞물리는 퍼포먼스·로보틱스 경계 사례다. 작가 기록은 팔 움직임이 전후·옆 이동과 제자리 회전 등 장치의 보행을 이끈다고 설명한다. 상체를 지탱하는 회전대와 확장된 팔의 조작기가 몸의 동작 범위를 다시 조직한다.",
+        "evidence": [
+          "https://stelarc.org/_activity-20227.php",
+          "https://zkm.de/de/presse/silver-egg-die-sinnlichkeit-der-medienkunst"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "1988/98(ZKM 표기) / Silver Egg 현재 재전시 / 2026-11-30 조사·보충",
+        "productionCredits": {
+          "conceptPerformance": "Stelarc",
+          "walkingMachineDesignConstruction": [
+            "Tom Diekmann",
+            "Stefan Doepner",
+            "Gwendolin Taube"
+          ],
+          "electronicsProgramming": "Lars Vaupel",
+          "technicalAssistance": "Joy Wagner",
+          "manipulatorConstruction": "Jan Cummerow",
+          "manipulatorProgramming": "Ulf Freyhoff",
+          "computerSimulation": "Steve Middleton"
+        },
+        "yearNote": "workYear=1998은 장치 판본을 가리킨다. ZKM 캡션 1988/98을 publishedAt에 그대로 보존하며 초기 연혁을 추정하지 않는다.",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://zkm.de/de/presse/silver-egg-die-sinnlichkeit-der-medienkunst",
+        "sourceUrl": "https://zkm.de/system/files/field_media_image/2026/07/02/141716/2026_Sivler_Egg_ZKM_Preview_265.jpg",
+        "kind": "installation",
+        "credit": "© Stelarc / © ZKM | Zentrum für Kunst und Medien Karlsruhe, 사진 Felix Grünschloß",
+        "caption": "ZKM Silver Egg의 Exoskeleton 설치 기록. 작가가 탑승해 공연하는 사진과 구분한다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "관람객 사이 전시장 중앙에 놓인 금속 여섯 다리 보행 장치"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-11-28-06",
+      "title": "Liquid Crystal",
+      "researchMeta": {
+        "kind": "reexhibition",
+        "workYear": 2023,
+        "researchedAt": "2026-11-30T09:38:13+09:00",
+        "identity": "Liquid Crystal",
+        "identityRationale": "흙·모래·눈·얼음 같은 표면을 손으로 밀어 내면 그 아래의 합성 영상 화면이 드러나는 일곱 영상의 웹 작품이다. 자연과 기술을 분리하는 대신 매체가 쓰는 물질을 다시 보게 한다. 요일마다 한 편씩인 영상은 실제 자연 표면과 그 아래 화면의 패턴을 교차시킨다. 손의 노동이 전자 장치와 자연 자원의 관계를 암시한다.",
+        "evidence": [
+          "https://whitney.org/exhibitions/rick-silva",
+          "https://whitney.org/exhibitions/artport-25"
+        ],
+        "regionBasis": "documented-presentation-or-commission",
+        "temporalDisclosure": "2023 / artport 2026 현재 재전시 / 2026-11-30 조사·보충",
+        "backfilledOn": "2026-11-30"
+      },
+      "imageMeta": {
+        "sourcePage": "https://whitney.org/exhibitions/rick-silva",
+        "sourceUrl": "https://whitneymedia.org/assets/image/828754/large_AP_2023_2.jpg",
+        "kind": "artwork",
+        "credit": "Rick Silva / 공식 작품 자료",
+        "caption": "Whitney가 2023년 일출 장면으로 제공한 공식 스크린샷. 화면을 덮은 자연 표면을 손으로 젖히는 영상의 기록이다.",
+        "checkedAt": "2026-11-30T09:38:13+09:00",
+        "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+        "alt": "땅의 표면을 손으로 밀어 내며 그 아래 다채로운 화면 패턴이 드러나는 작품 스크린샷"
+      },
+      "imageManuallyCompared": true
+    }
+  ],
+  "gates": {
+    "candidates": {
+      "fail": 0,
+      "warn": 0
+    },
+    "archive": {
+      "fail": 0,
+      "warn": 81
+    },
+    "linked": {
+      "fail": 0,
+      "warn": 0
+    },
+    "identity": {
+      "fail": 0,
+      "warn": 0
+    },
+    "2026-11-28": {
+      "fail": 0,
+      "warn": 0
+    },
+    "2026-11-29": {
+      "fail": 0,
+      "warn": 1
+    },
+    "2026-11-30": {
+      "fail": 0,
+      "warn": 1
+    },
+    "images-2026-11-28": {
+      "passed": true,
+      "count": 6
+    },
+    "images-2026-11-29": {
+      "passed": true,
+      "count": 6
+    },
+    "images-2026-11-30": {
+      "passed": true,
+      "count": 6
+    },
+    "quality": {
+      "passed": true
+    }
+  }
+}

@@ -1,6 +1,1330 @@
 {
   "issues": [
     {
+      "date": "2026-11-30",
+      "title": "공유하는 악기와 기록을 품는 화면",
+      "summary": "2026 신작 2개와 올해 재전시·재소개 4개를 구분한다. 제작 연도가 확인되지 않은 자료는 미확인으로 표시하고, 생성 과정·완성 영상·실물 운동·관객 참여를 같은 기술로 묶지 않는다.",
+      "items": [
+        {
+          "originalTitle": "The Reciting Machine",
+          "creator": "오명석(OH Myungseok)",
+          "title": "서로 다른 판단의 세 에이전트가 신시사이저 하나를 나눠 쓴다",
+          "publishedAt": "2026 / 2026 신작·Unfold X 현재 전시",
+          "url": "https://unfoldx.org/program/%ec%98%a4%eb%aa%85%ec%84%9d/",
+          "description": "서울역 뉴스·문화영화의 나레이션을 세 AI 에이전트가 자르고 붙이며 연주하는 사운드 설치다. 장소의 부재와 기록된 목소리의 권위를 하나의 공유 악기 안에서 다룬다.",
+          "insight": {
+            "mechanism": "세 에이전트는 아카이브의 출처, 방에서 울리는 소리, 현재 관객이라는 서로 다른 판단 기준으로 하나의 모듈러 신시사이저를 제어한다. 화면에는 명령·문장과 자료의 타임라인이 나타난다.",
+            "whyNow": "주최기관의 2026 신작 설명과 작가의 직접 제작 기록·실제 신시사이저 사진을 대조했다. 공동 시스템 설계·개발 김병주의 크레딧도 남긴다.",
+            "directorPoint": "AI마다 다른 출력을 만드는 데서 멈추지 않고 같은 자원을 공유하게 설계할 수 있다. 판단의 충돌과 양보가 소리의 시간 구조가 되도록 제한을 먼저 정하는 수법이다.",
+            "critique": "자율적인 의지나 실제 의식이 있다는 설명은 아니다. 관객을 읽는다는 표현만으로 감정 인식·신원 추적의 성능이나 데이터 보관 방침을 확정할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "청각",
+              "언어",
+              "시간감"
+            ],
+            "tech": [
+              "생성AI",
+              "공간음향"
+            ],
+            "theme": [
+              "기억·아카이브",
+              "인간-기계 관계"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국 / Unfold X 2026·11월26일–12월9일"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-11-30-01.jpg",
+          "imageFallback": "https://hearenzo.github.io/assets/img/works/reciting-machine-2026/installation-console-28.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://hearenzo.github.io/works/reciting-machine-2026/",
+            "sourceUrl": "https://hearenzo.github.io/assets/img/works/reciting-machine-2026/installation-console-28.jpg",
+            "kind": "installation",
+            "credit": "오명석 / 공동 시스템 설계·개발 김병주 / 작가 공식 전시 사진",
+            "caption": "작가가 공개한 빨간 콘솔 안 모듈러 신시사이저의 실물 사진. 세 에이전트가 공유하는 악기의 케이블·버튼·표시부가 보인다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "빨간 콘솔 안 모듈러 신시사이저의 검은 패치 케이블과 파란 버튼·주황 표시부"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "The Reciting Machine",
+            "identityRationale": "서울역 뉴스·문화영화의 나레이션을 세 AI 에이전트가 자르고 붙이며 연주하는 사운드 설치다. 장소의 부재와 기록된 목소리의 권위를 하나의 공유 악기 안에서 다룬다. 세 에이전트는 아카이브의 출처, 방에서 울리는 소리, 현재 관객이라는 서로 다른 판단 기준으로 하나의 모듈러 신시사이저를 제어한다. 화면에는 명령·문장과 자료의 타임라인이 나타난다.",
+            "evidence": [
+              "https://unfoldx.org/program/%ec%98%a4%eb%aa%85%ec%84%9d/",
+              "https://hearenzo.github.io/works/reciting-machine-2026/",
+              "https://unfoldx.org/visit/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시",
+            "productionCredits": {
+              "systemCoDesignDevelopment": "김병주"
+            }
+          },
+          "id": "2026-11-30-01"
+        },
+        {
+          "originalTitle": "LIMBO: Stasis",
+          "creator": "민경오(Minkyoungoh)",
+          "title": "전자종이의 입자가 바뀌는 시간을 조각으로 읽는다",
+          "publishedAt": "2026 / 2026 신작·Unfold X 현재 전시",
+          "url": "https://unfoldx.org/program/%eb%af%bc%ea%b2%bd%ec%98%a4/",
+          "description": "약 70개의 전자종이 모듈로 이루어진 세 시리즈가 물질인 동시에 이미지인 표면의 상태를 드러낸다. 화면의 변화는 입자의 재배열이라는 물리적 사건이기도 하다.",
+          "insight": {
+            "mechanism": "서로 다른 순간은 한 장면으로 합쳐지지 않고 표면에 겹쳐 머물거나 사라진다. 네트워크와 케이스·프레임을 포함한 구조가 정보와 물질의 질서를 함께 구성한다.",
+            "whyNow": "2026 작품의 모듈 수와 매체를 특정 원장으로 확인했다. 작가가 언급한 2023년 Spiritual Machine을 별도 작품으로 구분한다.",
+            "directorPoint": "화면을 투명한 정보 창으로 취급하지 않고 갱신 속도·잔상·프레임의 물성을 장면의 재료로 삼을 수 있다. 새 이미지로 바뀌는 과정 자체를 보여 준다.",
+            "critique": "전자종이의 물질성을 다룬다는 설명만으로 저전력 성능이나 영구 저장 능력을 검증한 것은 아니다. 공식 프리뷰를 현재 전시장 촬영으로 단정하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "데이터·시각화",
+              "키네틱·기계장치"
+            ],
+            "theme": [
+              "정보·불확실성",
+              "정보·불확실성"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국 / Unfold X 2026·11월26일–12월9일"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-11-30-02.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/artist-7-22.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%eb%af%bc%ea%b2%bd%ec%98%a4/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-7-22.jpg",
+            "kind": "artwork",
+            "credit": "민경오(Minkyoungoh) / 공식 작품 자료",
+            "caption": "전자종이 모듈과 프레임을 보여 주는 공식 작품 프리뷰. 촬영·제작 시점이 따로 명시되지 않아 현장 설치 사진으로 주장하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "회색 배경에 여러 전자종이 패널이 격자로 배치된 두 개의 독립 프레임"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "LIMBO: Stasis",
+            "identityRationale": "약 70개의 전자종이 모듈로 이루어진 세 시리즈가 물질인 동시에 이미지인 표면의 상태를 드러낸다. 화면의 변화는 입자의 재배열이라는 물리적 사건이기도 하다. 서로 다른 순간은 한 장면으로 합쳐지지 않고 표면에 겹쳐 머물거나 사라진다. 네트워크와 케이스·프레임을 포함한 구조가 정보와 물질의 질서를 함께 구성한다.",
+            "evidence": [
+              "https://unfoldx.org/program/%eb%af%bc%ea%b2%bd%ec%98%a4/",
+              "https://unfoldx.org/visit/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시"
+          },
+          "id": "2026-11-30-02"
+        },
+        {
+          "originalTitle": "The Electric Sheep",
+          "creator": "Scott Draves",
+          "title": "여러 컴퓨터의 화면과 선호가 끝없는 애니메이션을 만든다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 재소개·행사 종료",
+          "url": "https://archive.file.org.br/obras-artisticas/the-electric-sheep/",
+          "description": "수학적 언어·오픈소스·스크린세이버와 관객의 선호가 함께 작동하는 장기 소프트웨어 프로젝트다. FILE에서는 특정 작품의 비상호작용 상영으로 재소개됐다.",
+          "insight": {
+            "mechanism": "작가가 만든 수학적 언어로 사람과 알고리즘이 형상을 설계하고 여러 컴퓨터가 스크린세이버로 재생한다. 관객의 반응이 다음 형상을 고르는 과정에 관여한다는 설명이다.",
+            "whyNow": "FILE 2026은 25년 이상 이어진 작업이라고 기록한다. Blue·Red 버전을 별개의 신작으로 쪼개지 않고 한 프로젝트로 수록했다.",
+            "directorPoint": "모든 장면을 한 저자가 확정하는 대신 여러 참여자의 선택과 계산 시간을 연결해 연속성을 만들 수 있다. 선택이 다음 결과에 어떻게 영향을 주는지는 보여 줄 필요가 있다.",
+            "critique": "원래 네트워크 시스템의 참여와 FILE의 비상호작용 상영을 구분한다. 선호를 반영한다는 설명이 관객의 내면이나 감정을 정확히 읽는다는 의미는 아니다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "실시간그래픽·게임엔진"
+            ],
+            "theme": [
+              "정보·불확실성",
+              "인간-기계 관계"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질 / FILE 2026·10월11일 종료"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-11-30-03.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06153215/file-sao-paulo-2026-scott-draves-the-eletric-sheep-dimensao-randomica.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/the-electric-sheep/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06153215/file-sao-paulo-2026-scott-draves-the-eletric-sheep-dimensao-randomica.jpg",
+            "kind": "artwork",
+            "credit": "Scott Draves / 공식 작품 자료",
+            "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "파랑·초록·분홍의 점과 곡선이 회전하는 듯한 추상 애니메이션 프리뷰"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "The Electric Sheep",
+            "identityRationale": "수학적 언어·오픈소스·스크린세이버와 관객의 선호가 함께 작동하는 장기 소프트웨어 프로젝트다. FILE에서는 특정 작품의 비상호작용 상영으로 재소개됐다. 작가가 만든 수학적 언어로 사람과 알고리즘이 형상을 설계하고 여러 컴퓨터가 스크린세이버로 재생한다. 관객의 반응이 다음 형상을 고르는 과정에 관여한다는 설명이다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/the-electric-sheep/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료"
+          },
+          "id": "2026-11-30-03"
+        },
+        {
+          "originalTitle": "Reincarnation",
+          "creator": "mole^3",
+          "title": "정점 수는 남겨 두고 형상만 바꾸어 돌아온다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 재소개·행사 종료",
+          "url": "https://archive.file.org.br/obras-artisticas/reincarnation/",
+          "description": "같은 수의 정점으로 구성된 형태가 여러 배열로 변형됐다가 원래 상태로 돌아오는 비상호작용 영상이다. 동일성과 변화의 관계를 기하학적 전환으로 읽는다.",
+          "insight": {
+            "mechanism": "정점 수가 유지되는 동안 구성은 점차 바뀌고 결국 출발 상태로 돌아온다. 전환 과정이 지속되면서 구조의 연속성과 외형의 차이를 함께 드러낸다.",
+            "whyNow": "FILE 2026의 특정 제목·설명·프리뷰를 대조했다. Changes, Cycles, and Emergent Shapes의 네 상태·누적 흔적과 다른 변환 규칙을 명시한다.",
+            "directorPoint": "변화하는 장면에도 유지되는 단위를 하나 정해 둘 수 있다. 관객은 새 형상을 보면서 이전 형태와 연결되는 구조를 따라가게 된다.",
+            "critique": "같은 정점 수를 보존한다는 설명이 실제 사물의 생물학적 동일성이나 영혼의 환생을 입증하지 않는다. 코드·정점 개수·정확한 루프 길이는 공개 설명만으로 알 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "실시간그래픽·게임엔진"
+            ],
+            "theme": [
+              "정보·불확실성",
+              "지각·반사"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질 / FILE 2026·10월11일 종료"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-11-30-04.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06152640/file-sao-paulo-2026-mole%5E3-reincarnation-dimensao-randomica.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/reincarnation/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06152640/file-sao-paulo-2026-mole%5E3-reincarnation-dimensao-randomica.jpg",
+            "kind": "artwork",
+            "credit": "mole^3 / 공식 작품 자료",
+            "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "연한 회색 바탕에서 청록과 흰색의 각진 면들이 여러 방향으로 갈라지는 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Reincarnation",
+            "identityRationale": "같은 수의 정점으로 구성된 형태가 여러 배열로 변형됐다가 원래 상태로 돌아오는 비상호작용 영상이다. 동일성과 변화의 관계를 기하학적 전환으로 읽는다. 정점 수가 유지되는 동안 구성은 점차 바뀌고 결국 출발 상태로 돌아온다. 전환 과정이 지속되면서 구조의 연속성과 외형의 차이를 함께 드러낸다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/reincarnation/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료"
+          },
+          "id": "2026-11-30-04"
+        },
+        {
+          "originalTitle": "we were browsing",
+          "creator": "Spencer Chang",
+          "title": "스크롤과 클릭의 흔적을 자신의 초상으로 돌려준다",
+          "publishedAt": "제작 연도 미확인 / Ars Electronica 2026 재소개·행사 종료",
+          "url": "https://ars.electronica.art/negotiatinghumanity/en/view/we-were-browsing-38c38ddb450c816c8424e0a1cb97b39a/",
+          "description": "일상의 웹 탐색 데이터를 커서·선·창·문장으로 바꾸는 브라우저 기반 작품이다. 보이지 않는 추적을 눈앞의 자기 초상으로 바꾸는 과정에 주목한다.",
+          "insight": {
+            "mechanism": "사용자 정의 확장 프로그램이 스와이프·스크롤·클릭·드래그를 기록하고 화면의 그림으로 변환한다. 조작의 궤적과 데이터가 시각적 구성이 된다.",
+            "whyNow": "Ars Electronica 2026의 Francisco Carolinum 수록과 작가 명의 프리뷰를 확인했다. 제작 연도와 구체적인 현장 실행 날짜는 미확인으로 남겼다.",
+            "directorPoint": "이미 완성된 사진을 자기 초상으로 쓰는 대신 일상의 조작 방식이 형상을 만들게 할 수 있다. 관객은 이미지뿐 아니라 자신의 습관을 읽게 된다.",
+            "critique": "통제를 되찾는다는 전시 설명은 의도이지 개인정보 보호 성능의 검증 결과가 아니다. 저장 위치·보관 기간·삭제·외부 전송은 공개 설명만으로 확인되지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "데이터·시각화"
+            ],
+            "theme": [
+              "권력·감시",
+              "신체·정체성"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "Francisco Carolinum, 린츠, 오스트리아 / Ars Electronica 2026 종료 기록"
+          },
+          "host": "ars.electronica.art",
+          "image": "images/2026-11-30-05.jpg",
+          "imageFallback": "https://ars.electronica.art/negotiatinghumanity/files/2026/08/we-were-browsing-a-spencer-chang.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://ars.electronica.art/negotiatinghumanity/en/view/we-were-browsing-38c38ddb450c816c8424e0a1cb97b39a/",
+            "sourceUrl": "https://ars.electronica.art/negotiatinghumanity/files/2026/08/we-were-browsing-a-spencer-chang.jpg",
+            "kind": "artwork",
+            "credit": "Spencer Chang / Courtesy of the artist / Ars Electronica 공식 자료",
+            "caption": "작가가 제공한 작품 화면. 브라우저 커서와 이동 궤적을 보여 주며 작가 초상·행사 로고가 아니다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "흰 바탕에 여러 커서와 빨강·파랑·초록의 선·원형 클릭 자취가 겹친 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "we were browsing",
+            "identityRationale": "일상의 웹 탐색 데이터를 커서·선·창·문장으로 바꾸는 브라우저 기반 작품이다. 보이지 않는 추적을 눈앞의 자기 초상으로 바꾸는 과정에 주목한다. 사용자 정의 확장 프로그램이 스와이프·스크롤·클릭·드래그를 기록하고 화면의 그림으로 변환한다. 조작의 궤적과 데이터가 시각적 구성이 된다.",
+            "evidence": [
+              "https://ars.electronica.art/negotiatinghumanity/en/view/we-were-browsing-38c38ddb450c816c8424e0a1cb97b39a/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / Ars Electronica 2026 재소개·행사 종료"
+          },
+          "id": "2026-11-30-05"
+        },
+        {
+          "originalTitle": "A Realistic Day In My Life Living In New York City",
+          "creator": "Maya Man",
+          "title": "타인의 일상 문장과 댓글이 웹사이트의 시간을 연기한다",
+          "publishedAt": "2024 / artport 2026 현재 재전시",
+          "url": "https://whitney.org/exhibitions/maya-man",
+          "description": "TikTok의 일상 영상에서 시간과 관련된 문장을 추출해 정시에 보여 주는 생성형 웹 작품이다. 진짜 같은 일상을 연출하는 말과 반응의 구조를 읽는다.",
+          "insight": {
+            "mechanism": "특정 시간을 언급한 문장이 큰 글자로 나타나고 원본 영상의 댓글이 뒤따른다. 작가는 영상의 시각 요소를 덜어 내고 문장의 시간표와 관객의 응답을 전면에 놓는다.",
+            "whyNow": "원래 On the Hour 공개 기간은 2024–2025년이다. 2026 artport 전시·작가 음성 가이드의 현재 재소개와 구분해 수록했다.",
+            "directorPoint": "대상을 촬영한 이미지를 보여 주지 않고 그 이미지를 둘러싼 말과 댓글로 장면을 만들 수 있다. 실제 생활과 자기 연출의 경계를 관객이 스스로 판단하게 한다.",
+            "critique": "실제 도시민 전체의 생활 통계가 아니라 공개 게시물에서 발췌한 선택된 표본이다. 현재의 정시 프로젝트는 다른 작가의 작품이므로 오늘 자동 재생 중이라고 쓰지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "언어",
+              "시간감"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "데이터·시각화"
+            ],
+            "theme": [
+              "신체·정체성",
+              "도시·공동체"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국 / artport 25주년 전시·2027년3월28일까지"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-11-30-06.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/831496/large_ARealisticDayInMyLifeLivingInNewYorkCity_FinalScreenshot_MayaMan.png",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/maya-man",
+            "sourceUrl": "https://whitneymedia.org/assets/image/831496/large_ARealisticDayInMyLifeLivingInNewYorkCity_FinalScreenshot_MayaMan.png",
+            "kind": "artwork",
+            "credit": "Maya Man / 공식 작품 자료",
+            "caption": "Whitney가 2024년 오전7시 장면으로 제공한 공식 스크린샷. 오늘 실시간 게시물이나 현재 정시 작품의 캡처가 아니다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "Whitney 페이지 위에 오전7시 필라테스와 출근을 이야기하는 큰 분홍 글자와 댓글이 겹친 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2024,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "A Realistic Day In My Life Living In New York City",
+            "identityRationale": "TikTok의 일상 영상에서 시간과 관련된 문장을 추출해 정시에 보여 주는 생성형 웹 작품이다. 진짜 같은 일상을 연출하는 말과 반응의 구조를 읽는다. 특정 시간을 언급한 문장이 큰 글자로 나타나고 원본 영상의 댓글이 뒤따른다. 작가는 영상의 시각 요소를 덜어 내고 문장의 시간표와 관객의 응답을 전면에 놓는다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/maya-man",
+              "https://whitney.org/guides/147"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2024 / artport 2026 현재 재전시"
+          },
+          "id": "2026-11-30-06"
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "읊는 기계: 하나의 악기를 두고 충돌하는 세 판단",
+        "keywords": [
+          "관객의 역할",
+          "작동 원리",
+          "기록과 시점"
+        ],
+        "sections": [
+          {
+            "heading": "장소의 부재와 기록의 목소리",
+            "body": "기차가 떠난 옛 서울역에 남아 있는 소리가 무엇인지 묻는다. 작가가 수집한 뉴스·문화영화 자료에서 나레이션이 큰 비중을 차지한다는 관찰이 출발점이다. 이 비율을 모든 서울역 역사 자료의 통계로 확대하지 않는다."
+          },
+          {
+            "heading": "서로 다른 기준이 같은 자원을 쓴다",
+            "body": "역사의 귀·공간의 귀·현재의 귀라는 세 에이전트가 하나의 모듈러 신시사이저를 공유한다. 출처를 들리게 하려는 판단, 음악이 되게 하려는 판단, 현재 관객을 향하는 판단이 같은 악기에 관여하도록 제한한 구조다."
+          },
+          {
+            "heading": "충돌의 흔적을 출력과 함께 남긴다",
+            "body": "작가 기록은 각 에이전트의 명령과 문장이 화면에 나타나고 아카이브 타임라인이 들리는 자료를 짚는다고 설명한다. 별도 14분 연주의 기록 도해도 있지만 이를 전시 전체의 성능 평가로 바꾸지 않는다. 관객은 소리의 결과와 선택의 흔적을 함께 읽는다."
+          },
+          {
+            "heading": "저자와 협업, 실물과 도해를 분리한다",
+            "body": "작가 직접 기록과 주최기관 작품 페이지를 대조하고 공동 시스템 설계·개발 김병주를 명시했다. 이미지는 작가가 공개한 신시사이저 실물 사진으로, 계획 도해나 AI 생성 이미지가 아니다. 에이전트의 의식·감정 인식 정확도·데이터 보관 정책은 이 자료만으로 확인되지 않는다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Unfold X — 주최기관 작품 표기·협업 크레딧",
+            "url": "https://unfoldx.org/program/%ec%98%a4%eb%aa%85%ec%84%9d/"
+          },
+          {
+            "label": "오명석 — 제작자 직접 설명·실물 사진·시스템 기록",
+            "url": "https://hearenzo.github.io/works/reciting-machine-2026/"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "각 작품은 정보를 감각으로 옮기는 서로 다른 경로를 택한다. The Reciting Machine · LIMBO: Stasis의 신작을 올해 다시 소개된 자료와 비교하되, 물리적 움직임·입력에 대한 반응·사전에 제작된 영상의 차이를 남긴다.",
+        "itemIds": [
+          "2026-11-30-01",
+          "2026-11-30-02",
+          "2026-11-30-03",
+          "2026-11-30-04",
+          "2026-11-30-05",
+          "2026-11-30-06"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "title": "이동하는 장치와 남는 이미지",
+      "summary": "2026-11-30 실제 조사·보충. 2026 신작 2개와 올해 재전시·재소개 4개를 구분한다. 제작 연도가 확인되지 않은 자료는 미확인으로 표시하고, 생성 과정·완성 영상·실물 운동·관객 참여를 같은 기술로 묶지 않는다.",
+      "items": [
+        {
+          "originalTitle": "Behaving Matter",
+          "creator": "김정환(KIM Jeong Hwan)",
+          "title": "연결된 천의 표면에 한 움직임이 다른 움직임을 포갠다",
+          "publishedAt": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+          "url": "https://unfoldx.org/program/%ea%b9%80%ec%a0%95%ed%99%98/",
+          "description": "금속 삼각 구조와 탄성 천이 연속된 표면을 이루는 키네틱 설치다. 이웃한 부분으로 번지는 움직임이 관계를 보이는 사건으로 만든다.",
+          "insight": {
+            "mechanism": "리니어 모터·프로젝션·다채널 사운드·전자제어장치를 사용한다. 한 부분의 변화가 이웃 구조로 전달되고 다른 움직임과 중첩되며 전체 흐름이 바뀐다.",
+            "whyNow": "주최기관이 2026 신작과 660×140×70cm 구성을 명시한다. 현재 전시의 재료·치수·관객 개입을 특정 작품 단위로 확인했다.",
+            "directorPoint": "개별 모듈의 완벽한 동기화보다 서로 전달되고 어긋나는 변화로 한 장면을 구성할 수 있다. 영상·소리·물질의 시간을 연결하되 매체 차이를 남긴다.",
+            "critique": "관객 개입의 입력 방식과 센서별 제어 규칙은 공개 설명에 상세히 없다. 생명성을 탐구한다는 표현을 살아 있는 유기체나 자율 판단의 증거로 쓰지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임",
+              "공간감"
+            ],
+            "tech": [
+              "키네틱·기계장치",
+              "프로젝션"
+            ],
+            "theme": [
+              "인간-기계 관계"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국 / Unfold X 2026·11월26일–12월9일"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-11-29-01.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/artist-3-2.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%ea%b9%80%ec%a0%95%ed%99%98/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-3-2.jpg",
+            "kind": "artwork",
+            "credit": "김정환(KIM Jeong Hwan) / 공식 작품 자료",
+            "caption": "삼각 구조와 연속 표면의 관계를 보여 주는 공식 계획 프리뷰. 현장 촬영 사진으로 설명하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "검정 공간에 삼각형으로 접힌 긴 흰 표면과 관객의 실루엣이 놓인 렌더링"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Behaving Matter",
+            "identityRationale": "금속 삼각 구조와 탄성 천이 연속된 표면을 이루는 키네틱 설치다. 이웃한 부분으로 번지는 움직임이 관계를 보이는 사건으로 만든다. 리니어 모터·프로젝션·다채널 사운드·전자제어장치를 사용한다. 한 부분의 변화가 이웃 구조로 전달되고 다른 움직임과 중첩되며 전체 흐름이 바뀐다.",
+            "evidence": [
+              "https://unfoldx.org/program/%ea%b9%80%ec%a0%95%ed%99%98/",
+              "https://unfoldx.org/visit/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-29-01"
+        },
+        {
+          "originalTitle": "Blurscape for Walla",
+          "creator": "김호남(KIM Honam)",
+          "title": "필름 대신 영사 장치가 레일 위를 이동한다",
+          "publishedAt": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+          "url": "https://unfoldx.org/program/%ea%b9%80%ed%98%b8%eb%82%a8/",
+          "description": "광학 장치를 실은 기차 모델이 필름 레일을 지나며 공간에 영상을 투사하는 키네틱·프로젝션 설치다. 두 기차의 흐려진 풍경이 서로 겹친다.",
+          "insight": {
+            "mechanism": "필름을 영사기 안에서 이동시키는 원리를 뒤집어 영사 장치가 이동하게 한다. 개조된 기차·슬라이드 프로젝터·모터와 핸드 드로잉 필름이 이미지와 실제 공간을 연결한다.",
+            "whyNow": "2026 제작과 장치 제작 엄기순·애니메이션 정해진의 역할을 공식 항목이 구분한다. 기술 장치의 움직임을 숨기지 않는 현재 전시작이다.",
+            "directorPoint": "투사된 이미지의 움직임만 조절하기보다 투사하는 몸체를 이동시켜 빛의 거리·겹침·선명도가 장면을 만들게 할 수 있다.",
+            "critique": "흐려진 기억은 작가의 비유이며 실제 기억을 복원하거나 측정하는 기술이 아니다. 사용 사진은 필름의 세부 이미지로 전체 기차 설치를 보여 주지는 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "공간감"
+            ],
+            "tech": [
+              "프로젝션",
+              "키네틱·기계장치"
+            ],
+            "theme": [
+              "기억·아카이브",
+              "지각·반사"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국 / Unfold X 2026·11월26일–12월9일"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-11-29-02.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/작품사진김호남.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%ea%b9%80%ed%98%b8%eb%82%a8/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/작품사진김호남.jpg",
+            "kind": "artwork",
+            "credit": "김호남 / 장치 제작 엄기순·애니메이션 정해진 / Unfold X 공식 자료",
+            "caption": "공식 페이지의 필름 세부 이미지. 기차 모델·프로젝터 전체의 현장 설치 사진으로 혼용하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "여러 줄의 필름 구멍과 인물 이미지가 겹쳐 놓인 세부 사진"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Blurscape for Walla",
+            "identityRationale": "광학 장치를 실은 기차 모델이 필름 레일을 지나며 공간에 영상을 투사하는 키네틱·프로젝션 설치다. 두 기차의 흐려진 풍경이 서로 겹친다. 필름을 영사기 안에서 이동시키는 원리를 뒤집어 영사 장치가 이동하게 한다. 개조된 기차·슬라이드 프로젝터·모터와 핸드 드로잉 필름이 이미지와 실제 공간을 연결한다.",
+            "evidence": [
+              "https://unfoldx.org/program/%ea%b9%80%ed%98%b8%eb%82%a8/",
+              "https://unfoldx.org/visit/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+            "productionCredits": {
+              "deviceConstruction": "엄기순",
+              "animation": "정해진"
+            },
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-29-02"
+        },
+        {
+          "originalTitle": "Spike",
+          "creator": "Yoshi Sodeoka(영상) · Max Cooper(음악)",
+          "title": "반응·확산을 참조한 영상이 음악과 함께 증식한다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+          "url": "https://archive.file.org.br/obras-artisticas/spike/",
+          "description": "전자음악과 반응·확산 시스템을 참조한 생성형 영상을 결합한 협업이다. 생물 같은 형태가 피드백을 거치며 변형되는 비상호작용 영상으로 수록한다.",
+          "insight": {
+            "mechanism": "공식 기록은 다중 리듬 전자음악과 자기 조직화하는 추상 형태의 결합을 설명한다. 형태가 자라고 변형되는 과정을 제어와 예측 불가능성 사이의 운동으로 제시한다.",
+            "whyNow": "FILE 2026 작품 설명은 Max Cooper와의 협업을 명시한다. 시각 작가만 앞세운 목록과 구별해 음악 저자를 함께 기록했다.",
+            "directorPoint": "장면마다 새 외형을 덧붙이기보다 한 변화 규칙의 성장과 변형을 리듬의 재료로 삼을 수 있다. 제작의 생성 시스템과 완성된 영상의 상영을 나누어 설계한다.",
+            "critique": "반응·확산의 영감이 생물 실험의 증거는 아니다. FILE는 비상호작용으로 분류하므로 전시장 음악 입력에 실시간 반응한다고 주장하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "실시간그래픽·게임엔진"
+            ],
+            "theme": [
+              "비인간·생태",
+              "정보·불확실성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질 / FILE 2026·10월11일 종료"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-11-29-03.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06153518/file-sao-paulo-2026-yoshi-sodeoka-spike-dimensao-randomica.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/spike/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06153518/file-sao-paulo-2026-yoshi-sodeoka-spike-dimensao-randomica.jpg",
+            "kind": "artwork",
+            "credit": "Yoshi Sodeoka(영상) · Max Cooper(음악) / 공식 작품 자료",
+            "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "분홍·검정·흰 곡면과 작은 유기체 같은 형태가 뒤얽힌 추상 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Spike",
+            "identityRationale": "전자음악과 반응·확산 시스템을 참조한 생성형 영상을 결합한 협업이다. 생물 같은 형태가 피드백을 거치며 변형되는 비상호작용 영상으로 수록한다. 공식 기록은 다중 리듬 전자음악과 자기 조직화하는 추상 형태의 결합을 설명한다. 형태가 자라고 변형되는 과정을 제어와 예측 불가능성 사이의 운동으로 제시한다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/spike/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-29-03"
+        },
+        {
+          "originalTitle": "Changes, Cycles, and Emergent Shapes",
+          "creator": "mole^3",
+          "title": "순간의 이미지 대신 변화가 남긴 궤적을 겹친다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+          "url": "https://archive.file.org.br/obras-artisticas/changes-cycles-and-emergent-shapes/",
+          "description": "네 시각 상태의 순환을 통해 이미지 사이의 공간을 탐색하는 생성형 영상이다. 순간을 따로 재현하는 대신 누적된 흔적으로 형태를 만든다.",
+          "insight": {
+            "mechanism": "같은 시스템에서 나온 상태들을 순환시키고 그 변환의 궤적을 중첩한다. 고정된 이미지보다 여러 상태가 겹치는 과정에서 예상하지 못한 형태가 드러난다.",
+            "whyNow": "FILE 2026 수록을 확인했으며 최근 소개한 Atomic-Color Automatism과 원제·원문·이미지·변환 규칙을 구분했다. 제작 연도는 미확인이다.",
+            "directorPoint": "각 프레임을 선명하게 교체하기보다 지나간 상태의 흔적을 다음 상태에 남길 수 있다. 변화 사이의 빈 구간을 장면의 주제로 만든다.",
+            "critique": "작가의 다른 작품과 같은 것으로 묶거나 순환의 수학적 성능을 추정하지 않는다. 네 상태라는 설명만으로 프레임 수·반복 주기·코드 구현을 확정할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "실시간그래픽·게임엔진"
+            ],
+            "theme": [
+              "정보·불확실성",
+              "지각·반사"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질 / FILE 2026·10월11일 종료"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-11-29-04.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06152510/file-sao-paulo-2026-mole%5E3-changes-cycles-and-emergent-shapes-dimensao-randomica.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/changes-cycles-and-emergent-shapes/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/06152510/file-sao-paulo-2026-mole%5E3-changes-cycles-and-emergent-shapes-dimensao-randomica.jpg",
+            "kind": "artwork",
+            "credit": "mole^3 / 공식 작품 자료",
+            "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "밝은 바탕 위에 색 선과 작은 조각이 중첩되며 복잡한 자취를 이루는 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Changes, Cycles, and Emergent Shapes",
+            "identityRationale": "네 시각 상태의 순환을 통해 이미지 사이의 공간을 탐색하는 생성형 영상이다. 순간을 따로 재현하는 대신 누적된 흔적으로 형태를 만든다. 같은 시스템에서 나온 상태들을 순환시키고 그 변환의 궤적을 중첩한다. 고정된 이미지보다 여러 상태가 겹치는 과정에서 예상하지 못한 형태가 드러난다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/changes-cycles-and-emergent-shapes/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-29-04"
+        },
+        {
+          "originalTitle": "(un)common intimacy",
+          "creator": "Jessica Segall",
+          "title": "수중의 친밀한 접촉 뒤에 사유화된 야생의 조건을 남긴다",
+          "publishedAt": "2018 / ZKM Silver Egg 현재 재전시 / 2026-11-30 조사·보충",
+          "url": "https://www.jessicasegall.com/video",
+          "description": "사유 야생동물 보호구역에서 촬영한 7분48초 두 채널 비디오 설치다. 인간과 포식자의 신체적 근접을 통해 보호와 소유가 뒤얽힌 조건을 묻는 영상·퍼포먼스 경계 사례다.",
+          "insight": {
+            "mechanism": "작가는 동물 취급 훈련을 거쳐 촬영 장소에 들어갔다고 기록한다. Steve Romano의 촬영과 Iddo Aharony의 사운드가 신체의 접촉을 매체 경험으로 구성한다.",
+            "whyNow": "ZKM 현재 전시의 2018년 작품 스틸과 작가 직접 설명의 두 채널·촬영 맥락을 대조했다. 새 야생동물 기술의 시연으로 소개하지 않는다.",
+            "directorPoint": "아름다운 근접 화면 뒤에 촬영을 가능하게 한 소유·훈련·관리의 조건을 함께 남길 수 있다. 화면의 친밀함과 장소의 제도를 동시에 읽게 하는 수법이다.",
+            "critique": "수중 장면을 야생에서 자유롭게 교감하거나 실제 위험이 사라졌다는 증거로 읽지 않는다. 이미지의 정서와 사유 보호구역의 정치·경제 조건을 구분한다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임"
+            ],
+            "tech": [
+              "영상·필름"
+            ],
+            "theme": [
+              "비인간·생태",
+              "신체·정체성"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "ZKM, 카를스루에, 독일 / Silver Egg·2027년2월21일까지"
+          },
+          "host": "www.jessicasegall.com",
+          "image": "images/2026-11-29-05.jpg",
+          "imageFallback": "https://zkm.de/system/files/field_media_image/2026/06/05/142126/Jessica-Segall_uncommon-intimacy_2018_still-C-Jessica_Segall_ZKM-SE.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://zkm.de/de/presse/silver-egg-die-sinnlichkeit-der-medienkunst",
+            "sourceUrl": "https://zkm.de/system/files/field_media_image/2026/06/05/142126/Jessica-Segall_uncommon-intimacy_2018_still-C-Jessica_Segall_ZKM-SE.jpg",
+            "kind": "film-still",
+            "credit": "© Jessica Segall / 촬영 Steve Romano·사운드 Iddo Aharony / ZKM 공식 스틸",
+            "caption": "(un)common intimacy, 2018의 공식 영화 스틸. 2026 현장이나 야생동물 교감 기술 시연 사진이 아니다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "푸른 물속에서 호랑이의 발과 인간의 손이 가까이 마주하는 장면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2018,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "(un)common intimacy",
+            "identityRationale": "사유 야생동물 보호구역에서 촬영한 7분48초 두 채널 비디오 설치다. 인간과 포식자의 신체적 근접을 통해 보호와 소유가 뒤얽힌 조건을 묻는 영상·퍼포먼스 경계 사례다. 작가는 동물 취급 훈련을 거쳐 촬영 장소에 들어갔다고 기록한다. Steve Romano의 촬영과 Iddo Aharony의 사운드가 신체의 접촉을 매체 경험으로 구성한다.",
+            "evidence": [
+              "https://www.jessicasegall.com/video",
+              "https://zkm.de/de/presse/silver-egg-die-sinnlichkeit-der-medienkunst"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2018 / ZKM Silver Egg 현재 재전시 / 2026-11-30 조사·보충",
+            "productionCredits": {
+              "camera": "Steve Romano",
+              "sound": "Iddo Aharony"
+            },
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-29-05"
+        },
+        {
+          "originalTitle": "Morning Mirror/Evening Mirror",
+          "creator": "LaTurbo Avedon",
+          "title": "가상 거울을 웹페이지 위의 방으로 연다",
+          "publishedAt": "2021 / artport 2026 현재 재전시 / 2026-11-30 조사·보충",
+          "url": "https://whitney.org/exhibitions/laturbo-avedon",
+          "description": "가상 거울 프레임 안에서 3D 아파트를 통과하는 열네 영상으로 구성된 웹 작품이다. 아바타가 거주하는 공간과 실제 컴퓨터 앞의 공간을 겹쳐 읽는다.",
+          "insight": {
+            "mechanism": "일출·일몰용 일곱 장면씩이 요일에 따라 섞여 재생되도록 구성됐다. 웹사이트 위에 겹친 거울은 반사 표면인 동시에 다른 방을 보는 창이 된다.",
+            "whyNow": "2021년 원래 공개 기간은 끝났지만 현재 artport 25주년 전시와 작가 음성 가이드가 다시 다룬다. 오늘 일출에 자동 실행되는 현황으로 설명하지 않는다.",
+            "directorPoint": "배경을 화면 전체로 교체하는 대신 기존 정보 화면 위에 거울의 작은 창을 얹을 수 있다. 무엇이 반사되고 무엇이 만들어진 방인지 관객이 비교하게 한다.",
+            "critique": "실제 웹캠을 비추는 거울이 아니라 제작된 가상 장면이다. 아바타 저자의 가상 정체성과 현실 인물의 얼굴 인식을 혼동하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감",
+              "시간감"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "영상·필름"
+            ],
+            "theme": [
+              "신체·정체성",
+              "지각·반사"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국 / artport 25주년 전시·2027년3월28일까지"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-11-29-06.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/826161/large_AP_2021_1.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/laturbo-avedon",
+            "sourceUrl": "https://whitneymedia.org/assets/image/826161/large_AP_2021_1.jpg",
+            "kind": "artwork",
+            "credit": "LaTurbo Avedon / 공식 작품 자료",
+            "caption": "Whitney가 제공한 2021년 일출 장면 스크린샷. 거울 안의 가상 방과 바깥 웹페이지가 모두 작품의 맥락이다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "Whitney 웹사이트 위 황금빛 타원 거울 안에 책상 앞 아바타의 뒷모습이 비치는 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2021,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Morning Mirror/Evening Mirror",
+            "identityRationale": "가상 거울 프레임 안에서 3D 아파트를 통과하는 열네 영상으로 구성된 웹 작품이다. 아바타가 거주하는 공간과 실제 컴퓨터 앞의 공간을 겹쳐 읽는다. 일출·일몰용 일곱 장면씩이 요일에 따라 섞여 재생되도록 구성됐다. 웹사이트 위에 겹친 거울은 반사 표면인 동시에 다른 방을 보는 창이 된다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/laturbo-avedon",
+              "https://whitney.org/guides/147"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2021 / artport 2026 현재 재전시 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-29-06"
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "행위하는 물질: 움직임 하나가 전체 표면의 질서를 바꿀 때",
+        "keywords": [
+          "관객의 역할",
+          "작동 원리",
+          "기록과 시점"
+        ],
+        "sections": [
+          {
+            "heading": "기술 목록보다 연결을 먼저 본다",
+            "body": "리니어 모터·전자제어·프로젝션·사운드가 함께 쓰이지만, 작품의 중심은 이웃한 구조에 움직임이 전달되는 관계다. 삼각형 금속 구조와 탄성 천이 연속 표면을 이루는 조건을 먼저 읽는다."
+          },
+          {
+            "heading": "완전한 동기화 대신 중첩을 택한다",
+            "body": "한 부분의 변화는 옆으로 전달되고 다른 운동과 포개진다. 모든 모듈이 같은 박자로 반응하는 장면과 달리 전체 흐름은 여러 변화가 만나는 결과다. 연출 응용에서는 전달·지연·겹침이 서로 구분돼야 한다."
+          },
+          {
+            "heading": "관객의 개입을 설명하되 센서를 추정하지 않는다",
+            "body": "관객의 작은 개입이 퍼진다는 기관 설명은 확인됐지만 특정 센서의 종류와 매핑은 공개되지 않았다. 관객의 감정이나 뇌파를 읽는다고 덧붙이지 않는다. 생명성은 살아 있는 유기체라는 판정과 다르다."
+          },
+          {
+            "heading": "작품 표기와 전시 맥락의 역할을 나눈다",
+            "body": "작품 원장은 2026년·재료·치수를, 주최기관 관람 안내는 문화역서울284의 기간과 배치를 확인한다. 같은 기관의 두 자료를 독립 실험으로 설명하지 않았다. 사용 이미지는 계획 프리뷰이며 29일호는 30일에 실제 조사·보충했다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Unfold X — 특정 작품의 연도·매체·작동 원리",
+            "url": "https://unfoldx.org/program/%ea%b9%80%ec%a0%95%ed%99%98/"
+          },
+          {
+            "label": "Unfold X 관람 안내 — 전시 장소·기간·배치(같은 기관 자료)",
+            "url": "https://unfoldx.org/visit/"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "각 작품은 정보를 감각으로 옮기는 서로 다른 경로를 택한다. Behaving Matter · Blurscape for Walla의 신작을 올해 다시 소개된 자료와 비교하되, 물리적 움직임·입력에 대한 반응·사전에 제작된 영상의 차이를 남긴다.",
+        "itemIds": [
+          "2026-11-29-01",
+          "2026-11-29-02",
+          "2026-11-29-03",
+          "2026-11-29-04",
+          "2026-11-29-05",
+          "2026-11-29-06"
+        ]
+      },
+      "backfilledAt": "2026-11-30T09:38:13+09:00"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "연결을 감각하는 몸과 느린 표면",
+      "summary": "2026-11-30 실제 조사·보충. 2026 신작 2개와 올해 재전시·재소개 4개를 구분한다. 제작 연도가 확인되지 않은 자료는 미확인으로 표시하고, 생성 과정·완성 영상·실물 운동·관객 참여를 같은 기술로 묶지 않는다.",
+      "items": [
+        {
+          "originalTitle": "Over-Resonance",
+          "creator": "둘(dul)",
+          "title": "몸을 숨겨야 끊어지는 보이지 않는 소리의 연결",
+          "publishedAt": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+          "url": "https://unfoldx.org/program/%eb%91%98/",
+          "description": "48채널 음장 안에서 관객 사이의 연결과 감지에서 벗어나는 몸짓을 경험하는 사운드 설치다. 연결의 강요와 주체성이라는 질문을 청취 위치로 옮긴다.",
+          "insight": {
+            "mechanism": "뎁스 카메라가 위치를 포착하면 스피커 배열이 관객 사이에 음향선을 구성한다. 선 위에서는 소리가 커지고 벗어나면 작아지며, 몸을 웅크리거나 눕는 자세가 감지 관계를 바꾼다.",
+            "whyNow": "주최기관이 2026년 신작과 48채널 구성을 명시했다. 현재 전시의 공간 배치와 작품의 입력·피드백을 함께 확인했다.",
+            "directorPoint": "연결에 참여하는 동작뿐 아니라 연결을 거부하는 동작을 설계할 수 있다. 소리를 향해 다가가는 대신 소리에서 빠져나오는 자세가 장면의 목표가 된다.",
+            "critique": "사람으로 인식되지 않아야 벗어난다는 것은 작품이 설정한 조건이다. 특정 자세가 모든 신체에 같은 방식으로 작동하거나 인식의 편향을 해결한다고 단정하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "청각",
+              "신체·움직임",
+              "공간감"
+            ],
+            "tech": [
+              "센서·인터랙션",
+              "공간음향"
+            ],
+            "theme": [
+              "인간-기계 관계",
+              "권력·감시"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국 / Unfold X 2026·11월26일–12월9일"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-11-28-01.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/artist-5-thumb.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%eb%91%98/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-5-thumb.jpg",
+            "kind": "artwork",
+            "credit": "둘(dul) / 공식 작품 자료",
+            "caption": "주최기관이 제공한 스피커 구조와 관객의 관계를 보여 주는 작품 프리뷰. 계획 렌더링으로 읽으며 실제 설치 촬영으로 주장하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "트러스와 여러 스피커가 둘러싼 구조 안에서 사람이 걷는 회색 계획 렌더링"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Over-Resonance",
+            "identityRationale": "48채널 음장 안에서 관객 사이의 연결과 감지에서 벗어나는 몸짓을 경험하는 사운드 설치다. 연결의 강요와 주체성이라는 질문을 청취 위치로 옮긴다. 뎁스 카메라가 위치를 포착하면 스피커 배열이 관객 사이에 음향선을 구성한다. 선 위에서는 소리가 커지고 벗어나면 작아지며, 몸을 웅크리거나 눕는 자세가 감지 관계를 바꾼다.",
+            "evidence": [
+              "https://unfoldx.org/program/%eb%91%98/",
+              "https://unfoldx.org/visit/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-28-01"
+        },
+        {
+          "originalTitle": "Largo",
+          "creator": "고휘(KoHui)",
+          "title": "말하는 대형 화면을 도시의 소리를 듣는 표면으로 바꾼다",
+          "publishedAt": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+          "url": "https://unfoldx.org/program/%ea%b3%a0%ed%9c%98/",
+          "description": "주변 소리를 축적해 가상의 파사드로 만드는 3분 단채널 영상이다. 도시 스크린의 빠르고 일방적인 송출을 느린 수신이라는 구상으로 전환한다.",
+          "insight": {
+            "mechanism": "소리가 시간에 따라 쌓이며 이미지의 표면과 텍스처를 형성한다. 멀리서 하나의 면으로 보이는 표면을 가까이에서는 관계의 층으로 읽게 한다.",
+            "whyNow": "2026년 제작과 도시 스크린 프로그램 수록을 주최기관이 명시한다. 작가의 현재 전시 일정도 Unfold X 참여를 확인한다.",
+            "directorPoint": "낱개의 소리를 즉시 번쩍이는 효과에 대응시키기보다 오랜 누적이 화면의 밀도를 바꾸게 할 수 있다. 관찰 거리에 따라 정보의 단위를 다르게 만든다.",
+            "critique": "공식 매체 표기는 3분 비디오다. 소리를 수집한다는 제작 구상을 모든 상영 장소에서 라이브 마이크가 작동한다는 기술 사양으로 확대하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "데이터·시각화"
+            ],
+            "theme": [
+              "도시·공동체",
+              "기억·아카이브"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국 / Unfold X 2026·11월26일–12월9일"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-11-28-02.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/artist-1-1.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%ea%b3%a0%ed%9c%98/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-1-1.jpg",
+            "kind": "artwork",
+            "credit": "고휘(KoHui) / 공식 작품 자료",
+            "caption": "Largo의 공식 영상 프리뷰. 현장 파사드나 라이브 소리 센서 사진과 구분한다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "회색 반투명한 곡선과 표면이 겹쳐 만들어진 영상 화면"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Largo",
+            "identityRationale": "주변 소리를 축적해 가상의 파사드로 만드는 3분 단채널 영상이다. 도시 스크린의 빠르고 일방적인 송출을 느린 수신이라는 구상으로 전환한다. 소리가 시간에 따라 쌓이며 이미지의 표면과 텍스처를 형성한다. 멀리서 하나의 면으로 보이는 표면을 가까이에서는 관계의 층으로 읽게 한다.",
+            "evidence": [
+              "https://unfoldx.org/program/%ea%b3%a0%ed%9c%98/",
+              "https://www.kohui.xyz/",
+              "https://unfoldx.org/visit/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / 2026 신작·Unfold X 현재 전시 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-28-02"
+        },
+        {
+          "originalTitle": "Troposphere",
+          "creator": "Damien Looney",
+          "title": "아주 느린 변화가 체류 시간을 묻는다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+          "url": "https://archive.file.org.br/obras-artisticas/troposphere/",
+          "description": "소리와 이미지가 매우 천천히 변하는 장시간 비상호작용 작품이다. 사건의 밀도보다 관객이 변화에 머무는 속도를 살피는 사례로 수록한다.",
+          "insight": {
+            "mechanism": "공식 설명이 확인하는 것은 장시간의 구성과 느리게 변하는 시청각 요소다. 특정 기상 관측값이나 센서 입력은 제시돼 있지 않다.",
+            "whyNow": "FILE 2026 수록과 작품별 프리뷰는 확인했지만 제작 연도는 별도로 확인되지 않았다. 올해 발표된 신작으로 바꾸지 않고 재소개한다.",
+            "directorPoint": "변화를 크게 만드는 대신 두 상태 사이의 차이가 드러날 만큼 관객의 체류 시간을 확보할 수 있다. 빠른 컷의 반대편에 있는 지속의 수법이다.",
+            "critique": "공식 설명이 짧아 정확한 길이·코드·소리와 영상의 대응 규칙을 확정할 수 없다. 제목만으로 대기 측정이나 과학 시뮬레이션이라고 설명하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름"
+            ],
+            "theme": [
+              "정보·불확실성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질 / FILE 2026·10월11일 종료"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-11-28-03.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/07/05230550/file-sao-paulo-2026-damien-looney-troposphere-dimensao-randomica.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/troposphere/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/07/05230550/file-sao-paulo-2026-damien-looney-troposphere-dimensao-randomica.jpg",
+            "kind": "artwork",
+            "credit": "Damien Looney / 공식 작품 자료",
+            "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "짙은 빨강에서 분홍으로 층이 겹치는 추상 영상 프리뷰"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Troposphere",
+            "identityRationale": "소리와 이미지가 매우 천천히 변하는 장시간 비상호작용 작품이다. 사건의 밀도보다 관객이 변화에 머무는 속도를 살피는 사례로 수록한다. 공식 설명이 확인하는 것은 장시간의 구성과 느리게 변하는 시청각 요소다. 특정 기상 관측값이나 센서 입력은 제시돼 있지 않다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/troposphere/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-28-03"
+        },
+        {
+          "originalTitle": "Q(a,v,7,m,m2,d4a-21,7,16,13,31,55)",
+          "creator": "David Young",
+          "title": "양자 계산의 데이터를 설명도 대신 감각의 선으로 읽는다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+          "url": "https://archive.file.org.br/obras-artisticas/qav7mm2d4a-21716133155/",
+          "description": "실제 양자 컴퓨터의 데이터를 작가의 코드로 탐색한 드로잉이다. 수학적 증명 대신 계산 결과와 감각적으로 만나는 비상호작용 작업이다.",
+          "insight": {
+            "mechanism": "FILE는 얽힌 큐비트와 탈동조화 잡음의 데이터를 시각 패턴으로 탐색한다고 설명한다. 출력은 수치 자체가 아니라 작가가 설계한 시각적 해석이다.",
+            "whyNow": "FILE 2026 전시 기록에서 특정 제목과 이미지가 확인된다. 전시 수록 연도와 확인되지 않은 제작 연도를 구분했다.",
+            "directorPoint": "측정값을 읽기 쉬운 그래프로 바꾸는 대신 선의 밀도와 중첩을 통해 데이터와 머무는 시간을 만들 수 있다. 해석의 규칙은 별도로 밝혀야 한다.",
+            "critique": "아름다운 형상을 양자 현상의 직접 사진이나 과학적 정확성의 증거로 보지 않는다. 공개 설명에는 데이터 취득·검증의 상세 절차가 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각"
+            ],
+            "tech": [
+              "데이터·시각화"
+            ],
+            "theme": [
+              "정보·불확실성",
+              "지각·반사"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질 / FILE 2026·10월11일 종료"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-11-28-04.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/07/05230809/file-sao-paulo-2026-david-young-qav7mm2d4a-21716133155-dimensao-randomica.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/qav7mm2d4a-21716133155/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/07/05230809/file-sao-paulo-2026-david-young-qav7mm2d4a-21716133155-dimensao-randomica.jpg",
+            "kind": "artwork",
+            "credit": "David Young / 공식 작품 자료",
+            "caption": "공식 원문에 특정 작품의 이미지로 수록된 프리뷰. 현장 촬영 여부가 명시되지 않은 자료를 현재 전시장 사진으로 설명하지 않는다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "노란 선이 겹치며 곡선과 짙은 밀도 차이를 만드는 드로잉"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Q(a,v,7,m,m2,d4a-21,7,16,13,31,55)",
+            "identityRationale": "실제 양자 컴퓨터의 데이터를 작가의 코드로 탐색한 드로잉이다. 수학적 증명 대신 계산 결과와 감각적으로 만나는 비상호작용 작업이다. FILE는 얽힌 큐비트와 탈동조화 잡음의 데이터를 시각 패턴으로 탐색한다고 설명한다. 출력은 수치 자체가 아니라 작가가 설계한 시각적 해석이다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/qav7mm2d4a-21716133155/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 재소개·행사 종료 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-28-04"
+        },
+        {
+          "originalTitle": "Exoskeleton",
+          "creator": "Stelarc",
+          "title": "팔의 제스처를 여섯 다리의 보행으로 바꾼다",
+          "publishedAt": "1988/98(ZKM 표기) / Silver Egg 현재 재전시 / 2026-11-30 조사·보충",
+          "url": "https://stelarc.org/_activity-20227.php",
+          "description": "몸을 중심에 둔 공압식 여섯 다리 보행 장치다. 신체의 동작과 기계의 이동이 맞물리는 퍼포먼스·로보틱스 경계 사례다.",
+          "insight": {
+            "mechanism": "작가 기록은 팔 움직임이 전후·옆 이동과 제자리 회전 등 장치의 보행을 이끈다고 설명한다. 상체를 지탱하는 회전대와 확장된 팔의 조작기가 몸의 동작 범위를 다시 조직한다.",
+            "whyNow": "ZKM은 현재 Silver Egg에 이 장치를 수록하고 공식 전시 사진을 제공한다. 연도는 기관의 1988/98 표기를 그대로 공개하며 현재 신작으로 부르지 않는다.",
+            "directorPoint": "배우가 장치를 운전하는 손잡이를 감추기보다 몸짓 자체가 큰 구조의 보행이 되는 대응을 보이게 할 수 있다. 소리도 공압·기계 운동의 결과로 남긴다.",
+            "critique": "사진은 전시된 장치의 기록이다. 현재 전시에서 매일 작가가 탑승해 공연한다고 주장하지 않는다. 기계를 자율 AI나 사고를 읽는 로봇으로 설명하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "신체·움직임",
+              "공간감"
+            ],
+            "tech": [
+              "로보틱스",
+              "키네틱·기계장치"
+            ],
+            "theme": [
+              "인간-기계 관계"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "ZKM, 카를스루에, 독일 / Silver Egg·2027년2월21일까지"
+          },
+          "host": "stelarc.org",
+          "image": "images/2026-11-28-05.jpg",
+          "imageFallback": "https://zkm.de/system/files/field_media_image/2026/07/02/141716/2026_Sivler_Egg_ZKM_Preview_265.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://zkm.de/de/presse/silver-egg-die-sinnlichkeit-der-medienkunst",
+            "sourceUrl": "https://zkm.de/system/files/field_media_image/2026/07/02/141716/2026_Sivler_Egg_ZKM_Preview_265.jpg",
+            "kind": "installation",
+            "credit": "© Stelarc / © ZKM | Zentrum für Kunst und Medien Karlsruhe, 사진 Felix Grünschloß",
+            "caption": "ZKM Silver Egg의 Exoskeleton 설치 기록. 작가가 탑승해 공연하는 사진과 구분한다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "관람객 사이 전시장 중앙에 놓인 금속 여섯 다리 보행 장치"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 1998,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Exoskeleton",
+            "identityRationale": "몸을 중심에 둔 공압식 여섯 다리 보행 장치다. 신체의 동작과 기계의 이동이 맞물리는 퍼포먼스·로보틱스 경계 사례다. 작가 기록은 팔 움직임이 전후·옆 이동과 제자리 회전 등 장치의 보행을 이끈다고 설명한다. 상체를 지탱하는 회전대와 확장된 팔의 조작기가 몸의 동작 범위를 다시 조직한다.",
+            "evidence": [
+              "https://stelarc.org/_activity-20227.php",
+              "https://zkm.de/de/presse/silver-egg-die-sinnlichkeit-der-medienkunst"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "1988/98(ZKM 표기) / Silver Egg 현재 재전시 / 2026-11-30 조사·보충",
+            "productionCredits": {
+              "conceptPerformance": "Stelarc",
+              "walkingMachineDesignConstruction": [
+                "Tom Diekmann",
+                "Stefan Doepner",
+                "Gwendolin Taube"
+              ],
+              "electronicsProgramming": "Lars Vaupel",
+              "technicalAssistance": "Joy Wagner",
+              "manipulatorConstruction": "Jan Cummerow",
+              "manipulatorProgramming": "Ulf Freyhoff",
+              "computerSimulation": "Steve Middleton"
+            },
+            "yearNote": "workYear=1998은 장치 판본을 가리킨다. ZKM 캡션 1988/98을 publishedAt에 그대로 보존하며 초기 연혁을 추정하지 않는다.",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-28-05"
+        },
+        {
+          "originalTitle": "Liquid Crystal",
+          "creator": "Rick Silva",
+          "title": "자연의 표면을 젖히자 화면과 자원의 관계가 드러난다",
+          "publishedAt": "2023 / artport 2026 현재 재전시 / 2026-11-30 조사·보충",
+          "url": "https://whitney.org/exhibitions/rick-silva",
+          "description": "흙·모래·눈·얼음 같은 표면을 손으로 밀어 내면 그 아래의 합성 영상 화면이 드러나는 일곱 영상의 웹 작품이다. 자연과 기술을 분리하는 대신 매체가 쓰는 물질을 다시 보게 한다.",
+          "insight": {
+            "mechanism": "요일마다 한 편씩인 영상은 실제 자연 표면과 그 아래 화면의 패턴을 교차시킨다. 손의 노동이 전자 장치와 자연 자원의 관계를 암시한다.",
+            "whyNow": "원래 2023년 Sunrise/Sunset 공개 기간과 현재 artport 25주년 재전시를 구분했다. 전시 목록은 특정 제목과 프로젝트 링크를 명시한다.",
+            "directorPoint": "완성된 스크린을 마법처럼 등장시키기보다 그것을 덮은 재료를 손으로 걷어 내는 시간을 둘 수 있다. 물질의 저항과 노동이 이미지가 드러나는 속도를 만든다.",
+            "critique": "실제 채굴·공급망의 전 과정을 증명하는 다큐멘터리는 아니다. 액정의 물질성을 참조하는 은유를 친환경 성능이나 실시간 자연 센싱의 증거로 바꾸지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임",
+              "시간감"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "영상·필름"
+            ],
+            "theme": [
+              "노동·산업",
+              "비인간·생태"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국 / artport 25주년 전시·2027년3월28일까지"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-11-28-06.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/828754/large_AP_2023_2.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/rick-silva",
+            "sourceUrl": "https://whitneymedia.org/assets/image/828754/large_AP_2023_2.jpg",
+            "kind": "artwork",
+            "credit": "Rick Silva / 공식 작품 자료",
+            "caption": "Whitney가 2023년 일출 장면으로 제공한 공식 스크린샷. 화면을 덮은 자연 표면을 손으로 젖히는 영상의 기록이다.",
+            "checkedAt": "2026-11-30T09:38:13+09:00",
+            "usageBasis": "출처·권리자를 명시한 비상업적 비평용 축소 프리뷰. 공개 자료를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 원본 비율을 유지하고 크롭·내용 수정을 하지 않았다.",
+            "alt": "땅의 표면을 손으로 밀어 내며 그 아래 다채로운 화면 패턴이 드러나는 작품 스크린샷"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2023,
+            "researchedAt": "2026-11-30T09:38:13+09:00",
+            "identity": "Liquid Crystal",
+            "identityRationale": "흙·모래·눈·얼음 같은 표면을 손으로 밀어 내면 그 아래의 합성 영상 화면이 드러나는 일곱 영상의 웹 작품이다. 자연과 기술을 분리하는 대신 매체가 쓰는 물질을 다시 보게 한다. 요일마다 한 편씩인 영상은 실제 자연 표면과 그 아래 화면의 패턴을 교차시킨다. 손의 노동이 전자 장치와 자연 자원의 관계를 암시한다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/rick-silva",
+              "https://whitney.org/exhibitions/artport-25"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2023 / artport 2026 현재 재전시 / 2026-11-30 조사·보충",
+            "backfilledOn": "2026-11-30"
+          },
+          "id": "2026-11-28-06"
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "과공명: 연결을 거부하는 몸의 자세",
+        "keywords": [
+          "관객의 역할",
+          "작동 원리",
+          "기록과 시점"
+        ],
+        "sections": [
+          {
+            "heading": "연결을 감각의 조건으로 만든다",
+            "body": "관객 사이에 소리의 선을 만들어 연결을 들리게 한다. 관계를 설명하는 그래픽 대신 몸이 서 있는 위치가 연결의 강도를 바꾸는 구조다. 주최기관의 특정 작품 기록에서 48채널 구성과 뎁스 카메라 입력을 확인했다."
+          },
+          {
+            "heading": "참여의 반대 동작을 설계한다",
+            "body": "선에서 벗어나거나 몸을 웅크리는 행위는 참여의 실패가 아니라 연결을 거부하는 시도다. 무엇을 누르면 켜지는가뿐 아니라 어떻게 하면 감지에서 빠져나올 수 있는가가 관객의 질문이 된다."
+          },
+          {
+            "heading": "소외의 역설을 남긴다",
+            "body": "감지되지 않는 순간을 자유의 완성으로 닫지 않는다. 작품은 시스템의 내부자 지위를 잃는 것을 오류가 되는 상황과 연결한다. 특정 자세가 인식 편향을 해결한다는 주장이 아니라 기술과 주체성 사이의 긴장을 만든다."
+          },
+          {
+            "heading": "공식 설계와 실제 경험을 구분한다",
+            "body": "이미지는 주최기관의 계획 프리뷰이며 현장 촬영을 주장하지 않는다. 작품 페이지는 매체와 작동, 관람 안내는 전시 기간·장소·배치를 확인하는 역할이다. 두 문서는 같은 주최기관 자료로 독립 취재 두 건이 아니다. 28일호는 30일에 조사해 보충했다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Unfold X — 특정 작품의 연도·매체·작동 원리",
+            "url": "https://unfoldx.org/program/%eb%91%98/"
+          },
+          {
+            "label": "Unfold X 관람 안내 — 전시 장소·기간·배치(같은 기관 자료)",
+            "url": "https://unfoldx.org/visit/"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "각 작품은 정보를 감각으로 옮기는 서로 다른 경로를 택한다. Over-Resonance · Largo의 신작을 올해 다시 소개된 자료와 비교하되, 물리적 움직임·입력에 대한 반응·사전에 제작된 영상의 차이를 남긴다.",
+        "itemIds": [
+          "2026-11-28-01",
+          "2026-11-28-02",
+          "2026-11-28-03",
+          "2026-11-28-04",
+          "2026-11-28-05",
+          "2026-11-28-06"
+        ]
+      },
+      "backfilledAt": "2026-11-30T09:38:13+09:00"
+    },
+    {
       "date": "2026-11-27",
       "title": "보이는 형태 뒤의 정보와 움직임",
       "summary": "2026년 소프트웨어 신작 Ex Nihilo (Cosmos), 현재 다시 전시되는 소프트 로봇·웹 작품·영화, FILE의 코드 기반 영상을 읽는다. 신작 1개와 재소개 5개를 구분하고 제작·판본 연도를 표시했다. 온라인 공동 공개 한 편의 전시 지역은 작가 거주지로 추정하지 않고 미상으로 남겼다.",
@@ -30331,7 +31655,7 @@
       }
     }
   ],
-  "generatedAt": "2026-11-27T00:46:32+09:00",
+  "generatedAt": "2026-11-30T09:38:13+09:00",
   "schemaVersion": 2,
   "editorialPolicy": {
     "strictFrom": "2026-10-20",
