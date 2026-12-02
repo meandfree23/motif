@@ -1,6 +1,452 @@
 {
   "issues": [
     {
+      "date": "2026-12-02",
+      "title": "몸에 닿는 표면과 화면의 시간표",
+      "summary": "서울의 소프트 로봇과 심해 애니메이션, Whitney의 웹 시간표, FILE에서 소개한 빛의 영상과 등반 게임을 살핀다.",
+      "items": [
+        {
+          "id": "2026-12-02-01",
+          "originalTitle": "Soft Corner",
+          "creator": "박은영",
+          "title": "집의 구석을 차지하는 느린 로봇",
+          "publishedAt": "2026 / Unfold X 2026 현재 전시",
+          "url": "https://unfoldx.org/program/%eb%b0%95%ec%9d%80%ec%98%81/",
+          "description": "TPU 필름과 천, 솔레노이드 밸브를 사용하는 소프트 로봇 설치다. 가까운 미래의 집을 꾸려 로봇이 일상에 머무는 방식을 묻는다.",
+          "insight": {
+            "mechanism": "부드러운 재료와 주름으로 단단한 로봇과 다른 표면을 만든다. 공예 재료와 전자 부품이 실내의 오브제로 만난다.",
+            "whyNow": "서울 Unfold X가 급진적인 소프트 로봇 연작의 2026년 신작으로 소개했다.",
+            "directorPoint": "가전의 효용을 보여 주는 대신 피부와 닮은 표면과 작은 형태 변화를 배치하면 기계가 공간의 분위기에 어떻게 관여하는지 드러난다.",
+            "critique": "공개 설명에는 이 전시의 센서 입력과 동작 순서가 상세히 나와 있지 않다. 연작의 소파가 가진 기능을 이 판본에 그대로 적용할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감"
+            ],
+            "tech": [
+              "로보틱스",
+              "키네틱·기계장치"
+            ],
+            "theme": [
+              "인간-기계 관계"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": "서울, 한국",
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-12-02-01.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/08-1152x1536.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%eb%b0%95%ec%9d%80%ec%98%81/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/08-1152x1536.jpg",
+            "kind": "documentation",
+            "credit": "박은영 / Unfold X 공식 자료",
+            "caption": "흰 주름이 이어지는 작품 표면의 공식 세부 사진",
+            "checkedAt": "2026-12-02T10:32:05+09:00",
+            "usageBasis": "출처와 저자를 표기한 비상업적 비평용 작품 프리뷰. 공식 공개를 별도 라이선스로 간주하지 않는다.",
+            "alt": "흰 주름이 이어지는 작품 표면의 공식 세부 사진"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-02T10:32:05+09:00",
+            "identity": "Soft Corner",
+            "identityRationale": "TPU 필름과 천, 솔레노이드 밸브를 사용하는 소프트 로봇 설치다. 가까운 미래의 집을 꾸려 로봇이 일상에 머무는 방식을 묻는다. 부드러운 재료와 주름으로 단단한 로봇과 다른 표면을 만든다. 공예 재료와 전자 부품이 실내의 오브제로 만난다.",
+            "evidence": [
+              "https://unfoldx.org/program/%eb%b0%95%ec%9d%80%ec%98%81/",
+              "https://unfoldx.org/visit/",
+              "https://eunyoungpark.kr/works/pleats-interior-scenes-with-soft-and-affective-robots"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / Unfold X 2026 현재 전시"
+          }
+        },
+        {
+          "id": "2026-12-02-02",
+          "originalTitle": "HAERA-Entangled World",
+          "creator": "김보슬",
+          "title": "심해 도시를 빚는 몸과 그래픽",
+          "publishedAt": "2026 / Unfold X 2026 현재 전시",
+          "url": "https://unfoldx.org/program/%ea%b9%80%eb%b3%b4%ec%8a%ac/",
+          "description": "해수면 상승 이후 심해로 옮겨 간 인류를 상상하는 3분 30초 단채널 3D 애니메이션이다.",
+          "insight": {
+            "mechanism": "3D 그래픽, AI, 모션 캡처를 결합해 인간과 비인간이 섞인 수중 도시를 구성한다.",
+            "whyNow": "Unfold X의 2026년 전시 및 도심 스크린 프로그램에서 확인한 신작이다.",
+            "directorPoint": "배경과 인물에 같은 유기적 형태를 반복 배치하면 도시 전체에 하나의 생태가 자라는 느낌을 줄 수 있다.",
+            "critique": "유기적으로 성장하는 도시는 작품 속 설정이다. 기관 자료만으로 각 쇼트에 쓰인 도구나 실시간 반응 여부를 판정할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "생성AI"
+            ],
+            "theme": [
+              "비인간·생태",
+              "기후·환경"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-12-02-02.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/02-%EA%B9%80%EB%B3%B4%EC%8A%AC-1536x698.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%ea%b9%80%eb%b3%b4%ec%8a%ac/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/02-%EA%B9%80%EB%B3%B4%EC%8A%AC-1536x698.jpg",
+            "kind": "film-still",
+            "credit": "김보슬 / Unfold X 공식 자료",
+            "caption": "푸른 수중 풍경에 반투명한 형상이 떠 있는 영상 스틸",
+            "checkedAt": "2026-12-02T10:32:05+09:00",
+            "usageBasis": "출처와 저자를 표기한 비상업적 비평용 작품 프리뷰. 공식 공개를 별도 라이선스로 간주하지 않는다.",
+            "alt": "푸른 수중 풍경에 반투명한 형상이 떠 있는 영상 스틸"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-02T10:32:05+09:00",
+            "identity": "HAERA-Entangled World",
+            "identityRationale": "해수면 상승 이후 심해로 옮겨 간 인류를 상상하는 3분 30초 단채널 3D 애니메이션이다. 3D 그래픽, AI, 모션 캡처를 결합해 인간과 비인간이 섞인 수중 도시를 구성한다.",
+            "evidence": [
+              "https://unfoldx.org/program/%ea%b9%80%eb%b3%b4%ec%8a%ac/",
+              "https://unfoldx.org/visit/",
+              "https://unfoldx.org/program/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / Unfold X 2026 현재 전시"
+          }
+        },
+        {
+          "id": "2026-12-02-03",
+          "originalTitle": "Tumbleweeds",
+          "creator": "Sara Ludy",
+          "title": "사막에서 반사된 빛이 웹의 별자리가 된다",
+          "publishedAt": "2022 / artport 2026 재소개",
+          "url": "https://whitney.org/exhibitions/sara-ludy",
+          "description": "뉴멕시코 사막의 퍼포먼스와 브라우저의 빛 지도를 연결한 웹 작품이다.",
+          "insight": {
+            "mechanism": "작가는 유리 조각을 매단 회전초에서 반사된 빛을 짧게 촬영해 온라인 지도에 더했다. 최종 지도는 일출과 일몰 화면을 정적인 점으로 합쳤다.",
+            "whyNow": "2022년 원래 커미션을 Whitney의 2026년 artport 회고가 다시 소개한다.",
+            "directorPoint": "현장과 화면을 같은 축척으로 옮기는 대신 빛만 연결해 두 장소의 거리감과 시간 차이를 드러낼 수 있다.",
+            "critique": "양자 중첩은 작가의 참조다. 지도는 실시간 위치 추적 자료나 물리 현상의 증명이 아니다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "데이터·시각화"
+            ],
+            "theme": [
+              "지각·반사",
+              "비인간·생태"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-12-02-03.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/827715/large_ludy_sunset.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/sara-ludy",
+            "sourceUrl": "https://whitneymedia.org/assets/image/827715/large_ludy_sunset.jpg",
+            "kind": "artwork",
+            "credit": "Sara Ludy / Whitney 공식 자료",
+            "caption": "검은 화면에서 여러 색의 빛 자취가 흐르는 일몰 판본 스크린샷",
+            "checkedAt": "2026-12-02T10:32:05+09:00",
+            "usageBasis": "출처와 저자를 표기한 비상업적 비평용 작품 프리뷰. 공식 공개를 별도 라이선스로 간주하지 않는다.",
+            "alt": "검은 화면에서 여러 색의 빛 자취가 흐르는 일몰 판본 스크린샷"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2022,
+            "researchedAt": "2026-12-02T10:32:05+09:00",
+            "identity": "Tumbleweeds",
+            "identityRationale": "뉴멕시코 사막의 퍼포먼스와 브라우저의 빛 지도를 연결한 웹 작품이다. 작가는 유리 조각을 매단 회전초에서 반사된 빛을 짧게 촬영해 온라인 지도에 더했다. 최종 지도는 일출과 일몰 화면을 정적인 점으로 합쳤다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/sara-ludy",
+              "https://whitney.org/exhibitions/artport-25"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2022 / artport 2026 재소개"
+          }
+        },
+        {
+          "id": "2026-12-02-04",
+          "originalTitle": "Labor of Sleep, Have you been able to change your habits??",
+          "creator": "Elisa Giardina Papa",
+          "title": "잠드는 시간까지 과제로 바꾸는 인터페이스",
+          "publishedAt": "2017 / artport 2026 재소개",
+          "url": "https://whitney.org/exhibitions/labor-of-sleep",
+          "description": "자기 계발 앱의 말투와 형식을 빌린 웹 영상 연작이다. 휴식을 데이터 생산과 자기 관리의 시간으로 바꾸는 관습을 풍자한다.",
+          "insight": {
+            "mechanism": "일출과 일몰에 재생되는 짧은 영상들을 아홉 날의 주기로 배치해 최적화 지시를 반복해서 마주치게 한다.",
+            "whyNow": "2017년 시작된 Whitney 커미션을 현재 artport 전시와 음성 가이드에서 다시 볼 수 있다.",
+            "directorPoint": "앱의 독촉을 설명하는 대신 하루에 같은 형식의 안내를 반복 등장시켜 관객이 시간표의 압력을 직접 느끼게 할 수 있다.",
+            "critique": "가상의 자기 관리 지시는 수면 개선법이나 사용자의 실제 생체 데이터를 수집한 기록과 구별된다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "언어",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "네트워크·웹"
+            ],
+            "theme": [
+              "노동·산업",
+              "권력·감시"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-12-02-04.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/831729/large_AP_2017_5.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/labor-of-sleep",
+            "sourceUrl": "https://whitneymedia.org/assets/image/831729/large_AP_2017_5.jpg",
+            "kind": "artwork",
+            "credit": "Elisa Giardina Papa / Whitney 공식 자료",
+            "caption": "웹페이지 위에 탁자 밑 인물과 화분의 영상이 겹친 일출 스크린샷",
+            "checkedAt": "2026-12-02T10:32:05+09:00",
+            "usageBasis": "출처와 저자를 표기한 비상업적 비평용 작품 프리뷰. 공식 공개를 별도 라이선스로 간주하지 않는다.",
+            "alt": "웹페이지 위에 탁자 밑 인물과 화분의 영상이 겹친 일출 스크린샷"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2017,
+            "researchedAt": "2026-12-02T10:32:05+09:00",
+            "identity": "Labor of Sleep, Have you been able to change your habits??",
+            "identityRationale": "자기 계발 앱의 말투와 형식을 빌린 웹 영상 연작이다. 휴식을 데이터 생산과 자기 관리의 시간으로 바꾸는 관습을 풍자한다. 일출과 일몰에 재생되는 짧은 영상들을 아홉 날의 주기로 배치해 최적화 지시를 반복해서 마주치게 한다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/labor-of-sleep",
+              "https://whitney.org/exhibitions/artport-25",
+              "https://whitney.org/guides/147"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2017 / artport 2026 재소개"
+          }
+        },
+        {
+          "id": "2026-12-02-05",
+          "originalTitle": "Restless Glows",
+          "creator": "Alan Bogana",
+          "title": "몸을 돌보는 빛과 도시를 관리하는 빛",
+          "publishedAt": "2026 / FILE 2026 수록·10월 11일 종료",
+          "url": "https://archive.file.org.br/obras-artisticas/restless-glows/",
+          "description": "빛 기술이 신체와 욕망을 조직하는 방식을 탐색한 2026년 실험 영상 에세이다.",
+          "insight": {
+            "mechanism": "동아시아와 유럽에서 촬영한 실사에 CGI, 모션 캡처 연구, 생성 이미지를 엮는다. 몸 가까이의 장면에서 도시 규모의 조명으로 시야가 이동한다.",
+            "whyNow": "작가 원장의 제작 연도와 FILE 2026의 상파울루 상영 기록을 대조했다.",
+            "directorPoint": "피부 가까이에서 빛을 받는 장면과 건물 사이를 흐르는 빛을 교차 편집해 같은 기술이 거리마다 다르게 작동하는 감각을 만들 수 있다.",
+            "critique": "치료 장면이 등장해도 의료 효과가 검증됐다는 뜻은 아니다. 실사와 합성의 결합은 도시의 조명을 관찰하는 편집 장치다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임"
+            ],
+            "tech": [
+              "영상·필름",
+              "생성AI"
+            ],
+            "theme": [
+              "돌봄·책임",
+              "권력·감시"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-12-02-05.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/07131230/file-sao-paulo-2026-alan-bogana-restless-glow-video-ai-short.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/restless-glows/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/07131230/file-sao-paulo-2026-alan-bogana-restless-glow-video-ai-short.jpg",
+            "kind": "film-still",
+            "credit": "Alan Bogana / FILE 공식 자료",
+            "caption": "산자락과 건물, 물가 앞을 색색의 빛 자취가 지나는 영상 스틸",
+            "checkedAt": "2026-12-02T10:32:05+09:00",
+            "usageBasis": "출처와 저자를 표기한 비상업적 비평용 작품 프리뷰. 공식 공개를 별도 라이선스로 간주하지 않는다.",
+            "alt": "산자락과 건물, 물가 앞을 색색의 빛 자취가 지나는 영상 스틸"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-02T10:32:05+09:00",
+            "identity": "Restless Glows",
+            "identityRationale": "빛 기술이 신체와 욕망을 조직하는 방식을 탐색한 2026년 실험 영상 에세이다. 동아시아와 유럽에서 촬영한 실사에 CGI, 모션 캡처 연구, 생성 이미지를 엮는다. 몸 가까이의 장면에서 도시 규모의 조명으로 시야가 이동한다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/restless-glows/",
+              "https://www.alanbogana.com/portfolio/restlessglows/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / FILE 2026 수록·10월 11일 종료",
+            "productionCredits": {
+              "conceptEditing": "Alan Bogana",
+              "camera": [
+                "Alan Bogana",
+                "Di Fang"
+              ],
+              "soundtrack": "Cassapanca",
+              "cgiAI": [
+                "Alan Bogana",
+                "Giacomo Bompan"
+              ],
+              "butohPerformer": "Flavia Ghisalberti"
+            }
+          }
+        },
+        {
+          "id": "2026-12-02-06",
+          "originalTitle": "Cairn",
+          "creator": "The Game Bakers",
+          "title": "등반 경로를 고르는 일이 이야기의 긴장이 된다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 수록·10월 11일 종료",
+          "url": "https://archive.file.org.br/obras-artisticas/cairn/",
+          "description": "가상의 카미산에서 루트와 자원을 관리하는 등반 게임이다. 화면 속 지형을 플레이어가 읽고 몸의 다음 움직임을 고른다는 점에서 게임의 경계 사례로 다룬다.",
+          "insight": {
+            "mechanism": "플레이어는 오를 경로를 선택하고 피톤과 자원을 관리한다. 벽의 형태와 선택에 따르는 비용이 같은 공간을 다른 경로로 경험하게 한다.",
+            "whyNow": "FILE 2026의 게임 부문 수록 기록과 개발사 설명을 대조했다.",
+            "directorPoint": "등반의 긴장을 카메라 흔들림으로만 전달하는 대신 다음 손잡이와 남은 자원 사이에서 판단할 시간을 만들 수 있다.",
+            "critique": "가상의 규칙으로 구성된 등반 경험이다. 실제 등산 안전이나 장비 사용을 가르치는 자료로 읽을 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감"
+            ],
+            "tech": [
+              "실시간그래픽·게임엔진"
+            ],
+            "theme": [
+              "놀이·게임",
+              "신체·정체성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-12-02-06.jpg",
+          "imageFallback": "https://www.thegamebakers.com/wp-content/uploads/2024/12/01_trueclimbingxp-600x338.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.thegamebakers.com/cairn/",
+            "sourceUrl": "https://www.thegamebakers.com/wp-content/uploads/2024/12/01_trueclimbingxp-600x338.jpg",
+            "kind": "gameplay",
+            "credit": "The Game Bakers / 개발사 공식 스크린샷",
+            "caption": "캐릭터 아바가 붉은 로프를 연결한 채 암벽에 매달린 게임 화면",
+            "checkedAt": "2026-12-02T10:32:05+09:00",
+            "usageBasis": "출처와 저자를 표기한 비상업적 비평용 작품 프리뷰. 공식 공개를 별도 라이선스로 간주하지 않는다.",
+            "alt": "캐릭터 아바가 붉은 로프를 연결한 채 암벽에 매달린 게임 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-12-02T10:32:05+09:00",
+            "identity": "Cairn",
+            "identityRationale": "가상의 카미산에서 루트와 자원을 관리하는 등반 게임이다. 화면 속 지형을 플레이어가 읽고 몸의 다음 움직임을 고른다는 점에서 게임의 경계 사례로 다룬다. 플레이어는 오를 경로를 선택하고 피톤과 자원을 관리한다. 벽의 형태와 선택에 따르는 비용이 같은 공간을 다른 경로로 경험하게 한다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/cairn/",
+              "https://www.thegamebakers.com/cairn/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 수록·10월 11일 종료"
+          }
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "부드러운 구석에서 로봇과 함께 사는 법을 상상하다",
+        "keywords": [
+          "소프트 로봇",
+          "주름",
+          "실내"
+        ],
+        "sections": [
+          {
+            "heading": "로봇을 집 안에 둔다",
+            "body": "박은영은 근미래의 실내를 구성한다. 관객이 생산성이나 작업 속도로 로봇을 평가하기 전에, 로봇과 한 방을 쓰는 감각을 생각하게 한다."
+          },
+          {
+            "heading": "주름을 기계의 표면으로 쓴다",
+            "body": "TPU 필름과 천의 표면에는 움직임이 생길 여지가 있다. 작가가 2021년 PLEATS에서 설명한 접기와 주름의 실험은 이런 선택의 배경이다. 그 전시와 이번 신작은 서로 다른 기록이다."
+          },
+          {
+            "heading": "기능이 약한 오브제에 자리를 준다",
+            "body": "실내 연출에 적용한다면 눈에 띄는 동작만 늘리기보다 여러 물체 사이에 작은 변화가 생기는 시간을 마련할 수 있다. 관객은 방을 한눈에 훑은 뒤 표면을 다시 보게 된다."
+          },
+          {
+            "heading": "사진이 확인해 주는 범위를 남긴다",
+            "body": "공식 사진은 흰 주름 표면의 일부를 보여 준다. 기관은 재료와 전시 판본을, 작가는 연작의 공예적 출발을 설명한다. 동작 센서나 정서 인식은 이 자료로 검증할 수 없다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Unfold X — 2026년 작품·재료 설명",
+            "url": "https://unfoldx.org/program/%eb%b0%95%ec%9d%80%ec%98%81/"
+          },
+          {
+            "label": "박은영 — PLEATS와 연작의 주름 실험",
+            "url": "https://eunyoungpark.kr/works/pleats-interior-scenes-with-soft-and-affective-robots"
+          },
+          {
+            "label": "Unfold X — 전시 기간과 장소",
+            "url": "https://unfoldx.org/visit/"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "박은영과 Alan Bogana는 재료와 빛이 몸과 만나는 지점을 다룬다. Sara Ludy와 Elisa Giardina Papa는 일출·일몰을 화면의 재생 조건으로 쓰며, 각각 장소의 기록과 휴식의 규율을 읽게 한다.",
+        "itemIds": [
+          "2026-12-02-01",
+          "2026-12-02-03",
+          "2026-12-02-04",
+          "2026-12-02-05"
+        ]
+      }
+    },
+    {
       "date": "2026-11-30",
       "title": "공유하는 악기와 기록을 품는 화면",
       "summary": "2026 신작 2개와 올해 재전시·재소개 4개를 구분한다. 제작 연도가 확인되지 않은 자료는 미확인으로 표시하고, 생성 과정·완성 영상·실물 운동·관객 참여를 같은 기술로 묶지 않는다.",
@@ -31655,7 +32101,7 @@
       }
     }
   ],
-  "generatedAt": "2026-11-30T09:38:13+09:00",
+  "generatedAt": "2026-12-02T10:32:05+09:00",
   "schemaVersion": 2,
   "editorialPolicy": {
     "strictFrom": "2026-10-20",
