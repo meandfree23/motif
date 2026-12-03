@@ -1,6 +1,428 @@
 {
   "issues": [
     {
+      "date": "2026-12-03",
+      "title": "흩어지는 공기와 다시 조립한 공간",
+      "summary": "연기의 고리와 재구성한 서울, 방문과 글의 흔적이 쌓이는 웹, 소리와 영상으로 지형을 만드는 실험을 함께 읽는다.",
+      "items": [
+        {
+          "id": "2026-12-03-01",
+          "originalTitle": "MORA",
+          "creator": "이진",
+          "title": "흩어지는 연기가 잠시 구조물처럼 선다",
+          "publishedAt": "2026 / Unfold X 2026 전시·스크린 프로그램",
+          "url": "https://unfoldx.org/program/%EC%9D%B4%EC%A7%84/",
+          "description": "팬 어레이와 연무, 라인 레이저 및 조명을 사용한 기류 설치다. 흩어지는 연기 고리가 잠시 형태를 유지한다.",
+          "insight": {
+            "mechanism": "팬이 만든 보이지 않는 흐름 안에서 연기가 고리를 만들고 회전한다. 형상이 무너지거나 다시 나타날 때 공기의 운동이 드러난다.",
+            "whyNow": "2026년 Unfold X 작품 페이지에서 재료와 치수를 확인했다.",
+            "directorPoint": "특수효과를 장면 끝에 붙이기보다 형태가 살아남는 조건을 만들고 관객이 그 지속 시간과 붕괴를 지켜보게 할 수 있다.",
+            "critique": "공개 자료는 장치 유형과 감상 조건을 설명한다. 각 팬의 배치와 제어값, 고리가 유지되는 시간은 자료에서 확정할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감",
+              "시간감"
+            ],
+            "tech": [
+              "키네틱·기계장치",
+              "라이트·LED"
+            ],
+            "theme": [
+              "지각·반사",
+              "인간-기계 관계"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-12-03-01.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/artist-10-2.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%EC%9D%B4%EC%A7%84/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-10-2.jpg",
+            "kind": "installation",
+            "credit": "이진 / Unfold X 공식 자료",
+            "caption": "어두운 공간의 장치 앞에서 흰 연기가 고리를 만드는 공식 작품 이미지",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "어두운 공간의 장치 앞에서 흰 연기가 고리를 만드는 공식 작품 이미지"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "MORA",
+            "identityRationale": "팬 어레이와 연무, 라인 레이저 및 조명을 사용한 기류 설치다. 흩어지는 연기 고리가 잠시 형태를 유지한다. 팬이 만든 보이지 않는 흐름 안에서 연기가 고리를 만들고 회전한다. 형상이 무너지거나 다시 나타날 때 공기의 운동이 드러난다.",
+            "evidence": [
+              "https://unfoldx.org/program/%EC%9D%B4%EC%A7%84/",
+              "https://unfoldx.org/visit/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / Unfold X 2026 전시·스크린 프로그램"
+          }
+        },
+        {
+          "id": "2026-12-03-02",
+          "originalTitle": "Rerouting",
+          "creator": "정성진",
+          "title": "서울의 파편을 다시 연결해 익숙한 길을 잃는다",
+          "publishedAt": "2026 / Unfold X 2026 전시·스크린 프로그램",
+          "url": "https://unfoldx.org/program/%EC%A0%95%EC%84%B1%EC%A7%84/",
+          "description": "서울의 건물, 도로, 시설물에서 모은 자료를 재배치해 존재하지 않는 도시를 만든 3분 3D 애니메이션이다.",
+          "insight": {
+            "mechanism": "현실의 구조를 해체하고 가상 공간으로 조합한 뒤 새 경로를 탐색하는 시점을 영상으로 제시한다.",
+            "whyNow": "Unfold X 2026의 도심 스크린 프로그램에서 소개된 작품이다.",
+            "directorPoint": "한 장면에서 실제 도시의 표면은 유지하고 출입구나 복도의 연결만 바꾸면, 평소 지나치던 통행 규칙이 드러난다.",
+            "critique": "단채널 영상이라는 공식 매체 기록을 따른다. 관객이 실시간으로 경로를 제어하거나 실제 통행량을 측정한 작업인지는 확인되지 않았다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "실시간그래픽·게임엔진"
+            ],
+            "theme": [
+              "도시·공동체"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "Unfold X, 서울, 한국"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-12-03-02.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/artist-12-2.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%EC%A0%95%EC%84%B1%EC%A7%84/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-12-2.jpg",
+            "kind": "film-still",
+            "credit": "정성진 / Unfold X 공식 자료",
+            "caption": "여러 층의 건축 표면과 잘게 분해된 자료가 겹치는 가상 도시 장면",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "여러 층의 건축 표면과 잘게 분해된 자료가 겹치는 가상 도시 장면"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Rerouting",
+            "identityRationale": "서울의 건물, 도로, 시설물에서 모은 자료를 재배치해 존재하지 않는 도시를 만든 3분 3D 애니메이션이다. 현실의 구조를 해체하고 가상 공간으로 조합한 뒤 새 경로를 탐색하는 시점을 영상으로 제시한다.",
+            "evidence": [
+              "https://unfoldx.org/program/%EC%A0%95%EC%84%B1%EC%A7%84/",
+              "https://unfoldx.org/program/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / Unfold X 2026 전시·스크린 프로그램"
+          }
+        },
+        {
+          "id": "2026-12-03-03",
+          "originalTitle": "Hateful Little Thing",
+          "creator": "Ryan Kuo",
+          "title": "미술관 웹사이트의 빈자리를 텍스트가 점유한다",
+          "publishedAt": "2021 / artport 2026 재소개",
+          "url": "https://whitney.org/exhibitions/ryan-kuo",
+          "description": "텍스트 상자가 미술관 웹사이트를 덮으며 자신의 말로 응답하는 웹 작품이다.",
+          "insight": {
+            "mechanism": "실행할 때마다 상자들이 다른 순서로 복제된다. 그중 일부는 공식 미술관 설명문의 외형을 빌려 기관의 언어와 충돌한다.",
+            "whyNow": "2021년 첫 공개된 Sunrise/Sunset 작품을 artport 25주년 전시에서 다시 볼 수 있다.",
+            "directorPoint": "제도의 말을 비판하는 자막을 따로 놓기보다 공식 안내와 닮은 자리를 차지하게 하면 누가 말할 권리를 가졌는지 화면 자체가 묻는다.",
+            "critique": "작가가 구성한 별도 화자의 발언이다. 관객 댓글을 실시간 수집하거나 혐오 표현을 자동 판정하는 기능은 확인되지 않았다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "언어"
+            ],
+            "tech": [
+              "네트워크·웹"
+            ],
+            "theme": [
+              "권력·감시",
+              "신체·정체성"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-12-03-03.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/826824/large_ryan_kuo_sunset_screenshot.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/ryan-kuo",
+            "sourceUrl": "https://whitneymedia.org/assets/image/826824/large_ryan_kuo_sunset_screenshot.jpg",
+            "kind": "artwork",
+            "credit": "Ryan Kuo / Whitney 공식 작품 화면",
+            "caption": "Whitney 웹페이지를 흰색·빨간색·파란색 텍스트 상자가 덮는 화면",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "Whitney 웹페이지를 흰색·빨간색·파란색 텍스트 상자가 덮는 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2021,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Hateful Little Thing",
+            "identityRationale": "텍스트 상자가 미술관 웹사이트를 덮으며 자신의 말로 응답하는 웹 작품이다. 실행할 때마다 상자들이 다른 순서로 복제된다. 그중 일부는 공식 미술관 설명문의 외형을 빌려 기관의 언어와 충돌한다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/ryan-kuo",
+              "https://whitney.org/exhibitions/artport-25"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2021 / artport 2026 재소개"
+          }
+        },
+        {
+          "id": "2026-12-03-04",
+          "originalTitle": "Untitled Landscape #5",
+          "creator": "Cary Peppermint · Leila C. Nadir (ecoarttech)",
+          "title": "방문 횟수가 빛의 속도로 드러난다",
+          "publishedAt": "2009 / artport 2026 재소개",
+          "url": "https://whitney.org/exhibitions/ecoarttech",
+          "description": "일출과 일몰의 미술관 페이지 위로 빛 덩어리가 지나가는 웹 커미션이다.",
+          "insight": {
+            "mechanism": "이전 일몰이나 일출 이후 누적된 방문 수가 클수록 빛은 더 크고 느리게 움직이도록 설계됐다.",
+            "whyNow": "Sunrise/Sunset의 2009년 첫 작품을 2026년 artport 전시가 다시 소개한다.",
+            "directorPoint": "실시간 방문 수를 숫자로 띄우기보다 다음 화면이 무거워지는 방식으로 보여 주면 늦게 도착한 관객도 앞선 관객의 흔적을 만난다.",
+            "critique": "빛은 누적 방문 측정치의 변환이다. 사람별 동선이나 방문 동기를 읽을 수 없으며 이번 조사에서 과거 실행을 재현하지 않았다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "데이터·시각화"
+            ],
+            "theme": [
+              "지각·반사",
+              "정보·불확실성"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-12-03-04.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/620958/large_screen_shot_2011-10-21_at_2.44.48_pm.png",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/ecoarttech",
+            "sourceUrl": "https://whitneymedia.org/assets/image/620958/large_screen_shot_2011-10-21_at_2.44.48_pm.png",
+            "kind": "artwork",
+            "credit": "Cary Peppermint · Leila C. Nadir (ecoarttech) / Whitney 공식 작품 화면",
+            "caption": "미술관 웹사이트 위에 노란빛 덩어리가 번지는 작품 스크린샷",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "미술관 웹사이트 위에 노란빛 덩어리가 번지는 작품 스크린샷"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2009,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Untitled Landscape #5",
+            "identityRationale": "일출과 일몰의 미술관 페이지 위로 빛 덩어리가 지나가는 웹 커미션이다. 이전 일몰이나 일출 이후 누적된 방문 수가 클수록 빛은 더 크고 느리게 움직이도록 설계됐다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/ecoarttech",
+              "https://whitney.org/exhibitions/artport-25"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2009 / artport 2026 재소개"
+          }
+        },
+        {
+          "id": "2026-12-03-05",
+          "originalTitle": "Rorschach’s Garden",
+          "creator": "Alvaro Collar",
+          "title": "낡은 영상과 생성 이미지가 낯선 생물의 몸을 만든다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 수록·행사 종료",
+          "url": "https://archive.file.org.br/obras-artisticas/rorschachs-garden/",
+          "description": "훼손된 영상 질감과 AI 애니메이션으로 가상의 생태를 엮은 실험 단편이다.",
+          "insight": {
+            "mechanism": "형상이 분명한 개체로 굳기 전의 상태를 이어 붙인다. 기관 원장은 관찰자와 관찰 대상의 불안정한 구분을 이 정원의 주제로 설명한다.",
+            "whyNow": "FILE 2026 영상 프로그램에서 작가, 작품명, 공식 스틸을 확인했다.",
+            "directorPoint": "괴물의 정체를 완전히 공개하는 대신 피사체 윤곽이 매체의 결함과 함께 달라지게 하면 관객이 스스로 형상을 만들어 읽는다.",
+            "critique": "양자 확률은 작품의 은유로 쓰였다. 실제 생물 관측이나 양자 시뮬레이션을 자료에서 확인하지 못했다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "생성AI"
+            ],
+            "theme": [
+              "비인간·생태",
+              "정보·불확실성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-12-03-05.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/07134037/file-sao-paulo-2026-alvaro-collar-rorscharchs-garden-video-ai-short.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/rorschachs-garden/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/07134037/file-sao-paulo-2026-alvaro-collar-rorscharchs-garden-video-ai-short.jpg",
+            "kind": "film-still",
+            "credit": "Alvaro Collar / FILE 공식 작품 이미지",
+            "caption": "검은 바탕 위에 흰색의 불규칙한 형상이 떠 있는 영상 스틸",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "검은 바탕 위에 흰색의 불규칙한 형상이 떠 있는 영상 스틸"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Rorschach’s Garden",
+            "identityRationale": "훼손된 영상 질감과 AI 애니메이션으로 가상의 생태를 엮은 실험 단편이다. 형상이 분명한 개체로 굳기 전의 상태를 이어 붙인다. 기관 원장은 관찰자와 관찰 대상의 불안정한 구분을 이 정원의 주제로 설명한다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/rorschachs-garden/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 수록·행사 종료"
+          }
+        },
+        {
+          "id": "2026-12-03-06",
+          "originalTitle": "Minimal Spaces",
+          "creator": "Verônica Gesteira · Paul LiBassi",
+          "title": "소리의 질감이 지도처럼 펼쳐진다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 수록·행사 종료",
+          "url": "https://archive.file.org.br/obras-artisticas/minimal-spaces/",
+          "description": "음향과 추상 영상이 가상의 지형을 만드는 시청각 작업이다.",
+          "insight": {
+            "mechanism": "노이즈와 피드백을 재료로 쓰고, 소리에 반응하는 형태를 프로그램으로 생성한다. 작은 질감이 모여 영상 속 지형의 윤곽을 이룬다.",
+            "whyNow": "FILE 2026 원장이 두 제작자와 비상호작용 상영 형식을 명시한다.",
+            "directorPoint": "장소를 먼저 그린 뒤 배경음을 붙이기보다 음색과 밀도에 따라 영상의 표면을 만들면 관객이 소리로 공간의 크기를 가늠하게 된다.",
+            "critique": "소리 반응은 제작 과정의 관계다. 전시장 마이크로 관객의 소리를 입력받는 형태의 작품은 확인되지 않았다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각"
+            ],
+            "tech": [
+              "영상·필름",
+              "실시간그래픽·게임엔진"
+            ],
+            "theme": [
+              "지각·반사",
+              "정보·불확실성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-12-03-06.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/11222306/file-sao-paulo-2026-veronica-gesteira-paul-libassi-minimal-spaces-video-ai-short.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/minimal-spaces/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/11222306/file-sao-paulo-2026-veronica-gesteira-paul-libassi-minimal-spaces-video-ai-short.jpg",
+            "kind": "film-still",
+            "credit": "Verônica Gesteira · Paul LiBassi / FILE 공식 작품 이미지",
+            "caption": "흰 바탕의 가로선 사이로 검은 질감이 몰려 있는 공식 영상 스틸",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "흰 바탕의 가로선 사이로 검은 질감이 몰려 있는 공식 영상 스틸"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Minimal Spaces",
+            "identityRationale": "음향과 추상 영상이 가상의 지형을 만드는 시청각 작업이다. 노이즈와 피드백을 재료로 쓰고, 소리에 반응하는 형태를 프로그램으로 생성한다. 작은 질감이 모여 영상 속 지형의 윤곽을 이룬다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/minimal-spaces/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 수록·행사 종료"
+          }
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "모라의 연기 고리는 무엇에 기대 서 있는가",
+        "keywords": [
+          "기류",
+          "연무",
+          "유예"
+        ],
+        "sections": [
+          {
+            "heading": "운동이 잠시 형상을 지탱한다",
+            "body": "팬 배열이 만든 기류 위에서 연무가 고리처럼 닫힌다. 멈춰 있는 조각처럼 보이는 동안에도 형상은 내부의 공기 운동에 의존한다."
+          },
+          {
+            "heading": "보이지 않는 흐름을 드러낸다",
+            "body": "연무와 조명은 기류가 있는 자리를 보여 준다. 기술의 연출 효과는 밝기 자체보다 어디에서 회전이 이어지고 어디에서 형태가 풀리는지에 있다."
+          },
+          {
+            "heading": "붕괴까지 한 장면에 둔다",
+            "body": "고리가 사라지기 직전에 컷을 끊으면 관객은 안정된 물체를 봤다고 기억할 수 있다. 붕괴와 재형성까지 보는 시간이 있어야 형상이 조건부로 성립한다는 사실이 드러난다."
+          },
+          {
+            "heading": "기술이 붙든 시간의 한계를 남긴다",
+            "body": "제목의 유예는 사라지지 않는 상태가 아니라 잠시 늦춰진 소멸을 가리킨다. 작품 페이지는 장치의 매체를, 관람 안내는 장소와 기간을 확인한다. 제어값이나 실제 유지 시간은 공개 자료로 확정할 수 없다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Unfold X 공식 작품 페이지 — 매체와 작동 설명",
+            "url": "https://unfoldx.org/program/%EC%9D%B4%EC%A7%84/"
+          },
+          {
+            "label": "Unfold X 공식 관람 안내 — 전시 장소와 기간",
+            "url": "https://unfoldx.org/visit/"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "이진에게 기류는 연무가 잠시 설 자리를 만들고, Verônica Gesteira와 Paul LiBassi에게 소리는 영상 질감이 놓일 공간을 만든다. 하나는 전시장 공기의 운동이고 다른 하나는 프로그램으로 구성된 시청각 작품이다.",
+        "itemIds": [
+          "2026-12-03-01",
+          "2026-12-03-06"
+        ]
+      }
+    },
+    {
       "date": "2026-12-02",
       "title": "몸에 닿는 표면과 화면의 시간표",
       "summary": "서울의 소프트 로봇과 심해 애니메이션, Whitney의 웹 시간표, FILE에서 소개한 빛의 영상과 등반 게임을 살핀다.",
@@ -445,6 +867,435 @@
           "2026-12-02-05"
         ]
       }
+    },
+    {
+      "date": "2026-12-01",
+      "title": "손을 빌리고 화면을 점유하는 방법",
+      "summary": "서울의 VR 경험극과 도심 영상, Whitney 웹 커미션, FILE 단편에서 몸과 화면의 관계를 살핀다. 이 호는 2026년 12월 3일에 조사하고 보충했다.",
+      "items": [
+        {
+          "id": "2026-12-01-01",
+          "originalTitle": "What Was Once My Hand",
+          "creator": "전석희",
+          "title": "조립한 손이 내 뜻을 벗어나는 순간",
+          "publishedAt": "2026 / Unfold X 2026 전시·스크린 프로그램 / 2026-12-03 조사·보충",
+          "url": "https://unfoldx.org/program/%EC%A0%84%EC%84%9D%ED%9D%AC/",
+          "description": "약 15분의 핸드 트래킹 VR 경험극이다. 관객은 로봇손 공장의 작업자가 되어 손을 조립한다.",
+          "insight": {
+            "mechanism": "컨트롤러 없이 움직이는 맨손에 가상 손이 동기화된다. 손이 늘어나고 회수된 뒤에는 위치와 형태뿐 아니라 움직임의 통제권도 달라진다.",
+            "whyNow": "공식 프로그램은 Meta Quest 3를 쓰는 2026년 작품으로 표기한다.",
+            "directorPoint": "처음부터 어긋나게 연출하기보다 한동안 정확히 따라오는 손을 경험하게 하면 통제권이 바뀌는 순간을 관객이 스스로 알아차릴 수 있다.",
+            "critique": "고무손 실험은 발상의 출발점이다. 기관 설명만으로 관객 집단의 신체 소유감 변화나 추적 오차를 측정할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임"
+            ],
+            "tech": [
+              "XR·AR·VR",
+              "센서·인터랙션"
+            ],
+            "theme": [
+              "신체·정체성",
+              "인간-기계 관계"
+            ],
+            "scale": "개인·헤드셋"
+          },
+          "origin": {
+            "artistBase": "서울, 한국",
+            "region": "동아시아",
+            "venue": "문화역서울284, 서울, 한국"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-12-01-01.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/artist-11-1.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%EC%A0%84%EC%84%9D%ED%9D%AC/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-11-1.jpg",
+            "kind": "artwork",
+            "credit": "전석희 / Unfold X 공식 자료",
+            "caption": "어두운 배경에 손바닥을 펼친 가상 손의 이미지",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "어두운 배경에 손바닥을 펼친 가상 손의 이미지"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "What Was Once My Hand",
+            "identityRationale": "약 15분의 핸드 트래킹 VR 경험극이다. 관객은 로봇손 공장의 작업자가 되어 손을 조립한다. 컨트롤러 없이 움직이는 맨손에 가상 손이 동기화된다. 손이 늘어나고 회수된 뒤에는 위치와 형태뿐 아니라 움직임의 통제권도 달라진다.",
+            "evidence": [
+              "https://unfoldx.org/program/%EC%A0%84%EC%84%9D%ED%9D%AC/",
+              "https://unfoldx.org/visit/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / Unfold X 2026 전시·스크린 프로그램 / 2026-12-03 조사·보충",
+            "backfilledOn": "2026-12-03"
+          }
+        },
+        {
+          "id": "2026-12-01-02",
+          "originalTitle": "2026 MUST-SEE EXHIBITION",
+          "creator": "문소현",
+          "title": "전광판이 약속한 여행지 안으로",
+          "publishedAt": "2026 / Unfold X 2026 전시·스크린 프로그램 / 2026-12-03 조사·보충",
+          "url": "https://unfoldx.org/program/%EB%AC%B8%EC%86%8C%ED%98%84/",
+          "description": "가상의 전시 Eternal Journey를 광고하는 형식의 3분 영상이다. 도심 스크린이 더 나은 목적지를 약속하는 방식을 다룬다.",
+          "insight": {
+            "mechanism": "파도와 자연을 보여 주는 광고에서 출발해 자연·관광지·예술·테마파크가 뒤섞인 가상 전시장으로 시선을 옮긴다.",
+            "whyNow": "서울문화재단의 Unfold X 2026 스크린 프로그램에 수록된 신작이다.",
+            "directorPoint": "먼저 광고로 목적지에 대한 기대를 심고, 다음 장면에서 카메라를 그 내부로 보내 광고의 약속을 공간으로 펼칠 수 있다.",
+            "critique": "영상 속 관객이 전시장으로 들어가는 장면과 실제 행인이 전광판 앞에서 보는 경험은 다르다. 현장 반응은 확인된 바 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "라이트·LED"
+            ],
+            "theme": [
+              "도시·공동체",
+              "기억·아카이브"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "Unfold X, 서울, 한국"
+          },
+          "host": "unfoldx.org",
+          "image": "images/2026-12-01-02.jpg",
+          "imageFallback": "https://unfoldx.org/wp-content/uploads/2026/10/artist-6-thumb.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://unfoldx.org/program/%EB%AC%B8%EC%86%8C%ED%98%84/",
+            "sourceUrl": "https://unfoldx.org/wp-content/uploads/2026/10/artist-6-thumb.jpg",
+            "kind": "film-still",
+            "credit": "문소현 / Unfold X 공식 자료",
+            "caption": "앉아 있는 인물 앞에서 큰 화면의 푸른 파도가 펼쳐지는 장면",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "앉아 있는 인물 앞에서 큰 화면의 푸른 파도가 펼쳐지는 장면"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "2026 MUST-SEE EXHIBITION",
+            "identityRationale": "가상의 전시 Eternal Journey를 광고하는 형식의 3분 영상이다. 도심 스크린이 더 나은 목적지를 약속하는 방식을 다룬다. 파도와 자연을 보여 주는 광고에서 출발해 자연·관광지·예술·테마파크가 뒤섞인 가상 전시장으로 시선을 옮긴다.",
+            "evidence": [
+              "https://unfoldx.org/program/%EB%AC%B8%EC%86%8C%ED%98%84/",
+              "https://unfoldx.org/program/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / Unfold X 2026 전시·스크린 프로그램 / 2026-12-03 조사·보충",
+            "backfilledOn": "2026-12-03"
+          }
+        },
+        {
+          "id": "2026-12-01-03",
+          "originalTitle": "Lady Ava Interface",
+          "creator": "Carla Gannis",
+          "title": "비서의 얼굴을 인터넷의 작은 물건으로 조립한다",
+          "publishedAt": "2018 / artport 2026 재소개 / 2026-12-03 조사·보충",
+          "url": "https://whitney.org/exhibitions/carla-gannis",
+          "description": "에이다 러브레이스를 참조한 가상 비서가 Whitney 웹사이트의 일출과 일몰에 나타난다.",
+          "insight": {
+            "mechanism": "이모지, 구름, 쿠키의 3D 형상이 아바의 얼굴과 몸을 이룬다. 아바는 엉뚱한 행동을 권하고 휴대전화에서 미니어처 미술관을 불러낸다.",
+            "whyNow": "2018년에 시작한 웹 커미션을 현재 artport 25주년 전시가 다시 소개한다.",
+            "directorPoint": "인터페이스의 말투와 마스코트를 실용적인 기능에서 떼어 내면 플랫폼이 평소 사용자에게 무엇을 요구하는지 되묻게 할 수 있다.",
+            "critique": "공식 설명은 AI 비서의 캐릭터와 연출을 다룬다. 그 설명만으로 자연어 모델이나 개인화 기능이 실제로 동작했다고 볼 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "언어"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "영상·필름"
+            ],
+            "theme": [
+              "인간-기계 관계",
+              "신체·정체성"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-12-01-03.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/831730/large_AP_2018_1.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/carla-gannis",
+            "sourceUrl": "https://whitneymedia.org/assets/image/831730/large_AP_2018_1.jpg",
+            "kind": "artwork",
+            "credit": "Carla Gannis / Whitney 공식 작품 화면",
+            "caption": "미술관 웹페이지 위에 쿠키 문양을 두른 가상 비서가 나타난 일출 화면",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "미술관 웹페이지 위에 쿠키 문양을 두른 가상 비서가 나타난 일출 화면"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2018,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Lady Ava Interface",
+            "identityRationale": "에이다 러브레이스를 참조한 가상 비서가 Whitney 웹사이트의 일출과 일몰에 나타난다. 이모지, 구름, 쿠키의 3D 형상이 아바의 얼굴과 몸을 이룬다. 아바는 엉뚱한 행동을 권하고 휴대전화에서 미니어처 미술관을 불러낸다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/carla-gannis",
+              "https://whitney.org/exhibitions/artport-25"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2018 / artport 2026 재소개 / 2026-12-03 조사·보충",
+            "backfilledOn": "2026-12-03"
+          }
+        },
+        {
+          "id": "2026-12-01-04",
+          "originalTitle": "Speculative Habitat for Sponsored Seabirds",
+          "creator": "Kristin Lucas",
+          "title": "멀리 떨어진 새들을 한 웹페이지에 놓는다",
+          "publishedAt": "2019 / artport 2026 재소개 / 2026-12-03 조사·보충",
+          "url": "https://whitney.org/exhibitions/kristin-lucas",
+          "description": "후원한 실제 바닷새를 3D 애니메이션으로 옮긴 웹 작품이다. 플라밍고와 펭귄은 한 화면에서 같은 가상 환경을 공유한다.",
+          "insight": {
+            "mechanism": "미술관 사이트 위에 새와 얼음 조각, 회전하는 표지판이 겹친다. 플라밍고의 표지 번호와 펭귄의 이름은 실제 후원 개체를 가리킨다.",
+            "whyNow": "2019년 커미션이 2026년 artport 전시에 포함됐다.",
+            "directorPoint": "장소를 합성할 때 개체 이름이나 번호처럼 출처를 가리키는 작은 표식을 남기면 허구의 공간과 현실의 관계가 이어진다.",
+            "critique": "종을 한 화면에 합친 설정은 기후대 변화에 대한 비유다. 실제 분포 변화나 보전 효과의 데이터는 아니다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "네트워크·웹",
+              "영상·필름"
+            ],
+            "theme": [
+              "비인간·생태",
+              "기후·환경"
+            ],
+            "scale": "온라인·네트워크"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Whitney Museum of American Art, 뉴욕, 미국"
+          },
+          "host": "whitney.org",
+          "image": "images/2026-12-01-04.jpg",
+          "imageFallback": "https://whitneymedia.org/assets/image/824203/large_lucas.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://whitney.org/exhibitions/kristin-lucas",
+            "sourceUrl": "https://whitneymedia.org/assets/image/824203/large_lucas.jpg",
+            "kind": "artwork",
+            "credit": "Kristin Lucas / Whitney 공식 작품 화면",
+            "caption": "플라밍고와 펭귄, 표지판이 Whitney 웹페이지 위에 겹친 일몰 스크린샷",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "플라밍고와 펭귄, 표지판이 Whitney 웹페이지 위에 겹친 일몰 스크린샷"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2019,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Speculative Habitat for Sponsored Seabirds",
+            "identityRationale": "후원한 실제 바닷새를 3D 애니메이션으로 옮긴 웹 작품이다. 플라밍고와 펭귄은 한 화면에서 같은 가상 환경을 공유한다. 미술관 사이트 위에 새와 얼음 조각, 회전하는 표지판이 겹친다. 플라밍고의 표지 번호와 펭귄의 이름은 실제 후원 개체를 가리킨다.",
+            "evidence": [
+              "https://whitney.org/exhibitions/kristin-lucas",
+              "https://whitney.org/exhibitions/artport-25"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2019 / artport 2026 재소개 / 2026-12-03 조사·보충",
+            "backfilledOn": "2026-12-03"
+          }
+        },
+        {
+          "id": "2026-12-01-05",
+          "originalTitle": "Polychora",
+          "creator": "Abinadi Meza",
+          "title": "겹치는 빛과 색으로 깊이 감각을 흔든다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 수록·행사 종료 / 2026-12-03 조사·보충",
+          "url": "https://archive.file.org.br/obras-artisticas/polychora/",
+          "description": "파동과 실 같은 형상, 빛 덩어리가 겹치는 비상호작용 실험 영상이다.",
+          "insight": {
+            "mechanism": "공식 영상 분류와 스틸에서 색과 밝기가 다른 형상들이 중첩되는 것을 확인했다. 제목은 4차원 도형을 가리킨다.",
+            "whyNow": "FILE 2026은 이 작품을 단편·영상 예술 프로그램에 수록했다. 제작 연도는 별도 확인되지 않았다.",
+            "directorPoint": "경계를 명확하게 그리는 대신 겹치는 부분마다 밝기와 색을 달리해 어느 층이 앞에 있는지 계속 다시 읽게 할 수 있다.",
+            "critique": "4차원 도형은 제목의 참조다. 공식 설명에는 수학적 투영 방식과 생성 도구의 역할이 명시되지 않았다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감"
+            ],
+            "tech": [
+              "영상·필름"
+            ],
+            "theme": [
+              "지각·반사"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-12-01-05.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/07125711/file-sao-paulo-2026-abinadi-meza-polychora-video-ai-short.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/polychora/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/07125711/file-sao-paulo-2026-abinadi-meza-polychora-video-ai-short.jpg",
+            "kind": "film-still",
+            "credit": "Abinadi Meza / FILE 공식 작품 이미지",
+            "caption": "청록과 자주색 빛 덩어리가 겹친 추상 영상 스틸",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "청록과 자주색 빛 덩어리가 겹친 추상 영상 스틸"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Polychora",
+            "identityRationale": "파동과 실 같은 형상, 빛 덩어리가 겹치는 비상호작용 실험 영상이다. 공식 영상 분류와 스틸에서 색과 밝기가 다른 형상들이 중첩되는 것을 확인했다. 제목은 4차원 도형을 가리킨다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/polychora/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 수록·행사 종료 / 2026-12-03 조사·보충",
+            "backfilledOn": "2026-12-03"
+          }
+        },
+        {
+          "id": "2026-12-01-06",
+          "originalTitle": "Cabinet of Cognition",
+          "creator": "Derek Curry · Jennifer Gradecki",
+          "title": "자동으로 보이는 지능 뒤의 노동을 묻는다",
+          "publishedAt": "제작 연도 미확인 / FILE 2026 수록·행사 종료 / 2026-12-03 조사·보충",
+          "url": "https://archive.file.org.br/obras-artisticas/cabinet-of-cognition/",
+          "description": "18세기 기계식 체스 인형에서 오늘의 플랫폼 노동까지 이어 보는 생성형 단편이다.",
+          "insight": {
+            "mechanism": "FILE의 설명에 따르면 AI로 생성한 허구 서사로, 기계가 스스로 판단하는 듯 보일 때 그 뒤의 사람과 노동이 어떻게 가려지는지 다룬다.",
+            "whyNow": "FILE 2026 단편 기록에서 두 작가의 크레딧과 비상호작용 형식을 확인했다.",
+            "directorPoint": "관객에게 장치를 먼저 믿게 한 뒤 결과를 만든 보이지 않는 역할을 드러내면 설명 자체가 이야기의 반전이 된다.",
+            "critique": "영화는 허구로 노동을 질문한다. 등장 장면을 실제 플랫폼이나 노동 환경의 기록 영상으로 인용해서는 안 된다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "언어"
+            ],
+            "tech": [
+              "영상·필름",
+              "생성AI"
+            ],
+            "theme": [
+              "노동·산업",
+              "AI·저자성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "중남미",
+            "venue": "Centro Cultural FIESP, 상파울루, 브라질"
+          },
+          "host": "archive.file.org.br",
+          "image": "images/2026-12-01-06.jpg",
+          "imageFallback": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/11221205/file-sao-paulo-2026-derek-curry-jennifer-gradecki-cabinet-of-cognition-video-ai-short.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://archive.file.org.br/obras-artisticas/cabinet-of-cognition/",
+            "sourceUrl": "https://file-cdn-wp.s3.amazonaws.com/wp-content/uploads/2026/08/11221205/file-sao-paulo-2026-derek-curry-jennifer-gradecki-cabinet-of-cognition-video-ai-short.jpg",
+            "kind": "film-still",
+            "credit": "Derek Curry · Jennifer Gradecki / FILE 공식 작품 이미지",
+            "caption": "어두운 공간에서 두 눈이 푸르게 빛나는 기계 인물의 영상 스틸",
+            "checkedAt": "2026-12-03T11:23:30+09:00",
+            "usageBasis": "작품 비평을 위한 출처와 저자 표기 축소 프리뷰. 공식 공개를 별도 허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "어두운 공간에서 두 눈이 푸르게 빛나는 기계 인물의 영상 스틸"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": null,
+            "researchedAt": "2026-12-03T11:23:30+09:00",
+            "identity": "Cabinet of Cognition",
+            "identityRationale": "18세기 기계식 체스 인형에서 오늘의 플랫폼 노동까지 이어 보는 생성형 단편이다. FILE의 설명에 따르면 AI로 생성한 허구 서사로, 기계가 스스로 판단하는 듯 보일 때 그 뒤의 사람과 노동이 어떻게 가려지는지 다룬다.",
+            "evidence": [
+              "https://archive.file.org.br/obras-artisticas/cabinet-of-cognition/",
+              "https://archive.file.org.br/colecao-eventos/file-sao-paulo-2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작 연도 미확인 / FILE 2026 수록·행사 종료 / 2026-12-03 조사·보충",
+            "backfilledOn": "2026-12-03"
+          }
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "잠시 나의 손이었던 동작을 되돌려 받는 법",
+        "keywords": [
+          "몸",
+          "시점",
+          "시간"
+        ],
+        "sections": [
+          {
+            "heading": "작업자의 역할을 먼저 건넨다",
+            "body": "관객은 맨손으로 가상의 로봇손을 조립한다. 공장이라는 설정 덕분에 손의 모양과 수량이 달라져도 처음에는 작업의 일부처럼 느껴질 수 있다."
+          },
+          {
+            "heading": "따라오는 움직임을 기준으로 삼는다",
+            "body": "가상 손과 실제 움직임이 맞는 단계가 먼저 온다. 관객이 자신의 동작과 결과를 연결해 두면, 이후의 회수나 어긋남이 무엇을 잃었는지 보여 준다."
+          },
+          {
+            "heading": "소유와 조작을 따로 흔든다",
+            "body": "내 손이라 느끼는 것과 내가 그 움직임을 일으켰다고 느끼는 것은 별개다. 형태, 개수, 크기, 움직임을 순서대로 바꾸는 구조가 이 두 감각을 갈라 놓는다."
+          },
+          {
+            "heading": "가상 장면을 떠나는 순간도 포함한다",
+            "body": "헤드셋을 벗으면 관객은 원래의 손과 다시 마주한다. 고무손 실험은 발상의 배경이며, 이 공연의 관객이 어느 정도로 신체 소유감을 느꼈는지는 별도 관찰이 필요하다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Unfold X 공식 작품 페이지 — 매체와 작동 설명",
+            "url": "https://unfoldx.org/program/%EC%A0%84%EC%84%9D%ED%9D%AC/"
+          },
+          {
+            "label": "Unfold X 공식 관람 안내 — 전시 장소와 기간",
+            "url": "https://unfoldx.org/visit/"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "전석희의 가상 손은 관객의 움직임을 따라오다가 어긋난다. 문소현과 Carla Gannis는 익숙한 광고와 비서의 형식을 빌려 관객이 그 약속을 다시 읽게 한다.",
+        "itemIds": [
+          "2026-12-01-01",
+          "2026-12-01-02",
+          "2026-12-01-03"
+        ]
+      },
+      "backfilledAt": "2026-12-03T11:23:30+09:00"
     },
     {
       "date": "2026-11-30",
@@ -32101,7 +32952,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-02T10:32:05+09:00",
+  "generatedAt": "2026-12-03T11:23:30+09:00",
   "schemaVersion": 2,
   "editorialPolicy": {
     "strictFrom": "2026-10-20",
