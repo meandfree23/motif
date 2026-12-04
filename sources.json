@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05T08:55:00+09:00",
   "rule": "하루 한 출처(도메인) 최대 2개, 한 이슈에 최소 3개 권역, 30일 기준 한 권역 50% 이하",
   "sources": [
     {
@@ -659,6 +659,27 @@
       "region": "오세아니아",
       "place": "시드니, 호주",
       "type": "창작 스튜디오"
+    },
+    {
+      "name": "Shin Hanagata",
+      "url": "https://www.shinhanagata.com/en/",
+      "region": "동아시아",
+      "place": "일본 / 작품별 발표 장소 구분",
+      "type": "작가"
+    },
+    {
+      "name": "Google Arts & Culture / Dataland AI Residency",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+      "region": "북미",
+      "place": "로스앤젤레스, 미국",
+      "type": "공동기관"
+    },
+    {
+      "name": "Plexus Projects",
+      "url": "https://www.plexusprojects.org/",
+      "region": "북미",
+      "place": "브루클린, 미국",
+      "type": "전시기관"
     }
   ]
 }

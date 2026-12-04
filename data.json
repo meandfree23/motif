@@ -1,6 +1,447 @@
 {
   "issues": [
     {
+      "date": "2026-12-05",
+      "title": "몸의 경계와 기억을 다시 그리는 기술",
+      "summary": "도쿄에서는 카메라와 생성 AI가 몸을 의자 이미지로 바꾸고, 홍콩에서는 2002년의 영상·의상 설치와 2026년의 수어·모션캡처 작업이 서로 다른 방식으로 몸의 경계를 다룬다. 샤르자의 전자 포충기, 로스앤젤레스의 기후 예측 영상, 브루클린의 AI 영상은 반복·재현·기억을 살핀다. 여섯 항목의 작품 제작연도와 현재 전시 기간을 분리했다.",
+      "items": [
+        {
+          "id": "2026-12-05-01",
+          "originalTitle": "Ergonomic Embryo",
+          "creator": "Shin Hanagata",
+          "title": "카메라가 몸을 의자로 바꾸고, 공연자는 변환된 자신을 바라본다",
+          "publishedAt": "2025– / NTT ICC 2026.12.05–2027.03.07 전시에서 프로젝트의 2026년 판본 공개",
+          "url": "https://www.ntticc.or.jp/en/archive/works/ergonomic-embryo/",
+          "description": "진행형 퍼포먼스·프로젝트다. 카메라가 실천자의 몸을 포착하고 생성 AI가 의자 이미지로 다시 그린다. 공연자는 HMD로 변환된 몸을 바라본다. ICC는 이번 전시에 영상 기록, 음성 일기, 의자가 되기 위한 보조물, 2026년 홀로타입 판본을 소개한다. 첨부 이미지는 ICC가 Protocell(2025)의 참고 도판이라고 명시한 자료다.",
+          "insight": {
+            "mechanism": "카메라가 몸을 입력으로 받고 생성 AI가 의자 형태로 다시 그린다. 퍼포머는 HMD로 결과를 마주하며, 전시는 기록 영상·음성 일기·의자-인간 수행용 보조물까지 제시한다.",
+            "whyNow": "ICC의 ‘Who Decides What This Body Is?’가 오늘 개막해 프로젝트의 2026년 홀로타입 판본을 공개한다. 진행형 프로젝트가 새 판본과 기록물로 어떻게 전시장에 편집되는지 볼 수 있다.",
+            "directorPoint": "앉는 관습과 의자가 되는 수행을 나란히 두면 도구가 자세를 요구하는 구조가 드러난다. AI 결과는 완성된 융합이 아니라 흔들리는 이미지로 제시해야 한다.",
+            "critique": "작가와 ICC는 카메라·생성 AI·HMD와 전시 판본을 설명하지만 모델·프롬프트·데이터셋은 공개하지 않는다. 이미지는 2025 Protocell 참고 도판이지 2026 Holotype 02의 현장 사진이 아니다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임"
+            ],
+            "tech": [
+              "생성AI",
+              "영상·필름",
+              "라이브퍼포먼스",
+              "XR·AR·VR"
+            ],
+            "theme": [
+              "신체·정체성",
+              "인간-기계 관계",
+              "기술·권력"
+            ],
+            "scale": "무대·공연"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "NTT InterCommunication Center [ICC], 도쿄, 일본"
+          },
+          "host": "ntticc.or.jp",
+          "image": "images/2026-12-05-01.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.ntticc.or.jp/ja/archive/works/ergonomic-embryo/",
+            "sourceUrl": "https://www.ntticc.or.jp/uploads/assets/008/ed558.8207.large.jpg",
+            "kind": "performance",
+            "credit": "Shin Hanagata · NTT ICC / photo: Takahiro Ueno",
+            "caption": "‘Ergonomic Embryo – Protocell’(2025) 참고 도판; 2026 Holotype 판본 직접 촬영이 아님.",
+            "checkedAt": "2026-12-05T08:55:00+09:00",
+            "usageBasis": "출처와 저자를 표시한 비평용 축소 프리뷰. 기관의 공개를 별도 이용허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "어두운 공간에서 의자처럼 구부린 몸의 퍼포머가 조명 아래 놓인 Protocell 참고 이미지"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2025,
+            "researchedAt": "2026-12-05T08:55:00+09:00",
+            "identity": "Ergonomic Embryo",
+            "evidence": [
+              "https://www.shinhanagata.com/en/works/ergonomicembryo",
+              "https://www.ntticc.or.jp/en/archive/works/ergonomic-embryo/",
+              "https://www.ntticc.or.jp/en/exhibitions/2026/who-decides-what-this-body-is/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2025– / NTT ICC 2026.12.05–2027.03.07 전시에서 프로젝트의 2026년 판본 공개",
+            "identityRationale": "작가 공식 페이지는 2025년부터 이어지는 수행 프로젝트로 분류하고 카메라·생성 AI·HMD를 설명한다. ICC는 2026년 전시에 포함된 Holotype 00–04와 기록물·보조물을 열거한다. 기존 프로젝트의 재소개로 분류하며 선택한 사진은 2025 Protocell 참고 도판으로만 캡션한다."
+          }
+        },
+        {
+          "id": "2026-12-05-02",
+          "originalTitle": "Here? or There?",
+          "creator": "Lin Tianmiao · Wang Gongxin",
+          "title": "의상 조각과 여섯 채널 영상이 도시 변화의 불안을 한 공간에 겹친다",
+          "publishedAt": "2002 작품 / M+ 홍콩 첫 전시 2026.12.04–2027.05.09",
+          "url": "https://www.mplus.org.hk/en/press/mplus-presents-lin-tianmiao-and-wang-gongxin-here-and-there-opens-to-the-public-this-friday/",
+          "description": "두 작가의 유일한 공동 설치작이다. 천과 머리카락으로 만든 조각 의상, 불연속적 사운드스케이프, 6채널 영상 투사가 결합한다. 2002년 상하이 비엔날레에서 처음 선보였고, 2026년 M+에서 홍콩 첫 발표를 맞았다.",
+          "insight": {
+            "mechanism": "조각 의상, 여섯 채널 영상, 불연속적 사운드가 한 공간에 놓인다. 관람자는 서사보다 서로 다른 재료와 투사의 간격을 오가며 도시화의 불안정성을 경험한다.",
+            "whyNow": "M+는 2002년 상하이 비엔날레 작품을 2026년 12월 4일부터 2027년 5월 9일까지 홍콩에서 처음 발표한다. 재전시는 제작 연도와 현재 장소 사이의 시간차를 드러낸다.",
+            "directorPoint": "서로 다른 시간의 이미지와 물질을 동기화하지 않고 배치하면 관객이 의미를 직접 조립한다. 영상이 의상 조각의 단일 해설이 되지 않도록 시선의 비대칭을 유지할 수 있다.",
+            "critique": "M+는 작품 구조·초연·홍콩 첫 전시를 확인하지만 영상 채널별 내용과 사운드 규칙은 세부적으로 공개하지 않는다. 해석은 기관이 설명하는 구조와 도시화 맥락을 넘어서 단정하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감",
+              "청각"
+            ],
+            "tech": [
+              "영상·필름",
+              "공간음향",
+              "프로젝션"
+            ],
+            "theme": [
+              "도시·공동체",
+              "기억·아카이브",
+              "신체·정체성"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "M+, 홍콩, 중국"
+          },
+          "host": "mplus.org.hk",
+          "image": "images/2026-12-05-02.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.mplus.org.hk/en/press/mplus-presents-lin-tianmiao-and-wang-gongxin-here-and-there-opens-to-the-public-this-friday/",
+            "sourceUrl": "https://www.mplus.org.hk/api/images/15478/width-1200|format-jpeg/",
+            "kind": "installation",
+            "credit": "Lin Tianmiao · Wang Gongxin © / photo Wilson Lam / M+",
+            "caption": "Here? or There? (2002), M+ 2026 설치 전경",
+            "checkedAt": "2026-12-05T08:55:00+09:00",
+            "usageBasis": "출처와 저자를 표시한 비평용 축소 프리뷰. 기관의 공개를 별도 이용허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "여러 원형 영상 화면과 조각 의상 설치가 M+ 전시장에 놓인 Here? or There?"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2002,
+            "researchedAt": "2026-12-05T08:55:00+09:00",
+            "identity": "Here? or There?",
+            "evidence": [
+              "https://www.mplus.org.hk/en/press/mplus-presents-lin-tianmiao-and-wang-gongxin-here-and-there-opens-to-the-public-this-friday/",
+              "https://www.mplus.org.hk/en/exhibitions/lin-tianmiao-and-wang-gongxin-here-and-there/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2002 작품 / M+ 홍콩 첫 전시 2026.12.04–2027.05.09",
+            "identityRationale": "M+는 Here? or There?를 Lin Tianmiao와 Wang Gongxin의 유일한 협업작, 2002년 상하이 비엔날레 초연 작품으로 특정하고 2026년 홍콩 첫 발표라고 명시한다. 작품 제작연도와 현재 전시 시기를 분리해 재소개로 분류한다."
+          }
+        },
+        {
+          "id": "2026-12-05-03",
+          "originalTitle": "The Great Catch",
+          "creator": "Ahaad Alamoudi",
+          "title": "빛과 소리로 재구성된 두 포충기가 반복되는 기억을 주고받는다",
+          "publishedAt": "2026 작품 · Sharjah Art Foundation 의뢰 / ‘Sunkissed’ 샤르자 전시 2026.02.08–05.03",
+          "url": "https://www.sharjahart.org/en/event/details/ahaad-alamoudi-sunkissed/",
+          "description": "재단 의뢰작이다. 전자식 포충기 두 대를 본래 기능에서 떼어 빛과 소리로 작동시키고, 서로 말하는 듯한 기계적 교환을 만든다. 재단은 반복이 진보보다 기억을 붙든다고 설명한다. 전시는 2026년 2월 8일–5월 3일 샤르자에서 열렸다.",
+          "insight": {
+            "mechanism": "두 포충기를 재구성해 빛과 소리로 작동시키고 반복되는 기계적 교환을 서로의 발화처럼 구성한다. 관객을 감지하는 인터랙션은 공식 설명에 없다.",
+            "whyNow": "2026년 재단 의뢰작으로 발표되어 Sunkissed에서 공개됐다. 전시 기간과 제작 연도를 분리해 현재 전시처럼 오해하지 않게 한다.",
+            "directorPoint": "기계 움직임을 반복 대화처럼 편집하되 반복 사이의 침묵을 남기면 기억의 저장과 누락이 함께 드러난다.",
+            "critique": "공식 자료는 두 포충기·빛·소리·반복을 설명하지만 회로 수정 범위와 소리 생성 방식은 공개하지 않는다. 실제 언어 발화나 관객 입력 반응으로 확대하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "키네틱·기계장치",
+              "라이트·LED",
+              "공간음향"
+            ],
+            "theme": [
+              "기억·아카이브",
+              "인간-기계 관계",
+              "도시·공동체"
+            ],
+            "scale": "오브젝트"
+          },
+          "origin": {
+            "artistBase": "제다, 사우디아라비아",
+            "region": "중동",
+            "venue": "Al Mureijah Square, 샤르자, UAE"
+          },
+          "host": "sharjahart.org",
+          "image": "images/2026-12-05-03.png",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.sharjahart.org/en/event/details/ahaad-alamoudi-sunkissed/",
+            "sourceUrl": "https://www.sharjahart.org/images/uploads/09_DSC_6783_%281%29.png",
+            "kind": "installation",
+            "credit": "Ahaad Alamoudi / Sharjah Art Foundation · photo Shanavas Jamaluddin",
+            "caption": "The Great Catch (2026), Sharjah Art Foundation 의뢰작의 Sunkissed 설치 전경",
+            "checkedAt": "2026-12-05T08:55:00+09:00",
+            "usageBasis": "출처와 저자를 표시한 비평용 축소 프리뷰. 기관의 공개를 별도 이용허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "샤르자 전시에서 빛나는 두 포충기 설치를 바라보는 관람객"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-05T08:55:00+09:00",
+            "identity": "The Great Catch",
+            "evidence": [
+              "https://www.sharjahart.org/en/press/details/sharjah-art-foundation-presents-newly-commissioned-and-recent-works-by-ahaad-alamoudi",
+              "https://www.sharjahart.org/en/event/details/ahaad-alamoudi-sunkissed/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 작품 · Sharjah Art Foundation 의뢰 / ‘Sunkissed’ 샤르자 전시 2026.02.08–05.03",
+            "identityRationale": "Sharjah Art Foundation은 2026년 신작 The Great Catch를 Ahaad Alamoudi 커미션으로 명명하고 두 전자 포충기의 빛·소리 작동을 작품 설명과 이미지 캡션으로 확인한다. 전시 Sunkissed의 기간과 작품 제작연도를 분리한다."
+          }
+        },
+        {
+          "id": "2026-12-05-04",
+          "originalTitle": "Luminosity",
+          "creator": "Ellen Pau",
+          "title": "수어의 움직임을 천천히 사라지는 빛으로 옮긴다",
+          "publishedAt": "2026 / M+ Art at the Stair, 홍콩, 2026.10.30부터 공개",
+          "url": "https://www.mplus.org.hk/en/exhibitions/ellen-pau-luminosity/",
+          "description": "반야심경을 수어로 수행하는 장면을 모션 캡처로 디지털화해 서서히 나타났다 사라지는 빛의 흔적으로 바꾼다. M+의 계단 공간에서 영상 작업을 상영하며, 작가는 공(空)과 무상에 관한 사유를 관객이 잠시 머물러 바라보는 경험으로 제안한다.",
+          "insight": {
+            "mechanism": "수어 수행자의 몸짓을 모션 캡처로 기록하고 디지털 흔적으로 변환한다. 빛은 한 번에 완성된 형상이 아니라 천천히 나타났다가 지워지는 움직임으로 화면을 채운다.",
+            "whyNow": "M+는 Ellen Pau의 Luminosity (2026)를 2026년 10월 30일부터 Art at the Stair 프로그램으로 공개했다. 2026년 작품과 현재 상영 프로그램을 구분해 기록한다.",
+            "directorPoint": "손과 몸의 언어를 발화의 대체 자막처럼 처리하지 않고, 움직임이 빛으로 남았다 사라지는 시간 자체를 프레임의 리듬으로 두면 관객은 말의 전달과 신체의 흔적을 함께 보게 된다.",
+            "critique": "M+는 작품을 반야심경의 공과 무상에 연결하고 희망·평온의 의도를 작가에게 귀속한다. 전시 소개만으로 관객이 그 의미를 동일하게 받아들이거나 모션 캡처의 세부 알고리즘을 안다고 단정할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임",
+              "시간감"
+            ],
+            "tech": [
+              "모션캡처",
+              "라이트·LED",
+              "영상·필름"
+            ],
+            "theme": [
+              "종교·의례",
+              "지각·반사",
+              "신체·정체성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": "홍콩",
+            "region": "동아시아",
+            "venue": "M+ Grand Stair, 홍콩"
+          },
+          "host": "mplus.org.hk",
+          "image": "images/2026-12-05-04.png",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.mplus.org.hk/en/exhibitions/ellen-pau-luminosity/",
+            "sourceUrl": "https://www.mplus.org.hk/api/images/15272/width-1200|format-png/",
+            "kind": "artwork",
+            "credit": "Ellen Pau / M+",
+            "caption": "Ellen Pau, Luminosity, 2026. Courtesy of Ellen Pau.",
+            "checkedAt": "2026-12-05T09:04:00+09:00",
+            "usageBasis": "작품 비평을 위한 출처·작가 표기 축소 프리뷰. courtesy 표기는 별도 재사용 허가나 공개 라이선스를 뜻하지 않는다.",
+            "alt": "Ellen Pau의 Luminosity (2026) 작품 이미지"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-05T09:04:00+09:00",
+            "identity": "Luminosity",
+            "identityRationale": "M+ 공식 작품 페이지는 Ellen Pau의 Luminosity를 2026년 작품으로 특정하고, 반야심경 수어 수행자의 몸짓을 모션 캡처로 빛의 흔적으로 변환한다고 설명한다. Art at the Stair 프로그램의 특정 작품으로 한정하며 시리즈 전체를 작품으로 오인하지 않는다.",
+            "evidence": [
+              "https://www.mplus.org.hk/en/exhibitions/ellen-pau-luminosity/",
+              "https://www.mplus.org.hk/en/press/mplus-announces-2026-exhibition-and-programmes/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / M+ Art at the Stair, 홍콩, 2026.10.30부터 공개"
+          }
+        },
+        {
+          "id": "2026-12-05-05",
+          "originalTitle": "Mean Prognosticator",
+          "creator": "Lucia Rebolino",
+          "title": "12채널 기후 영상이 평균화된 예측 모델에서 사라질 수 있는 극단을 묻는다",
+          "publishedAt": "2026 작품 / Dataland AI Artist Residency ‘Plus Ultra’ 2026.12.02–2027.03.15",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+          "description": "12채널 웹 기반 비디오 설치와 공간음향 작품이다. 과거 기후 데이터에 학습된 통계 예측 모델이 극단 기상값을 평균 방향으로 평탄화할 수 있다는 문제를 다룬다. Dataland와 Google Arts & Culture의 첫 AI 아티스트 레지던시에서 제작된 신작으로 로스앤젤레스에서 공개된다.",
+          "insight": {
+            "mechanism": "열두 채널 웹 영상과 공간음향으로 통계적 예측 모델이 역사 데이터의 패턴을 구성하는 방식을 다룬다. 공식 소개는 이상치가 평균 방향으로 평탄화될 수 있다는 문제를 출발점으로 든다.",
+            "whyNow": "Plus Ultra는 2026년 12월 2일 개막한 첫 Dataland 레지던시 결과전이다. 예측 결과를 중립적 미래 그림으로 받아들이기보다 어떤 극단이 평균화 과정에서 약해지는지 묻는다.",
+            "directorPoint": "각 채널의 시간·공간 차이를 유지하면 매끈한 파노라마가 압축하는 예외를 분리해 볼 수 있다. 시뮬레이션/시각화를 실제 위성 관측이나 기상 예측으로 오인하지 않게 표기한다.",
+            "critique": "공동 발표는 12채널·웹 기반 영상·공간음향과 이상치 평탄화 문제를 기술하지만 실제 모델, 데이터셋, 기상 자료의 출처는 공개하지 않는다. 과학적 예측 정확성을 주장하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "공간감"
+            ],
+            "tech": [
+              "머신러닝·비전",
+              "데이터·시각화",
+              "영상·필름",
+              "네트워크·웹",
+              "공간음향"
+            ],
+            "theme": [
+              "기후·환경",
+              "정보·불확실성",
+              "AI·저자성"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Dataland, 로스앤젤레스, 미국"
+          },
+          "host": "blog.google",
+          "image": "images/2026-12-05-05.webp",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+            "sourceUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_Lucia_Slide1_Artwork_Mean_Pro.width-1200.format-webp.webp",
+            "kind": "film-still",
+            "credit": "Lucia Rebolino / Dataland AI Artist Residency with Google Arts & Culture",
+            "caption": "Lucia Rebolino, Mean Prognosticator (2026), 공식 영상 스틸",
+            "checkedAt": "2026-12-05T08:55:00+09:00",
+            "usageBasis": "출처와 저자를 표시한 비평용 축소 프리뷰. 기관의 공개를 별도 이용허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "흐릿한 해안선과 구름·기후 데이터를 닮은 영상층이 여러 채널로 이어지는 작품 스틸"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-05T08:55:00+09:00",
+            "identity": "Mean Prognosticator",
+            "evidence": [
+              "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+              "https://dataland.art/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 작품 / Dataland AI Artist Residency ‘Plus Ultra’ 2026.12.02–2027.03.15",
+            "identityRationale": "Google Arts & Culture와 Dataland의 공식 발표는 Lucia Rebolino의 Mean Prognosticator를 특정하고 12채널 웹 비디오 설치와 기후 예측 모델의 극단값 평활화 문제를 다룬다고 밝힌다. 과학 예측의 정확도 검증이나 실제 기상 데이터 사용으로 확장하지 않는다."
+          }
+        },
+        {
+          "id": "2026-12-05-06",
+          "originalTitle": "Brenda",
+          "creator": "Ellen Pearlman",
+          "title": "15문장의 기억 서사가 AI 드로잉·사진·영상으로 변환된다",
+          "publishedAt": "2026 영상 작품 · Plexus Projects, 브루클린 전시 2026.11.05–12.05 (오늘 종료)",
+          "url": "https://www.plexusprojects.org/programming/ellen-pearlman-brenda",
+          "description": "3분 30초 AI 생성 영상·사운드 작업이다. 작가의 설명에 따르면 촉각 입력으로 15문장 서사를 드로잉으로 만들고, 각 드로잉을 AI 사진으로 바꾼 뒤 짧은 영화로 이어간다. 작품은 기억이 수학적 잠재공간에서 무엇을 보존·왜곡하는지 묻는다. 브루클린 전시는 오늘인 12월 5일 종료된다.",
+          "insight": {
+            "mechanism": "15문장 서사에서 촉각 입력 드로잉, AI 사진, AI 단편영화로 이어진다. 완성 영상은 사운드를 포함해 3분 30초다.",
+            "whyNow": "2026년 신작으로 소개됐고 Plexus Projects 전시는 12월 5일 끝난다. 종료일은 제작·온라인 공개일과 다른 사건이므로 분리 표기한다.",
+            "directorPoint": "기억의 변환을 한 번의 결과로 압축하지 않고 문장·손 입력·드로잉·사진화·영상화 단계를 보여주면 각 과정에서 유지·변형되는 요소를 비교할 수 있다. 이는 경험의 복원이 아니라 작가의 서사적 변환이다.",
+            "critique": "페이지는 촉각 입력과 ComfyUI 드로잉, AI 이미지 변환, 3분30초 영상·사운드를 설명하지만 모델·훈련데이터·사운드 제작절차를 공개하지 않는다. 심리적 기억의 정확성을 검증하는 작업으로 단정하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감",
+              "언어"
+            ],
+            "tech": [
+              "생성AI",
+              "영상·필름"
+            ],
+            "theme": [
+              "기억·아카이브",
+              "AI·저자성",
+              "신체·정체성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Plexus Projects, 브루클린·뉴욕, 미국"
+          },
+          "host": "plexusprojects.org",
+          "image": "images/2026-12-05-06.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.plexusprojects.org/programming/ellen-pearlman-brenda",
+            "sourceUrl": "https://cdn.prod.website-files.com/6875296cfa17d03a8f4f2591/6ae79b2c74f5900247461404_01-Brenda.jpg",
+            "kind": "film-still",
+            "credit": "Ellen Pearlman / Plexus Projects",
+            "caption": "Brenda (2026) 공식 페이지에 수록된 흑백 영상 이미지. 작품은 AI 생성 영상·사운드, 3분30초로 기재됨.",
+            "checkedAt": "2026-12-05T08:55:00+09:00",
+            "usageBasis": "출처와 저자를 표시한 비평용 축소 프리뷰. 기관의 공개를 별도 이용허락이나 공개 라이선스로 간주하지 않는다.",
+            "alt": "검은 배경 앞에 서로 다른 크기의 세 인물 형상이 떠 있는 Brenda의 흑백 영상 이미지"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-05T08:55:00+09:00",
+            "identity": "Brenda",
+            "evidence": [
+              "https://www.plexusprojects.org/programming/ellen-pearlman-brenda",
+              "https://ellenpearlman.com/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 영상 작품 · Plexus Projects, 브루클린 전시 2026.11.05–12.05 (오늘 종료)",
+            "identityRationale": "Plexus Projects의 개별 작품 페이지는 Ellen Pearlman의 Brenda를 2026년 3분30초 AI 영상으로 특정하고 작품 설명과 이미지를 함께 제공한다. 트라우마 소재를 작가가 구성한 서사로 읽고 모델·학습자료는 미공개로 남긴다."
+          }
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "몸이 의자가 되는 장면에서 인간공학을 되묻다",
+        "keywords": [
+          "퍼포먼스",
+          "생성 이미지",
+          "자세와 제도"
+        ],
+        "sections": [
+          {
+            "heading": "기술 시연이 아니라 수행의 구조다",
+            "body": "‘Ergonomic Embryo’는 작가가 2025년부터 이어온 퍼포먼스·프로젝트다. 카메라가 실천자의 몸을 포착하고 생성 AI가 의자의 형상으로 다시 그리며, 수행자는 HMD로 변환된 자기 이미지를 마주한다. 작가는 이를 기술을 사용하는 대신 기술이 되는 시도라고 설명한다."
+          },
+          {
+            "heading": "의자는 몸의 자세를 정하는 장치다",
+            "body": "ICC는 인간이 의자에 앉는 관습을 뒤집어 의자가 되는 실천으로 작품을 소개한다. 전시의 홀로타입 영상, 음성 일기, 보조물은 자세가 신체·도구·환경 사이에서 어떻게 구성되는지 보여준다. 관객에게는 완성된 변형 이미지보다 수행의 조건과 기록을 함께 보는 시점이 주어진다."
+          },
+          {
+            "heading": "생성 이미지의 출처와 범위를 분리한다",
+            "body": "작가 페이지는 카메라, 생성 AI, HMD를 명시하지만 세부 모델·학습 데이터·프롬프트는 제공하지 않는다. ICC가 열거한 전시 판본은 Holotype 00–04이며, 이 카드의 사진은 2025 Protocell 참고 도판이다. 사진을 2026 Holotype 02의 현장 이미지로 부르지 않는다."
+          },
+          {
+            "heading": "변환 과정이 연출의 핵심이다",
+            "body": "몸을 입력하고 의자 이미지를 받는 한 장면만 쓰면 AI 변환이 마술처럼 보일 수 있다. 입력된 몸, 흔들리는 의자 형상, HMD를 통한 자기 대면, 실제 의자-인간 수행의 기록을 나란히 편집해야 작품이 다루는 제도적 자세와 인간·기술의 경계가 드러난다. 변환이 무엇을 보존하거나 지우는지는 자료가 확정하지 않는 한 질문으로 남긴다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Shin Hanagata 공식 작품 페이지 — 퍼포먼스·카메라·생성 AI·HMD와 제작 이력",
+            "url": "https://www.shinhanagata.com/en/works/ergonomicembryo"
+          },
+          {
+            "label": "NTT ICC 공식 작품 페이지 — 2026년 전시 판본·기록물·구성",
+            "url": "https://www.ntticc.or.jp/en/archive/works/ergonomic-embryo/"
+          },
+          {
+            "label": "NTT ICC 공식 전시 페이지 — 개막일·장소·기간",
+            "url": "https://www.ntticc.or.jp/en/exhibitions/2026/who-decides-what-this-body-is/"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "‘Ergonomic Embryo’는 몸을 의자 이미지로 바꾸며 몸이 도구와 제도에 맞춰지는 자세를 묻고, ‘Brenda’는 기억 서사를 AI 이미지와 영상으로 연속 변환하며 무엇이 보존·왜곡되는지 질문한다. 둘은 변환으로 몸·기억의 경계를 다루지만 사용 기술과 주장하는 효과는 다르다.",
+        "itemIds": [
+          "2026-12-05-01",
+          "2026-12-05-06"
+        ]
+      }
+    },
+    {
       "date": "2026-12-04",
       "title": "관객의 흔적은 이미지의 규칙을 어떻게 바꾸는가",
       "summary": "관객의 움직임과 대답, 카메라의 출처 증명, 생물의 빛 반응이 서로 다른 이미지를 만든다. 작품이 입력을 처리하는 방식과 그 과정에서 공개되지 않는 조건까지 살핀다.",
@@ -33387,7 +33828,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-04T09:04:12+09:00",
+  "generatedAt": "2026-12-05T09:10:00+09:00",
   "schemaVersion": 2,
   "editorialPolicy": {
     "strictFrom": "2026-10-20",
@@ -33396,5 +33837,5 @@
     "latestMax": 8,
     "legacyNote": "현행 일간 기준 도입 전의 수록 개수·권역·출처 편중은 경고로 보존한다. 과거 날짜나 ID를 바꿔 기준을 맞추지 않는다."
   },
-  "lastEditorialReview": "2026-12-04"
+  "lastEditorialReview": "2026-12-05T08:55:00+09:00"
 }
