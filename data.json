@@ -1,6 +1,441 @@
 {
   "issues": [
     {
+      "date": "2026-12-04",
+      "title": "관객의 흔적은 이미지의 규칙을 어떻게 바꾸는가",
+      "summary": "관객의 움직임과 대답, 카메라의 출처 증명, 생물의 빛 반응이 서로 다른 이미지를 만든다. 작품이 입력을 처리하는 방식과 그 과정에서 공개되지 않는 조건까지 살핀다.",
+      "items": [
+        {
+          "id": "2026-12-04-01",
+          "originalTitle": "Techno Firma",
+          "creator": "John Fitzgerald · Godfrey Reggio",
+          "title": "관객의 움직임이 오벨리스크의 가상 풍경을 무너뜨린다",
+          "publishedAt": "2026 / PAMM, 마이애미 전시(2026.11.21–2027.06.06); The Vivid Unknown의 세 번째 이터레이션",
+          "url": "https://www.pamm.org/en/exhibition/techno-firma/",
+          "description": "3채널 영상·소리 설치에서 컴퓨터 비전이 관객의 움직임과 수에 반응한다. Reggio의 말과 개인 기록, 작품이 생성한 이미지들을 토대로 만든 모델이 자연·산업·도시 풍경을 생성하며, 사람들의 물리적 존재에 따라 장면은 가속하고 어두워진다.",
+          "insight": {
+            "mechanism": "세 화면의 오벨리스크를 둘러싼 관객을 컴퓨터 비전 센서가 감지한다. 움직임과 인원이 장면의 전환을 바꾸고, 생성된 풍경과 음악은 실시간으로 공간 안의 집단적 존재에 반응한다.",
+            "whyNow": "2026년 11월 21일 PAMM에서 새 이름·모델·소프트웨어·악보를 갖춘 Techno Firma로 공개됐다. 기관과 공동 제작자의 공식 기록은 이를 The Vivid Unknown의 세 번째 이터레이션으로도 위치시킨다.",
+            "directorPoint": "풍경의 변화에 군중의 움직임을 직접 연결하면, 인물의 표정이나 설명문 없이도 관객의 행동이 장면의 조건을 바꾸는 순간을 만들 수 있다. 실제 촬영 풍경과 생성 이미지를 구분해 제시해야 작품의 시뮬레이션이 자연의 기록으로 오인되지 않는다.",
+            "critique": "PAMM 가이드는 모델 입력을 Reggio의 말·개인 아카이브·자체 생성 이미지로 설명하지만 공동 제작기관 Onassis의 자료는 Reggio의 필름 네거티브를 강조한다. 두 기록은 강조점이 다르며 모델의 세부 구조와 각 자료의 범위는 공개 설명만으로 완전히 재구성할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감",
+              "신체·움직임"
+            ],
+            "tech": [
+              "생성AI",
+              "센서·인터랙션",
+              "데이터·시각화"
+            ],
+            "theme": [
+              "AI·저자성",
+              "인간-기계 관계",
+              "기후·환경"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": "John Fitzgerald — 뉴욕 / Godfrey Reggio — 산타페",
+            "region": "북미",
+            "venue": "Pérez Art Museum Miami, 마이애미, 미국"
+          },
+          "host": "pamm.org",
+          "image": "images/2026-12-04-01.jpg",
+          "imageFallback": "https://www.pamm.org/wp-content/uploads/2026/10/technofirma10-clouds-circuit-819x1024.png",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.pamm.org/en/exhibition/techno-firma/",
+            "sourceUrl": "https://www.pamm.org/wp-content/uploads/2026/10/technofirma10-clouds-circuit-819x1024.png",
+            "kind": "installation",
+            "credit": "John Fitzgerald · Godfrey Reggio / Pérez Art Museum Miami",
+            "caption": "세 채널의 생성 영상이 오벨리스크형 구조에 배치된 2026년 설치 전경",
+            "checkedAt": "2026-12-04T09:04:12+09:00",
+            "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+            "alt": "오벨리스크형 화면 세 면에 구름과 도시의 생성 영상이 비치는 Techno Firma 설치 전경"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-04T09:04:12+09:00",
+            "identity": "Techno Firma",
+            "identityRationale": "PAMM과 Onassis ONX의 2026년 공동 발표 작품이다. 관객의 움직임을 입력으로 삼아 세 화면의 생성 풍경과 소리를 바꾸는 3채널 설치이며, Reggio 기록을 학습 재료로 쓰는 시스템과 새로 생성된 자연·산업 이미지를 작품 안에서 구분해 읽을 수 있다. 이전 The Vivid Unknown을 재사용한 단순 재전시가 아니라 기관 자료가 새 이름·모델·소프트웨어·악보를 가진 새 작품이라고 확인한다.",
+            "evidence": [
+              "https://www.pamm.org/en/guide/techno-firma/",
+              "https://www.onassis.org/news/onassis-onx-and-p%C3%A9rez-art-museum-miami-present-technofirma"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / PAMM, 마이애미 전시(2026.11.21–2027.06.06); The Vivid Unknown의 세 번째 이터레이션"
+          }
+        },
+        {
+          "id": "2026-12-04-02",
+          "originalTitle": "nephomancer",
+          "creator": "misha de ridder · miragenesi",
+          "title": "구름 사진을 공개하지 않고 출처를 증명한다",
+          "publishedAt": "2026 / MoMI Schlosser Media Wall, 2026.10.29–12.06",
+          "url": "https://movingimage.org/event/nephomancer/",
+          "description": "Roc Camera로 촬영한 구름 사진에 영지식 증명을 적용해, 사진을 보지 않고도 센서에서 직접 왔다는 사실을 확인한다. 그 암호 데이터가 미디어월의 이미지와 음악을 만들고 관객이 보낸 단어 메시지는 화면에 나선형 흔적을 남긴다.",
+          "insight": {
+            "mechanism": "영지식 증명은 사진 내용을 열지 않은 채 카메라 센서에서 직접 생성됐다는 조건을 확인한다. 각 구름의 암호 데이터는 미디어월 이미지와 음악으로 변환되고, 관객의 단어 입력은 작품 안을 가로지르는 나선이 된다.",
+            "whyNow": "Museum of the Moving Image의 2026년 미디어월 상영은 12월 6일까지 이어진다. 기관은 원본 이미지를 숨기는 방식과 관객의 메시지 참여를 같은 설치 안에 둔다.",
+            "directorPoint": "정보 전체를 보여 주는 대신 출처가 성립하는 조건만 증명하고, 관객에게는 짧은 언어 입력을 맡기면 프라이버시와 참여를 동시에 장면의 규칙으로 만들 수 있다.",
+            "critique": "영지식 증명은 사진의 센서 출처를 확인하지만 사진 속 장면의 의미나 사실성을 증명하는 장치는 아니다. 기관 설명만으로 암호 시스템의 구현과 외부 검증 절차까지 확인할 수는 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "언어"
+            ],
+            "tech": [
+              "데이터·시각화",
+              "네트워크·웹",
+              "센서·인터랙션"
+            ],
+            "theme": [
+              "정보·불확실성",
+              "권력·감시",
+              "언어·번역"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Museum of the Moving Image, 아스토리아·뉴욕, 미국"
+          },
+          "host": "movingimage.org",
+          "image": "images/2026-12-04-02.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://movingimage.org/event/nephomancer/",
+            "sourceUrl": "https://movingimage.org/wp-content/uploads/2026/10/pressrelease-art-on-tezos-media-wall-20261030.pdf",
+            "kind": "artwork",
+            "credit": "misha de ridder · miragenesi / Museum of the Moving Image 공식 자료",
+            "caption": "구름 사진의 이미지와 작은 격자형 암호 데이터가 겹친 nephomancer 작품 이미지",
+            "checkedAt": "2026-12-04T09:04:12+09:00",
+            "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+            "alt": "흑백의 구름 사진 위에 작은 사각 격자 흔적이 겹친 nephomancer 작품 이미지"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-04T09:04:12+09:00",
+            "identity": "nephomancer",
+            "identityRationale": "작가 misha de ridder와 miragenesi의 공동 작품이다. Roc Camera의 영지식 증명, 구름 사진, 암호 데이터의 화면·음악 변환, 관객의 단어 메시지 입력이 하나의 특정 미디어월 설치 안에서 연결된다. 2026년 10월 29일부터 12월 6일까지 MoMI에 전시된 이 작품 자체를 다루며 Tezos 전시 전체나 작가 포트폴리오를 대신하지 않는다.",
+            "evidence": [
+              "https://movingimage.org/event/nephomancer/",
+              "https://movingimage.org/wp-content/uploads/2026/10/pressrelease-art-on-tezos-media-wall-20261030.pdf"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / MoMI Schlosser Media Wall, 2026.10.29–12.06"
+          }
+        },
+        {
+          "id": "2026-12-04-03",
+          "originalTitle": "Carsick",
+          "creator": "Tiffany Sia",
+          "title": "회전하는 도로와 라디오의 잔향이 분쟁의 흔적을 반복한다",
+          "publishedAt": "2026 / Kunsthalle Wien, 2026.11.13–2027.01.24",
+          "url": "https://kunsthallewien.at/en/exhibition/tiffany-sia-overt-listening",
+          "description": "Kinmen의 로터리를 도는 자동차에서 촬영한 2채널 영상이다. 정치 인물의 기념물과 위장 벙커가 일상 풍경 안에서 계속 순환하고, 라디오에서 녹음된 팝송의 배음은 목소리 같은 불안한 울림으로 이어진다.",
+          "insight": {
+            "mechanism": "자동차 카메라는 Kinmen의 로터리를 돌며 정치 인물의 기념물, 위장 벙커, 군사 구조물을 지나간다. 라디오에서 녹음한 대중가요의 배음은 말처럼 들리는 지속음으로 바뀌어 화면의 원운동과 연결된다.",
+            "whyNow": "2026년 새 영상 작품이 Kunsthalle Wien의 Tiffany Sia: Overt Listening 전시에서 공개됐고 전시는 2027년 1월 24일까지 이어진다. 전시 자료는 이 장소의 일상 풍경에 남은 냉전의 흔적을 현재의 형식으로 다룬다.",
+            "directorPoint": "반복해서 지나치는 지점을 같은 프레임에 놓고, 라디오의 익숙한 음을 식별하기 어려운 배음으로 바꾸면 장소의 반복성이 설명문 없이도 관객의 감각에 남는다.",
+            "critique": "작품의 시점과 사운드는 작가가 구성한 Kinmen의 정치적 풍경이다. 공식 자료는 주민 전체의 경험이나 현재 군사 상황을 대표한다고 주장하지 않으므로 이 작품의 시청각적 관찰과 지역의 총체적 현실을 구분해야 한다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "공간음향"
+            ],
+            "theme": [
+              "전쟁·폭력",
+              "기억·아카이브",
+              "도시·공동체"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": "뉴욕",
+            "region": "유럽",
+            "venue": "Kunsthalle Wien Museumsquartier, 빈, 오스트리아"
+          },
+          "host": "kunsthallewien.at",
+          "image": "images/2026-12-04-03.jpg",
+          "imageFallback": "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/Kunsthalle_TiffanySia_-3074.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://kunsthallewien.at/en/exhibition/tiffany-sia-overt-listening",
+            "sourceUrl": "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/Kunsthalle_TiffanySia_-3074.jpg",
+            "kind": "installation",
+            "credit": "Tiffany Sia / Kunsthalle Wien · photo Iris Ranzinger",
+            "caption": "Kunsthalle Wien 2026 설치 전경에서 2채널 영상 작업 Carsick을 보여주는 공식 사진",
+            "checkedAt": "2026-12-04T09:04:12+09:00",
+            "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+            "alt": "Kunsthalle Wien의 두 화면에 Carsick 영상이 투사된 설치 전경"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-04T09:04:12+09:00",
+            "identity": "Carsick",
+            "identityRationale": "Kunsthalle Wien 공식 보도자료는 Carsick을 2026년 신작 2채널 영상으로 명명하고 Kinmen의 로터리를 도는 차량 카메라, 정치 기념물·벙커, 라디오 팝송의 배음을 구체적으로 설명한다. 이 항목은 전시 전체나 Tiffany Sia의 장편 영화 Overt Listening과 구분되는 작품 하나를 다룬다.",
+            "evidence": [
+              "https://kunsthallewien.at/en/exhibition/tiffany-sia-overt-listening",
+              "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/Kunsthalle_Wien_Tiffany_Sia_Press_Release_EN.pdf"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / Kunsthalle Wien, 2026.11.13–2027.01.24"
+          }
+        },
+        {
+          "id": "2026-12-04-04",
+          "originalTitle": "696 Encounters / 696 Begegnungen",
+          "creator": "Karin Sander",
+          "title": "난간 위 개미의 왕복을 도시 교통의 축소판으로 편집한다",
+          "publishedAt": "2026 / ANNKA KULTYS GALLERY, 런던, 2026.10.09–12.05",
+          "url": "https://www.annkakultys.com/exhibitions/Karin-sander/",
+          "description": "난간 위를 오가는 개미들의 5분짜리 영상이다. 고정된 수직·수평의 구조와 파란 하늘 사이에서 개미는 혼란스럽고 조직적인 움직임을 만들며, Schoenberg식 무조 건반 사운드가 서로 부딪히는 순간을 짚는다.",
+          "insight": {
+            "mechanism": "고정된 건축 난간을 프레임 대부분에 두고 그 위를 오가는 개미를 5분간 촬영한다. 개미들의 충돌과 왕복에는 Ernst Surberg의 무조 건반 사운드가 엇박의 표식처럼 붙는다.",
+            "whyNow": "2026년 신작 영상과 현장 좌표를 쓰는 별도 비닐 작품이 런던 ANNKA KULTYS GALLERY에서 12월 5일까지 공개된다. 이번 영상은 작가의 환경·구조 관찰을 특정 난간과 개미의 움직임에 집중한다.",
+            "directorPoint": "큰 구조물을 움직이지 않은 채 작은 움직임이 프레임을 점유하도록 두고, 음을 행동에 맞춰 가볍게 어긋나게 배치하면 스케일의 역전과 리듬을 함께 만들 수 있다.",
+            "critique": "도시 교통과의 유사성은 갤러리의 작품 해석이지 개미 행동을 도시 인구 이동에 대응시킨 측정 결과는 아니다. 생태적 의미를 확장할 근거는 전시 설명보다 더 필요하다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름"
+            ],
+            "theme": [
+              "비인간·생태",
+              "지각·반사"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": "취리히·베를린",
+            "region": "유럽",
+            "venue": "ANNKA KULTYS GALLERY, 런던, 영국"
+          },
+          "host": "annkakultys.com",
+          "image": "images/2026-12-04-04.jpg",
+          "imageFallback": "https://www.annkakultys.com/wp-content/uploads/2026/09/Media_Karin_Sander_ANNKA_KULTYS_GALLERY-scaled.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.annkakultys.com/exhibitions/Karin-sander/",
+            "sourceUrl": "https://www.annkakultys.com/wp-content/uploads/2026/09/Media_Karin_Sander_ANNKA_KULTYS_GALLERY-scaled.jpg",
+            "kind": "artwork",
+            "credit": "Karin Sander / ANNKA KULTYS GALLERY",
+            "caption": "Karin Sander의 2026 영상 작품 696 Encounters / 696 Begegnungen 공식 이미지",
+            "checkedAt": "2026-12-04T09:04:12+09:00",
+            "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+            "alt": "난간 위를 이동하는 개미가 파란 하늘을 배경으로 보이는 696 Encounters 영상 이미지"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-04T09:04:12+09:00",
+            "identity": "696 Encounters / 696 Begegnungen",
+            "identityRationale": "ANNKA KULTYS GALLERY가 작품명을 696 Encounters / 696 Begegnungen으로 특정하고 제작연도 2026, 영상 매체·길이, 개미와 난간의 구도, 사운드 작곡자를 기록한다. 같은 전시에 있는 위치 좌표 비닐 작품과 혼합하지 않고 영상 하나만 선택했다.",
+            "evidence": [
+              "https://www.annkakultys.com/exhibitions/Karin-sander/",
+              "https://www.annkakultys.com/wp-content/uploads/2026/09/Media_Karin_Sander_ANNKA_KULTYS_GALLERY-scaled.jpg"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / ANNKA KULTYS GALLERY, 런던, 2026.10.09–12.05"
+          }
+        },
+        {
+          "id": "2026-12-04-05",
+          "originalTitle": "The Materialization of Time",
+          "creator": "teamLab",
+          "title": "자연에 축적된 시간을 자외선 아래에서 빛으로 드러낸다",
+          "publishedAt": "2026 / teamLab: Digitized Fukuoka Castle Ruins, 2026.10.30–2027.01.11",
+          "url": "https://www.teamlab.art/ew/materialization-time-fukuokacastle/fukuoka-castle/",
+          "description": "후쿠오카 성터의 나무에 자라는 이끼 umenokigoke가 자외선을 받으면 나타내는 노랑·파랑의 형광을 어두운 숲에서 드러내는 야외 설치다. teamLab은 이를 자연이 장기간 축적한 시간을 빛으로 드러내는 작업으로 설명한다.",
+          "insight": {
+            "mechanism": "실제 성터의 나무에 자라는 이끼가 자외선 아래서 보이는 노랑·파랑의 형광을 어두운 환경에서 드러낸다. 인공 영상이 아니라 생물의 반응이 작품의 빛을 만들며 관객은 숲의 나무 사이를 이동한다.",
+            "whyNow": "The Materialization of Time은 2026–2027 후쿠오카 성터 전시에서 공개 중이며 전시는 2027년 1월 11일까지 이어진다. 설치는 사람의 존재와 바람·비에 반응하는 야외 작업군 안에 놓인다.",
+            "directorPoint": "빛을 영상 표면에 그리는 대신 생물의 표면이 가진 반응을 어둠 속에서 보이게 하면, 장면의 변화와 함께 그 장소에 누적된 시간을 읽도록 관객의 속도를 늦출 수 있다.",
+            "critique": "팀랩 자료는 이끼의 형광과 작품의 현장 조건을 설명하지만 자외선의 세기·노출량, 생태 영향, 장기 보전 계획은 제시하지 않는다. 따라서 작품의 미학적 설명을 생태 보전 효과로 확대할 근거는 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감",
+              "공간감"
+            ],
+            "tech": [
+              "라이트·LED",
+              "바이오·생물"
+            ],
+            "theme": [
+              "비인간·생태",
+              "기후·환경",
+              "지각·반사"
+            ],
+            "scale": "도시·공공공간"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "후쿠오카 성터·마이즈루 공원, 후쿠오카, 일본"
+          },
+          "host": "teamlab.art",
+          "image": "images/2026-12-04-05.jpg",
+          "imageFallback": "https://teamlab-site.imagewave.pictures/b5EBo9Uo-OK6SM09ZTkEZQ/e87a5959-6b5c-4d75-f11c-f939f8fc9b00/public",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.teamlab.art/press/fukuoka-castle261102/",
+            "sourceUrl": "https://teamlab-site.imagewave.pictures/b5EBo9Uo-OK6SM09ZTkEZQ/e87a5959-6b5c-4d75-f11c-f939f8fc9b00/public",
+            "kind": "installation",
+            "credit": "teamLab",
+            "caption": "teamLab, The Materialization of Time, 2026. 후쿠오카 성터의 나무에 자라는 이끼가 자외선 아래에서 빛나는 실제 현장 촬영 이미지",
+            "checkedAt": "2026-12-04T09:04:12+09:00",
+            "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 작가의 표기된 작품 크레딧을 유지하며 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+            "alt": "어두운 나무 가지의 이끼가 노랑과 파랑으로 빛나는 The Materialization of Time의 실제 현장 이미지"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-04T09:04:12+09:00",
+            "identity": "The Materialization of Time",
+            "identityRationale": "teamLab 공식 작품 페이지는 이 제목과 제작연도 2026을 특정하고, 우메노키고케 이끼의 자외선 아래 형광을 실제 성터의 나무에서 드러내는 조건과 현장 촬영임을 설명한다. 같은 장소의 Stone Steps of Oblivion이나 전시 전체 제목을 이 작품과 합치지 않았다.",
+            "evidence": [
+              "https://www.teamlab.art/ew/materialization-time-fukuokacastle/fukuoka-castle/",
+              "https://www.teamlab.art/press/fukuoka-castle261102/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / teamLab: Digitized Fukuoka Castle Ruins, 2026.10.30–2027.01.11"
+          }
+        },
+        {
+          "id": "2026-12-04-06",
+          "originalTitle": "Who We Are",
+          "creator": "Junior Major · Australian National Maritime Museum",
+          "title": "관객의 대답을 겹쳐 공동의 얼굴로 투사한다",
+          "publishedAt": "2026 / Australian National Maritime Museum, 2026.11.12부터 상설 공개",
+          "url": "https://www.sea.museum/en/whats-on/exhibitions/who-we-are-what-we-carry",
+          "description": "호주의 여러 사람과 나눈 인터뷰에서 나온 질문에 관객이 답하면, 생각·시각·말하기·감정을 나타내는 시각 조각을 조합해 복합 초상을 만든다. 완성된 초상은 투사 벽에 차례로 더해져 차이를 유지한 공동 이미지를 이룬다.",
+          "insight": {
+            "mechanism": "관람객은 생각·보는 것·맛·감정에 관한 질문에 응답한다. 응답은 서로 다른 사람의 얼굴에서 가져온 시각 조각을 조합한 초상으로 나타나며, 완성된 초상은 벽에 투사되어 누적된다.",
+            "whyNow": "Australian National Maritime Museum은 2026년 11월 12일부터 이 인터랙티브 갤러리 경험을 공개했다. 전시는 개인의 대답과 이주·가족·문화·소속감에 관한 기록을 연결한다.",
+            "directorPoint": "짧은 질문을 거쳐 개인의 답이 형태와 순서를 가진 군집 이미지에 편입되도록 하면 참여가 관람자의 화면 안에서 끝나지 않고 공간의 공통 표면을 바꾸게 할 수 있다.",
+            "critique": "공식 자료는 상설 인터랙티브 경험의 구성과 목표를 설명하지만, 대답의 저장 기간·집계 방식·초상 조합 규칙은 공개하지 않는다. 이를 사회적 대표성이나 소속감의 객관적 측정으로 읽을 수는 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "언어",
+              "신체·움직임"
+            ],
+            "tech": [
+              "데이터·시각화",
+              "프로젝션"
+            ],
+            "theme": [
+              "신체·정체성",
+              "도시·공동체",
+              "돌봄·책임"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": "시드니",
+            "region": "오세아니아",
+            "venue": "Australian National Maritime Museum, 시드니, 호주"
+          },
+          "host": "sea.museum",
+          "image": "images/2026-12-04-06.jpg",
+          "imageFallback": "https://cms-web-media.seamuseum.net/public/styles/square/public/2026-10/who-we-are.png?itok=giMnjA0w&v=87be3fd5a8bd",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.sea.museum/en/whats-on/exhibitions/who-we-are-what-we-carry",
+            "sourceUrl": "https://cms-web-media.seamuseum.net/public/styles/square/public/2026-10/who-we-are.png?itok=giMnjA0w&v=87be3fd5a8bd",
+            "kind": "installation",
+            "credit": "Junior Major / Australian National Maritime Museum",
+            "caption": "Who We Are 인터랙티브 초상 경험을 관람객과 투사 화면으로 보여주는 공식 3D 렌더",
+            "checkedAt": "2026-12-04T09:04:12+09:00",
+            "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 이미지가 실제 촬영 사진이 아닌 기관의 3D 렌더임을 표시하고 공개를 별도 이용허락으로 간주하지 않는다.",
+            "alt": "관람객이 태블릿에 응답하고 여러 사람의 얼굴 조각으로 이루어진 초상이 벽에 투사되는 공식 3D 렌더"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-04T09:04:12+09:00",
+            "identity": "Who We Are",
+            "identityRationale": "Australian National Maritime Museum의 공동 전시 Who We Are / What We Carry 중 한 부분을 골랐다. 공식 페이지는 Who We Are와 What We Carry를 두 개의 상호보완적 작품으로 분리하며, 전자는 질문 기반의 복합 초상과 관객 참여, 후자는 소장품 오브젝트와 이동·기억을 다룬다고 구분한다. 여기서는 전자만을 Junior Major와 박물관이 개발한 2026 인터랙티브 경험으로 기록했다.",
+            "evidence": [
+              "https://www.sea.museum/en/whats-on/exhibitions/who-we-are-what-we-carry",
+              "https://www.sea.museum/en/about/media/2026/11/explore-belonging-in-new-immersive",
+              "https://juniormajor.com/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 / Australian National Maritime Museum, 2026.11.12부터 상설 공개"
+          }
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "생성 풍경의 재료와 붕괴는 누가 정하는가",
+        "keywords": [
+          "데이터셋",
+          "관객의 위치",
+          "생성된 자연"
+        ],
+        "sections": [
+          {
+            "heading": "세 화면을 관객의 입력과 연결한다",
+            "body": "Techno Firma는 세 채널의 영상·소리 설치다. 관객의 움직임과 수를 컴퓨터 비전으로 감지해 장면의 전환을 바꾸며, 화면의 풍경은 오벨리스크 주변의 집단적 존재에 반응한다. 관객은 추적 영역에 들어가 변화를 만들거나 좌석에서 지켜볼 수 있다."
+          },
+          {
+            "heading": "아카이브는 재료이자 편집 규칙이다",
+            "body": "PAMM 가이드는 Reggio의 말과 개인 아카이브, 작품 자체가 생성한 이미지가 모델의 재료라고 설명한다. Fitzgerald가 버전을 선택하고 Reggio가 검토하며, 각 이미지에는 프롬프트·모델·시드 번호가 연결된다. 이 구조에서 누가 데이터를 골라 학습의 다음 단계에 넣는지는 저자성의 일부다."
+          },
+          {
+            "heading": "생성된 자연은 현장 기록이 아니다",
+            "body": "기관은 화면 속 자연·도시 풍경을 컴퓨터가 생성한 이미지로 설명하고 실제 장소를 촬영한 장면으로 소개하지 않는다. 관객의 존재가 자연에서 공장·도로·군중으로 장면이 이동하게 하는 연출은 환경 변화의 증거 측정이 아니라 작품이 설계한 시청각 논증이다."
+          },
+          {
+            "heading": "공식 설명 사이의 차이를 남긴다",
+            "body": "PAMM의 제작 가이드는 언어·개인 기록·자체 생성 이미지까지 설명하지만 Onassis ONX의 소개는 Reggio의 필름 네거티브 학습을 전면에 둔다. 두 자료는 작업의 재료를 다른 폭으로 요약한다. 정확한 학습 입력과 권리·선별 기준을 모두 알 수 있다고 단정하지 않는 것이 이 작품의 정체성을 더 정확히 읽는 길이다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "PAMM 공식 제작 가이드 — 모델 재료·선택·관객의 역할",
+            "url": "https://www.pamm.org/en/guide/techno-firma/"
+          },
+          {
+            "label": "Onassis ONX 공동 제작 발표 — 전시 맥락·이전 버전과의 관계",
+            "url": "https://www.onassis.org/news/onassis-onx-and-p%C3%A9rez-art-museum-miami-present-technofirma"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "Techno Firma는 한 예술가의 기록을 선택·생성 모델의 재료로 공개하고, nephomancer는 원본 구름 사진을 감춘 채 카메라 출처의 증명만 화면에 남긴다. 두 작업은 데이터와 이미지의 연결을 다루지만 하나는 선택과 생성의 계보를, 다른 하나는 공개하지 않을 정보의 경계를 관객 참여의 규칙으로 만든다.",
+        "itemIds": [
+          "2026-12-04-01",
+          "2026-12-04-02"
+        ]
+      }
+    },
+    {
       "date": "2026-12-03",
       "title": "흩어지는 공기와 다시 조립한 공간",
       "summary": "연기의 고리와 재구성한 서울, 방문과 글의 흔적이 쌓이는 웹, 소리와 영상으로 지형을 만드는 실험을 함께 읽는다.",
@@ -32952,7 +33387,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-03T11:23:30+09:00",
+  "generatedAt": "2026-12-04T09:04:12+09:00",
   "schemaVersion": 2,
   "editorialPolicy": {
     "strictFrom": "2026-10-20",
@@ -32961,5 +33396,5 @@
     "latestMax": 8,
     "legacyNote": "현행 일간 기준 도입 전의 수록 개수·권역·출처 편중은 경고로 보존한다. 과거 날짜나 ID를 바꿔 기준을 맞추지 않는다."
   },
-  "lastEditorialReview": "2026-11-18"
+  "lastEditorialReview": "2026-12-04"
 }

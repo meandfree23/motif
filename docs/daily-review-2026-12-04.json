@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-04",
+  "researchedAt": "2026-12-04T09:04:12+09:00",
+  "baseCommit": "af97691eefd3ba0543ff2b284da19260e8561448",
+  "previousIssuesPreserved": 103,
+  "previousItemsPreserved": 579,
+  "missionAndPoliciesPreserved": true,
+  "reviewResult": "공식 기관·작가/공동제작자 1차 자료에서 작품 단위의 제목·제작연도·매체·관객 역할·발표 맥락을 교차 확인했다. 6개 모두 2026년 특정 작품/커미션이며 전시 전체 제목과 작품 제목을 분리했다. 4개 권역을 확보했다. 이미지 프리뷰 6건을 공식 원본과 눈으로 대조했고 6건 모두 작품 또는 해당 기관의 명시된 작품 렌더다. 공식 공개를 이미지 재사용 허가로 간주하지 않는 권리 문구를 유지했다.",
+  "items": [
+    {
+      "id": "2026-12-04-01",
+      "title": "Techno Firma",
+      "kind": "new-work",
+      "workYear": 2026,
+      "identity": "Techno Firma",
+      "evidence": [
+        "https://www.pamm.org/en/guide/techno-firma/",
+        "https://www.onassis.org/news/onassis-onx-and-p%C3%A9rez-art-museum-miami-present-technofirma"
+      ],
+      "imageSource": {
+        "sourcePage": "https://www.pamm.org/en/exhibition/techno-firma/",
+        "sourceUrl": "https://www.pamm.org/wp-content/uploads/2026/10/technofirma10-clouds-circuit-819x1024.png",
+        "kind": "installation",
+        "credit": "John Fitzgerald · Godfrey Reggio / Pérez Art Museum Miami",
+        "caption": "세 채널의 생성 영상이 오벨리스크형 구조에 배치된 2026년 설치 전경",
+        "checkedAt": "2026-12-04T09:04:12+09:00",
+        "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+        "alt": "오벨리스크형 화면 세 면에 구름과 도시의 생성 영상이 비치는 Techno Firma 설치 전경"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-12-04-02",
+      "title": "nephomancer",
+      "kind": "new-work",
+      "workYear": 2026,
+      "identity": "nephomancer",
+      "evidence": [
+        "https://movingimage.org/event/nephomancer/",
+        "https://movingimage.org/wp-content/uploads/2026/10/pressrelease-art-on-tezos-media-wall-20261030.pdf"
+      ],
+      "imageSource": {
+        "sourcePage": "https://movingimage.org/event/nephomancer/",
+        "sourceUrl": "https://movingimage.org/wp-content/uploads/2026/10/pressrelease-art-on-tezos-media-wall-20261030.pdf",
+        "kind": "artwork",
+        "credit": "misha de ridder · miragenesi / Museum of the Moving Image 공식 자료",
+        "caption": "구름 사진의 이미지와 작은 격자형 암호 데이터가 겹친 nephomancer 작품 이미지",
+        "checkedAt": "2026-12-04T09:04:12+09:00",
+        "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+        "alt": "흑백의 구름 사진 위에 작은 사각 격자 흔적이 겹친 nephomancer 작품 이미지"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-12-04-03",
+      "title": "Carsick",
+      "kind": "new-work",
+      "workYear": 2026,
+      "identity": "Carsick",
+      "evidence": [
+        "https://kunsthallewien.at/en/exhibition/tiffany-sia-overt-listening",
+        "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/Kunsthalle_Wien_Tiffany_Sia_Press_Release_EN.pdf"
+      ],
+      "imageSource": {
+        "sourcePage": "https://kunsthallewien.at/en/exhibition/tiffany-sia-overt-listening",
+        "sourceUrl": "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/Kunsthalle_TiffanySia_-3074.jpg",
+        "kind": "installation",
+        "credit": "Tiffany Sia / Kunsthalle Wien · photo Iris Ranzinger",
+        "caption": "Kunsthalle Wien 2026 설치 전경에서 2채널 영상 작업 Carsick을 보여주는 공식 사진",
+        "checkedAt": "2026-12-04T09:04:12+09:00",
+        "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+        "alt": "Kunsthalle Wien의 두 화면에 Carsick 영상이 투사된 설치 전경"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-12-04-04",
+      "title": "696 Encounters / 696 Begegnungen",
+      "kind": "new-work",
+      "workYear": 2026,
+      "identity": "696 Encounters / 696 Begegnungen",
+      "evidence": [
+        "https://www.annkakultys.com/exhibitions/Karin-sander/",
+        "https://www.annkakultys.com/wp-content/uploads/2026/09/Media_Karin_Sander_ANNKA_KULTYS_GALLERY-scaled.jpg"
+      ],
+      "imageSource": {
+        "sourcePage": "https://www.annkakultys.com/exhibitions/Karin-sander/",
+        "sourceUrl": "https://www.annkakultys.com/wp-content/uploads/2026/09/Media_Karin_Sander_ANNKA_KULTYS_GALLERY-scaled.jpg",
+        "kind": "artwork",
+        "credit": "Karin Sander / ANNKA KULTYS GALLERY",
+        "caption": "Karin Sander의 2026 영상 작품 696 Encounters / 696 Begegnungen 공식 이미지",
+        "checkedAt": "2026-12-04T09:04:12+09:00",
+        "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+        "alt": "난간 위를 이동하는 개미가 파란 하늘을 배경으로 보이는 696 Encounters 영상 이미지"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-12-04-05",
+      "title": "The Materialization of Time",
+      "kind": "new-work",
+      "workYear": 2026,
+      "identity": "The Materialization of Time",
+      "evidence": [
+        "https://www.teamlab.art/ew/materialization-time-fukuokacastle/fukuoka-castle/",
+        "https://www.teamlab.art/press/fukuoka-castle261102/"
+      ],
+      "imageSource": {
+        "sourcePage": "https://www.teamlab.art/press/fukuoka-castle261102/",
+        "sourceUrl": "https://teamlab-site.imagewave.pictures/b5EBo9Uo-OK6SM09ZTkEZQ/e87a5959-6b5c-4d75-f11c-f939f8fc9b00/public",
+        "kind": "installation",
+        "credit": "teamLab",
+        "caption": "teamLab, The Materialization of Time, 2026. 후쿠오카 성터의 나무에 자라는 이끼가 자외선 아래에서 빛나는 실제 현장 촬영 이미지",
+        "checkedAt": "2026-12-04T09:04:12+09:00",
+        "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 작가의 표기된 작품 크레딧을 유지하며 기관의 공개를 별도 이용허락으로 간주하지 않는다.",
+        "alt": "어두운 나무 가지의 이끼가 노랑과 파랑으로 빛나는 The Materialization of Time의 실제 현장 이미지"
+      },
+      "imageManuallyCompared": true
+    },
+    {
+      "id": "2026-12-04-06",
+      "title": "Who We Are",
+      "kind": "new-work",
+      "workYear": 2026,
+      "identity": "Who We Are",
+      "evidence": [
+        "https://www.sea.museum/en/whats-on/exhibitions/who-we-are-what-we-carry",
+        "https://www.sea.museum/en/about/media/2026/11/explore-belonging-in-new-immersive",
+        "https://juniormajor.com/"
+      ],
+      "imageSource": {
+        "sourcePage": "https://www.sea.museum/en/whats-on/exhibitions/who-we-are-what-we-carry",
+        "sourceUrl": "https://cms-web-media.seamuseum.net/public/styles/square/public/2026-10/who-we-are.png?itok=giMnjA0w&v=87be3fd5a8bd",
+        "kind": "installation",
+        "credit": "Junior Major / Australian National Maritime Museum",
+        "caption": "Who We Are 인터랙티브 초상 경험을 관람객과 투사 화면으로 보여주는 공식 3D 렌더",
+        "checkedAt": "2026-12-04T09:04:12+09:00",
+        "usageBasis": "작품 비평을 위한 출처·저자 표기 축소 프리뷰. 이미지가 실제 촬영 사진이 아닌 기관의 3D 렌더임을 표시하고 공개를 별도 이용허락으로 간주하지 않는다.",
+        "alt": "관람객이 태블릿에 응답하고 여러 사람의 얼굴 조각으로 이루어진 초상이 벽에 투사되는 공식 3D 렌더"
+      },
+      "imageManuallyCompared": true
+    }
+  ],
+  "excludedCandidates": [
+    {
+      "name": "What the Record Forgot (Ars Electronica)",
+      "reason": "공식 이미지가 참여자·초상·워크숍 장면으로 확인되어 특정 작품 이미지와 일치하지 않음; 이미지/작품 정체성 검증에서 제외"
+    },
+    {
+      "name": "Site Interruptions (MoMI)",
+      "reason": "개별 작품명이 특정되지 않은 시리즈 성격과 공식 이미지 대상 불확실로 개별 작품 단위의 정체성 검증 불가"
+    }
+  ],
+  "regionDisclosure": "북미 2, 유럽 2, 동아시아 1, 오세아니아 1. 출처 소재지가 아니라 각 공식적으로 기록된 발표·전시·커미션 지역을 사용했다.",
+  "sourceRoles": {
+    "focus": "PAMM의 특정 전시·작품 가이드와 Onassis 공동제작기관 발표를 서로 대조했으며, 두 기관 발표를 독립 취재로 계산하지 않음.",
+    "otherItems": "기관의 전시/프로그램 페이지와 작품·작가의 1차 기록을 사용. 발표자료의 사실과 해석을 구분."
+  },
+  "gates": {
+    "candidate": {
+      "passed": true,
+      "fail": 0,
+      "warn": 0
+    },
+    "date": {
+      "passed": true,
+      "fail": 0,
+      "warn": 1,
+      "warning": "teamLab은 11월 26일자와 14일 안에 같은 창작자 표기가 있으나 별개의 특정 작품. 크레딧을 보존했으며 정책상 FAIL이 아닌 WARN."
+    },
+    "archive": {
+      "passed": true,
+      "fail": 0,
+      "warn": 81,
+      "note": "과거 형식 경고는 기존 콘텐츠 보존 원칙에 따라 그대로 유지."
+    },
+    "linked": {
+      "passed": true,
+      "fail": 0,
+      "warn": 0
+    },
+    "identity": {
+      "passed": true,
+      "fail": 0,
+      "warn": 0,
+      "manualReview": true
+    },
+    "images": {
+      "passed": true,
+      "fail": 0,
+      "warn": 0,
+      "checked": 6
+    },
+    "quality": {
+      "passed": true
+    }
+  },
+  "creatorWarning": {
+    "count": 1,
+    "reason": "teamLab은 2026-11-26-05와 14일 이내 중복 창작자 경고. 작품 제목·전시·매체와 이미지가 다르며 명시적인 2026 신규 작품으로 확인. 경고는 숨기지 않음."
+  },
+  "verifiedAt": "2026-12-04T09:11:16+09:00"
+}

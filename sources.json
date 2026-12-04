@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-04",
   "rule": "하루 한 출처(도메인) 최대 2개, 한 이슈에 최소 3개 권역, 30일 기준 한 권역 50% 이하",
   "sources": [
     {
@@ -610,6 +610,55 @@
       "region": "동아시아",
       "place": "서울 전시·작가 작업 원장",
       "type": "작가"
+    },
+    {
+      "name": "Pérez Art Museum Miami (PAMM)",
+      "url": "https://www.pamm.org/en/",
+      "region": "북미",
+      "place": "마이애미, 미국",
+      "type": "미술관"
+    },
+    {
+      "name": "Museum of the Moving Image",
+      "url": "https://movingimage.org/",
+      "region": "북미",
+      "place": "아스토리아·뉴욕, 미국",
+      "type": "미디어아트 기관"
+    },
+    {
+      "name": "Kunsthalle Wien",
+      "url": "https://kunsthallewien.at/en/",
+      "region": "유럽",
+      "place": "빈, 오스트리아",
+      "type": "미술관"
+    },
+    {
+      "name": "ANNKA KULTYS GALLERY",
+      "url": "https://www.annkakultys.com/",
+      "region": "유럽",
+      "place": "런던, 영국",
+      "type": "갤러리"
+    },
+    {
+      "name": "teamLab",
+      "url": "https://www.teamlab.art/",
+      "region": "동아시아",
+      "place": "일본 / 전시 장소별 구분",
+      "type": "아트 콜렉티브"
+    },
+    {
+      "name": "Australian National Maritime Museum",
+      "url": "https://www.sea.museum/en/",
+      "region": "오세아니아",
+      "place": "시드니, 호주",
+      "type": "박물관"
+    },
+    {
+      "name": "Junior Major",
+      "url": "https://juniormajor.com/",
+      "region": "오세아니아",
+      "place": "시드니, 호주",
+      "type": "창작 스튜디오"
     }
   ]
 }
