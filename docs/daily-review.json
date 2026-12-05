@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-06",
+  "researchedAt": "2026-12-06T08:52:00+09:00",
+  "baseCommit": {
+    "sha": "feed462e671de7edbe430daf3b6a3c3ba48b5d0c"
+  },
+  "researchIdentityReview": {
+    "items": [
+      {
+        "id": "2026-12-06-01",
+        "identity": "Strata",
+        "kind": "new-work",
+        "workYear": 2026,
+        "evidence": [
+          "https://www.mumok.at/en/calendar/opening-verena-paravel",
+          "https://www.mumok.at/en/exhibitions/verena-paravel"
+        ],
+        "imageSource": "https://www.mumok.at/fileadmin/_processed_/9/6/csm__STRATA_EDIT_8.00_53_11_20.Still073_2cb4dcf12a.jpg",
+        "imageCaption": "Verena Paravel, Strata (2026) 상세 스틸. mumok 공식 페이지 캡션."
+      },
+      {
+        "id": "2026-12-06-02",
+        "identity": "Leviathan Cycle, Episode 9: Hye Yeon, Nemo & Ding Ling",
+        "kind": "new-work",
+        "workYear": 2026,
+        "evidence": [
+          "https://shezaddawood.com/i/leviathan-cycle-episode-9-hye-yeon-nemo-and-ding-ling",
+          "https://shezaddawood.com/article/leviathan-cycle-2017-2026"
+        ],
+        "imageSource": "https://cdn.sanity.io/images/yr567y7k/production/ceb054482435bbc0613e8754e7b82380de275f9b-3840x2160.jpg?rect=0,77,3840,2006&w=1200&h=627&fit=crop&auto=format",
+        "imageCaption": "Leviathan Cycle, Episode 9: Hye Yeon, Nemo & Ding Ling (2026), 작가 공식 페이지 스틸.",
+        "temporalDisclosure": "2026 HD video, 17:12 · Commissioned by Barakat Contemporary, Seoul"
+      },
+      {
+        "id": "2026-12-06-03",
+        "identity": "Thousands Lives",
+        "kind": "reexhibition",
+        "workYear": 2023,
+        "evidence": [
+          "https://www.mmca.go.kr/eng/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202610220002101",
+          "https://iancheng.com/"
+        ],
+        "imageSource": "https://www.mmca.go.kr/upload/exhibition/2026/10/dse_2026102205112692119415.jpg",
+        "imageCaption": "Ian Cheng, Thousands Lives (2023), Live Simulation, dimensions variable. MMCA 공식 전시 이미지."
+      },
+      {
+        "id": "2026-12-06-04",
+        "identity": "Dance in Flames",
+        "kind": "new-work",
+        "workYear": 2026,
+        "evidence": [
+          "https://www.acmi.net.au/whats-on/bhenji-ra-dance-in-flames/",
+          "https://www.bhenjira.com/"
+        ],
+        "imageSource": "https://acmi-website-media-prod.s3.amazonaws.com/media/images/Bhenjira_dancesinflames_webheader.original.png",
+        "imageCaption": "Dance in Flames (2026). ACMI 공식 페이지 이미지 캡션."
+      },
+      {
+        "id": "2026-12-06-05",
+        "identity": "Object (RE) Oriented Debris",
+        "kind": "reexhibition",
+        "workYear": 2024,
+        "evidence": [
+          "https://www.chiarapassa.it/artworks-2016-2026.html",
+          "https://movingimage.org/wp-content/uploads/2026/10/pressrelease-art-on-tezos-media-wall-20261030.pdf"
+        ],
+        "imageSource": "https://www.chiarapassa.it/o-debris-chiara-passa%20(2).jpg",
+        "imageCaption": "Object (RE) Oriented Debris, contextual-awareness AR version (2024); MoMI 2026 미디어월 발표 사진 아님."
+      },
+      {
+        "id": "2026-12-06-06",
+        "identity": "Going Places Sitting Down",
+        "kind": "reexhibition",
+        "workYear": 2004,
+        "evidence": [
+          "https://www.denverartmuseum.org/en/exhibitions/fuse-box-hiraki-sawa",
+          "https://www.ngv.vic.gov.au/explore/collection/work/82821/"
+        ],
+        "imageSource": "https://d26jxt5097u8sr.cloudfront.net/s3fs-public/styles/width_1400/public/2026-11/Going%20Places%20Sitting%20Down%201.jpg?itok=zZRzsTJ8",
+        "imageCaption": "Hiraki Sawa, Going Places Sitting Down (2004), Denver Art Museum 공식 전시 스틸."
+      }
+    ],
+    "manualGenreJudgmentRequired": true
+  },
+  "checks": {
+    "candidates": {
+      "passed": true,
+      "fail": 0,
+      "warn": 0,
+      "command": "node scripts/check-dedup.mjs data.json --candidates candidates.json --memory curator_memory.json --json"
+    },
+    "date": {
+      "passed": true,
+      "fail": 0,
+      "warn": 0,
+      "command": "node scripts/check-dedup.mjs data.json --new 2026-12-06 --memory curator_memory.json --json"
+    },
+    "archive": {
+      "passed": true,
+      "fail": 0,
+      "note": "전체 106호 감사에서 FAIL 0; 과거 보존 경고는 기존 상태 유지"
+    },
+    "linked": {
+      "passed": true,
+      "fail": 0,
+      "warn": 0,
+      "command": "node scripts/check-linked-data.mjs data.json signals.json toolkit.json"
+    },
+    "identity": {
+      "passed": true,
+      "fail": 0,
+      "items": 6,
+      "manualGenreJudgmentRequired": true,
+      "command": "node scripts/check-research-identity.mjs data.json 2026-12-06"
+    },
+    "images": {
+      "passed": true,
+      "fail": 0,
+      "checked": 6,
+      "allOfficialWorkMatches": true,
+      "localFormatValidation": true,
+      "command": "python3 scripts/check-images.py data.json --date 2026-12-06 --root ."
+    },
+    "quality": {
+      "passed": true,
+      "fail": 0,
+      "issueItems": 6,
+      "focusSections": 4,
+      "focusSources": 3,
+      "regions": 4,
+      "maxItemsPerDomain": 1,
+      "command": "node scripts/test-quality.mjs"
+    }
+  },
+  "rightsNote": "공식 페이지의 공개를 별도 이용허락이나 공개 라이선스로 간주하지 않는다. 출처·크레딧·캡션을 유지하고 비평용 축소 프리뷰로 사용한다.",
+  "verifiedAt": "2026-12-06T08:52:00+09:00"
+}

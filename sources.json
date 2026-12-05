@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:55:00+09:00",
+  "updatedAt": "2026-12-06T08:52:00+09:00",
   "rule": "하루 한 출처(도메인) 최대 2개, 한 이슈에 최소 3개 권역, 30일 기준 한 권역 50% 이하",
   "sources": [
     {
@@ -680,6 +680,34 @@
       "region": "북미",
       "place": "브루클린, 미국",
       "type": "전시기관"
+    },
+    {
+      "name": "mumok",
+      "url": "https://www.mumok.at/en/",
+      "region": "유럽",
+      "place": "빈, 오스트리아",
+      "type": "미술관"
+    },
+    {
+      "name": "Shezad Dawood",
+      "url": "https://shezaddawood.com/",
+      "region": "동아시아",
+      "place": "서울, 한국 (작품 의뢰 기준)",
+      "type": "작가 공식 사이트"
+    },
+    {
+      "name": "Chiara Passa",
+      "url": "https://www.chiarapassa.it/",
+      "region": "북미",
+      "place": "뉴욕, 미국 (MoMI 작품 발표 기준)",
+      "type": "작가 공식 사이트"
+    },
+    {
+      "name": "Denver Art Museum",
+      "url": "https://www.denverartmuseum.org/en/",
+      "region": "북미",
+      "place": "덴버, 미국",
+      "type": "미술관"
     }
   ]
 }
