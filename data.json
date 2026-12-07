@@ -1,6 +1,434 @@
 {
   "issues": [
     {
+      "date": "2026-12-07",
+      "title": "기록 장치는 무엇을 보이게 하고 무엇을 숨기는가",
+      "summary": "빈에서는 진먼 제도의 방송과 군사 풍경을 엮은 새 영화가 전시 중이다. 싱가포르의 2채널 영상은 식민지 기록·동의받은 현재 촬영·AI 생성 이미지를 마주 세우고, 회전하는 열린 수장고는 전시 이후의 시간을 묻는다. 바르셀로나의 역사 다이어그램과 홍콩의 1995/2017 설치는 현재 재전시로, 멜버른의 인형집 작업은 12월 9일 시연 예정으로 구분했다.",
+      "items": [
+        {
+          "id": "2026-12-07-01",
+          "originalTitle": "Overt Listening",
+          "creator": "Tiffany Sia",
+          "title": "군사 경계의 풍경을 방송 소리와 화면 글자로 다시 듣는다",
+          "publishedAt": "2026 신작 영화 · Kunsthalle Wien 2026.11.13–2027.01.24 전시",
+          "url": "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/KHW_Tiffany-Sia_Handout_EN_digital.pdf",
+          "description": "Tiffany Sia의 2026년 영화는 대만 진먼 제도의 해안과 군사 벙커, 박물관 전시를 오가며 공식 기록과 구술사를 화면 글자로 엮는다. 라디오 방송, 전파 방해 신호, 대중음악의 소리는 풍경에 남은 냉전의 시간을 가리킨다. 공식 이미지는 영화 자체의 스틸로 확인했다.",
+          "insight": {
+            "mechanism": "보이스오버 대신 화면 글자를 이용해 공식·구술 기록을 병치하고, 방송·전파 방해·음악의 소리를 풍경 이미지와 결합한다. 관객은 같은 장면을 보면서 들리는 정보의 출처를 따로 추적한다.",
+            "whyNow": "Kunsthalle Wien 개인전이 2026년 11월 13일 개막했다. 영화 제작연도 2026과 전시 기간을 분리했다.",
+            "directorPoint": "해안의 아름다운 롱숏 다음에 군사 시설을 설명하는 글자를 덧붙이는 순서보다, 화면·문장·방송 음원이 서로 다른 시점에 들어오는 리듬을 설계한다. 스틸 한 장을 진먼 전체의 증거로 쓰지 않는다.",
+            "critique": "전시 자료는 구술사와 공식사를 다룬다고 밝히지만 영화의 모든 인터뷰·아카이브 출처를 페이지에서 열거하지 않는다. 화면 속 풍경만으로 특정 지역의 정치적 입장을 단정할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "아카이브",
+              "현장기록"
+            ],
+            "theme": [
+              "전쟁·폭력",
+              "기억·아카이브",
+              "기술·권력"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "Kunsthalle Wien, 빈, 오스트리아"
+          },
+          "host": "kunsthallewien.at",
+          "image": "images/2026-12-07-01.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://kunsthallewien.at/en/exhibition/tiffany-sia-overt-listening",
+            "sourceUrl": "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/Overt_Listening_Still_11_16-9.jpg",
+            "kind": "film-still",
+            "credit": "Tiffany Sia · Courtesy the artist and Maxwell Graham, New York",
+            "caption": "Tiffany Sia, Overt Listening (still), 2026. Kunsthalle Wien 공식 페이지.",
+            "checkedAt": "2026-12-07T19:22:00+09:00",
+            "usageBasis": "공식 작품 자료의 출처와 크레딧을 유지한 비평용 프리뷰. 별도 공개 라이선스로 간주하지 않음.",
+            "alt": "안개 낀 해안 앞 얕은 물을 작은 배가 지나가는 Overt Listening 공식 스틸"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-07T19:22:00+09:00",
+            "identity": "Overt Listening",
+            "evidence": [
+              "https://kunsthallewien.at/en/exhibition/tiffany-sia-overt-listening",
+              "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/KHW_Tiffany-Sia_Handout_EN_digital.pdf"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 신작 영화 · Kunsthalle Wien 2026.11.13–2027.01.24 전시",
+            "identityRationale": "공식 전시 페이지와 전시 핸드아웃이 2026년 영화, 진먼 제도, 화면 글자와 방송 소리의 사용을 명시한다. 해당 이미지 캡션은 Overt Listening의 영화 스틸로 직접 표기된다."
+          }
+        },
+        {
+          "id": "2026-12-07-02",
+          "originalTitle": "From ARPANET to DARWARS via the Internet",
+          "creator": "Suzanne Treister",
+          "title": "인터넷의 군사·과학 계보를 한 장의 역사 다이어그램으로 압축한다",
+          "publishedAt": "2009–2011 HEXEN 2.0 / Historical Diagrams · Barcelona 2026.12.03–2027.04.01 재전시",
+          "url": "https://platformdali.org/en/event/suzanne-treister-dreams-of-the-future/",
+          "description": "Suzanne Treister의 HEXEN 2.0 시리즈 중 종이 위 잉크와 수채화 다이어그램이다. ARPANET에서 DARWARS까지 이어지는 인터넷·군사·연구의 이름과 관계를 원형 도상에 겹쳐 놓는다. Platform Dalí가 2026년 12월 3일 개막한 전시에서 이 작품의 정확한 제목, 연도, 매체와 이미지를 함께 표기한다.",
+          "insight": {
+            "mechanism": "문자, 인명, 기관 약어, 방사형 연결을 하나의 도상에 중첩한다. 관객은 인터넷을 단일 발명으로 읽기보다 상이한 연구·군사 기관의 얽힌 계보로 탐색한다.",
+            "whyNow": "바르셀로나 Platform Dalí의 Dreams of the future가 2026년 12월 3일 시작됐다. 다이어그램은 2009–2011년 제작된 기존 작품이며 전시 개막을 신작 연도로 바꾸지 않았다.",
+            "directorPoint": "복잡한 계보를 하나의 원형 화면에 모두 밀어 넣기보다 중심·가장자리·군집을 순차적으로 드러내는 편집으로 관객의 읽기 경로를 만든다. 작품의 연결선을 사실 확정 그래프로 오인시키지 않는다.",
+            "critique": "기관은 작품명·매체·연도를 확인하지만 각 인물과 기관 사이 모든 관계를 설명하지 않는다. 다이어그램의 서사적 연결을 검증된 기술사 전체로 받아들이면 해석 범위를 넘는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "데이터·시각화",
+              "네트워크·웹",
+              "아카이브"
+            ],
+            "theme": [
+              "기술·권력",
+              "기억·아카이브",
+              "정보·불확실성"
+            ],
+            "scale": "오브젝트"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "Espai Platform Dalí, 바르셀로나, 스페인"
+          },
+          "host": "platformdali.org",
+          "image": "images/2026-12-07-02.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://platformdali.org/en/event/suzanne-treister-dreams-of-the-future/",
+            "sourceUrl": "https://platformdali.org/uploads/2026/11/01_HEXEN_2_0_ARPANET_DARWARS-724x1024.jpg",
+            "kind": "artwork",
+            "credit": "Suzanne Treister · Courtesy the artist, Annely Juda Fine Art, P.P.O.W. Gallery and The Ryder",
+            "caption": "From ARPANET to DARWARS via the Internet, HEXEN 2.0 / Historical Diagrams (2009–2011). Platform Dalí 공식 캡션.",
+            "checkedAt": "2026-12-07T19:22:00+09:00",
+            "usageBasis": "공식 작품 자료의 출처와 크레딧을 유지한 비평용 프리뷰. 별도 공개 라이선스로 간주하지 않음.",
+            "alt": "인터넷과 군사·연구 관련 약어가 동심원과 방사형으로 빽빽하게 배치된 HEXEN 2.0 다이어그램"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2009,
+            "researchedAt": "2026-12-07T19:22:00+09:00",
+            "identity": "From ARPANET to DARWARS via the Internet",
+            "evidence": [
+              "https://platformdali.org/en/event/suzanne-treister-dreams-of-the-future/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2009–2011 HEXEN 2.0 / Historical Diagrams · Barcelona 2026.12.03–2027.04.01 재전시",
+            "identityRationale": "Platform Dalí가 정확한 개별 작품명, HEXEN 2.0 시리즈, 2009–2011 제작 범위, 종이 위 잉크·수채화와 작품 이미지를 같은 캡션에 명시한다."
+          }
+        },
+        {
+          "id": "2026-12-07-03",
+          "originalTitle": "Turn Depot – Singapore Seoul",
+          "creator": "Jewyo Rhii",
+          "title": "회전하는 열린 수장고가 전시가 끝난 뒤의 작품을 계속 보여준다",
+          "publishedAt": "2026 신작 설치 · SAM 2026.11.27–2027.04.18 전시",
+          "url": "https://www.singaporeartmuseum.sg/-/media/SAM/Files/Exhibitions/How-We-Remember/English-Roomsheet.pdf?inline=1",
+          "description": "Jewyo Rhii의 2026년작은 여러 작가의 작품을 실은 원통형 금속 구조물이다. 천천히 회전하면서 서로 이웃한 작품을 다른 각도에서 드러낸다. 작가는 제작·운송·설치·보관이라는 전시의 뒤편을 관객 앞의 구조로 바꾼다. 공식 사진은 SAM의 현재 설치 전경이다.",
+          "insight": {
+            "mechanism": "모터 구동 금속 구조가 느리게 회전하며 싱가포르·서울 기반 작가들의 작품을 함께 싣는다. 보관 장치가 곧 관객의 시선을 이동시키는 전시 장치가 된다.",
+            "whyNow": "SAM의 Lost & Found: How We Remember가 2026년 11월 27일 개막했고 이 2026년 설치를 작품별로 설명한다.",
+            "directorPoint": "회전을 눈에 띄는 효과로 과장하기보다 한 작품이 다른 작품 옆으로 오는 시간과 관객의 이동 속도를 함께 촬영한다. 수장과 전시의 경계가 바뀌는 순간을 보여준다.",
+            "critique": "기관은 느린 회전과 도시 간 작품 구성을 설명하지만 회전 주기, 각 작품의 보관 조건, 참여 작가의 선택 과정은 완전히 공개하지 않는다. 열린 수장고가 모든 보존 문제를 해결한다는 결론은 피한다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감",
+              "시간감"
+            ],
+            "tech": [
+              "키네틱·기계장치"
+            ],
+            "theme": [
+              "기억·아카이브",
+              "도시·공동체",
+              "시간·변화"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동남·남아시아",
+            "venue": "Singapore Art Museum, 싱가포르"
+          },
+          "host": "singaporeartmuseum.sg",
+          "image": "images/2026-12-07-03.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.singaporeartmuseum.sg/Art-Events/Exhibitions/How-We-Remember",
+            "sourceUrl": "https://www.singaporeartmuseum.sg/-/media/SAM/Images/Lost-and-found/How-We-Remember/artwork-highlights/1920x1440/jewyo-1920x1440.png",
+            "kind": "installation",
+            "credit": "Jewyo Rhii · Image courtesy of Singapore Art Museum",
+            "caption": "Turn Depot – Singapore Seoul (2026) 설치 전경. Singapore Art Museum 공식 캡션.",
+            "checkedAt": "2026-12-07T19:22:00+09:00",
+            "usageBasis": "공식 작품 자료의 출처와 크레딧을 유지한 비평용 프리뷰. 별도 공개 라이선스로 간주하지 않음.",
+            "alt": "여러 작가의 작품과 사진을 싣고 천천히 회전하는 원통형 금속 전시 구조물의 설치 전경"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-07T19:22:00+09:00",
+            "identity": "Turn Depot – Singapore Seoul",
+            "evidence": [
+              "https://www.singaporeartmuseum.sg/Art-Events/Exhibitions/How-We-Remember",
+              "https://www.singaporeartmuseum.sg/-/media/SAM/Files/Exhibitions/How-We-Remember/English-Roomsheet.pdf?inline=1"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 신작 설치 · SAM 2026.11.27–2027.04.18 전시",
+            "identityRationale": "SAM은 작품명·작가·2026 제작연도·모터 구동 금속 구조와 설치 전경 이미지를 명시한다. 현재 싱가포르 전시를 기준으로 지역을 기록한다."
+          }
+        },
+        {
+          "id": "2026-12-07-04",
+          "originalTitle": "Volcano and Pencak Silat",
+          "creator": "Chia-Wei Hsu",
+          "title": "동의받아 촬영한 무술 동작과 식민지 기록을 AI 영상과 마주 세운다",
+          "publishedAt": "2026 신작 2채널 영상, 4분 30초 · SAM 2026.11.27–2027.04.18 전시",
+          "url": "https://www.singaporeartmuseum.sg/Art-Events/Exhibitions/How-We-Remember",
+          "description": "Chia-Wei Hsu가 싱가포르 미술관 의뢰로 제작한 2026년 2채널 영상이다. 1913–1945년 네덜란드령 동인도 기록 영상, 동자바 브로모산에서 동의를 받아 촬영한 펜착 실랏 동작, 제한된 데이터셋으로 생성한 AI 이미지를 나란히 놓는다. 공식 이미지는 작품 화면이 보이는 설치 전경이다.",
+          "insight": {
+            "mechanism": "서로 등진 두 화면에 기록 영상·현재 촬영·생성 이미지를 병치한다. 시청자는 비슷한 몸짓을 보더라도 어떤 이미지가 기록이고 어떤 이미지가 모델의 생성인지 구분하며 해석해야 한다.",
+            "whyNow": "SAM의 2026년 11월 개막 전시에 포함된 2026년 커미션이다. 1913–1945년은 아카이브 영상의 시대이며 작품 제작연도가 아니다.",
+            "directorPoint": "기록과 생성 이미지의 시각적 유사성을 활용하되, 화면 전환마다 자료의 출처를 드러내 관객이 역사적 증거와 재구성을 혼동하지 않게 한다. 동의를 받은 현재 공연 촬영의 지위도 별도로 남긴다.",
+            "critique": "SAM은 폐쇄 데이터셋과 공동체의 촬영 동의를 설명하지만 데이터셋 구성표·모델의 구현 세부·동의의 범위까지 제시하지는 않는다. 작품이 역사적 공백을 실제 사실로 복원했다고 주장하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "생성AI",
+              "아카이브"
+            ],
+            "theme": [
+              "탈식민·역사",
+              "기억·아카이브",
+              "AI·저자성"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동남·남아시아",
+            "venue": "Singapore Art Museum, 싱가포르"
+          },
+          "host": "singaporeartmuseum.sg",
+          "image": "images/2026-12-07-04.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.singaporeartmuseum.sg/Art-Events/Exhibitions/How-We-Remember",
+            "sourceUrl": "https://www.singaporeartmuseum.sg/-/media/SAM/Images/Lost-and-found/How-We-Remember/artwork-highlights/1920x1440/chiawei-1920x1440.png",
+            "kind": "installation",
+            "credit": "Chia-Wei Hsu · Image courtesy of Singapore Art Museum",
+            "caption": "Volcano and Pencak Silat (2026) 설치 전경. Singapore Art Museum 공식 캡션.",
+            "checkedAt": "2026-12-07T19:22:00+09:00",
+            "usageBasis": "공식 작품 자료의 출처와 크레딧을 유지한 비평용 프리뷰. 별도 공개 라이선스로 간주하지 않음.",
+            "alt": "어두운 전시실 화면에 펜착 실랏 동작을 하는 인물이 비치는 2채널 영상 설치 전경"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-07T19:22:00+09:00",
+            "identity": "Volcano and Pencak Silat",
+            "evidence": [
+              "https://www.singaporeartmuseum.sg/Art-Events/Exhibitions/How-We-Remember",
+              "https://www.singaporeartmuseum.sg/-/media/SAM/Files/Exhibitions/How-We-Remember/English-Roomsheet.pdf?inline=1"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 신작 2채널 영상, 4분 30초 · SAM 2026.11.27–2027.04.18 전시",
+            "identityRationale": "SAM은 작품별 제목·작가·2026년·2채널 4분30초·커미션 및 설치 전경을 명시하고, 아카이브·동의받은 촬영·AI 생성의 서로 다른 자료 층위를 설명한다."
+          }
+        },
+        {
+          "id": "2026-12-07-05",
+          "originalTitle": "Dialogue",
+          "creator": "Wang Gongxin",
+          "title": "잉크 수면에 닿는 두 전구가 위험과 균형의 시간을 만든다",
+          "publishedAt": "1995/2017 설치 · M+ Here and There 2026.12.04–2027.05.09 재전시",
+          "url": "https://www.mplus.org.hk/en/collection/objects/dialogue-2019321/",
+          "description": "Wang Gongxin의 설치는 모터, 줄에 매단 전구 두 개, 물을 섞은 잉크를 채운 수조로 구성된다. 전구가 수면으로 내려오는 장면은 빛과 액체의 거리만으로 긴장을 만든다. M+는 제작 표기를 1995/2017로 기록하고, 2026년 12월 개막한 Here and There에 이 작품이 별도로 포함됐다고 밝힌다.",
+          "insight": {
+            "mechanism": "모터가 줄에 달린 전구를 검은 수면에 가까이 움직인다. 시선은 전구 두 개와 액체의 접점에 묶이고, 접촉이 일어날지 모른다는 예상이 설치의 시간을 만든다.",
+            "whyNow": "M+의 Here and There가 2026년 12월 4일 개막했다. 작품 원래 표기 1995/2017과 현재 전시 기간을 나눠 기록한다.",
+            "directorPoint": "어둠 속 위험을 빠른 컷으로 대신 설명하기보다 전구의 하강 거리와 수면 반사를 길게 유지한다. 모터의 실제 속도나 전기적 위험은 출처에 없는 수치로 연출하지 않는다.",
+            "critique": "공식 소장품 페이지는 재료와 구동 모터를 제시하지만 구체적인 작동 주기나 안전 설계를 설명하지 않는다. 관람자가 실제 감전 위험에 노출된다는 식의 표현은 근거가 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감",
+              "공간감"
+            ],
+            "tech": [
+              "키네틱·기계장치",
+              "라이트·LED"
+            ],
+            "theme": [
+              "지각·감각",
+              "정보·불확실성"
+            ],
+            "scale": "방·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "M+, 홍콩"
+          },
+          "host": "mplus.org.hk",
+          "image": "images/2026-12-07-05.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.mplus.org.hk/en/collection/objects/dialogue-2019321/",
+            "sourceUrl": "https://res.cloudinary.com/mplustms/image/upload/w_1000/v1627826742/v2/prod/small/013001_013500/013145_001.jpg",
+            "kind": "installation",
+            "credit": "Wang Gongxin · M+, Hong Kong · Photo © White Cube (Kitmin Lee)",
+            "caption": "Dialogue, 1995/2017. 2017 White Cube Hong Kong 설치 전경으로 M+ 공식 전시 페이지에 표기됨.",
+            "checkedAt": "2026-12-07T19:22:00+09:00",
+            "usageBasis": "공식 작품 자료의 출처와 크레딧을 유지한 비평용 프리뷰. 별도 공개 라이선스로 간주하지 않음.",
+            "alt": "어두운 방의 검은 수조 위에 두 전구가 서로 다른 높이로 매달린 Dialogue 설치 전경"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 1995,
+            "researchedAt": "2026-12-07T19:22:00+09:00",
+            "identity": "Dialogue",
+            "evidence": [
+              "https://www.mplus.org.hk/en/collection/objects/dialogue-2019321/",
+              "https://www.mplus.org.hk/en/exhibitions/lin-tianmiao-wang-gongxin/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "1995/2017 설치 · M+ Here and There 2026.12.04–2027.05.09 재전시",
+            "identityRationale": "M+ 소장품 페이지가 Dialogue의 정확한 제목·1995/2017 표기·재료·현 전시 이력을 확인한다. 전시 페이지는 현재 수록과 2017년 설치 전경의 사진 크레딧을 따로 밝힌다."
+          }
+        },
+        {
+          "id": "2026-12-07-06",
+          "originalTitle": "Echoes of Mending",
+          "creator": "Jit Thong Ng",
+          "title": "작은 인형집을 만지고 열어 과거의 상처를 수선하는 참여형 영상",
+          "publishedAt": "제작연도 미확인·진행 중 작업 · ACMI 2026.12.09 시연 예정",
+          "url": "https://www.acmi.net.au/whats-on/acmi-x-screen-industry-works-in-progress-night/december-2026-showcase-acmi-works-in-progress-night/",
+          "description": "Jit Thong Ng의 진행 중인 참여형 인형집 설치는 축소된 방에 프로젝션 매핑을 더한다. 관객이 두드리고 쓰다듬고 여닫는 행위를 하며 망가진 가구를 점차 고친다. 12월 9일 ACMI의 개발 중 작품 시연에 예정되어 있으며, 공식 이미지에는 실제 인형집에 투사된 방이 보인다. 완성작의 공개로 표현하지 않는다.",
+          "insight": {
+            "mechanism": "촉각적 조작을 인형집 내부의 프로젝션 변화와 연결한다. 가구를 한 번에 복원하는 단일 버튼보다 반복된 접촉이 수선의 과정으로 나타난다.",
+            "whyNow": "ACMI가 2026년 12월 9일 Works-in-Progress Night 참가작으로 발표했다. 12월 7일 현재는 시연 예정이며 작품의 정확한 제작연도는 확인되지 않았다.",
+            "directorPoint": "투사 화면만 확대하기보다 관객의 손, 작은 문, 가구의 변화를 같은 프레임에 두어 실제 입력과 시각적 응답의 관계가 보이게 한다.",
+            "critique": "기관 설명은 조작 행위와 치유라는 상징을 밝히지만 실제 참여자가 정서적으로 회복된다는 효과 연구는 제공하지 않는다. 작품의 비유를 치료 효과로 단정하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "촉각",
+              "공간감"
+            ],
+            "tech": [
+              "프로젝션",
+              "센서·인터랙션"
+            ],
+            "theme": [
+              "돌봄·치유",
+              "기억·아카이브",
+              "놀이·게임"
+            ],
+            "scale": "오브젝트"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "오세아니아",
+            "venue": "ACMI, 멜버른, 호주"
+          },
+          "host": "acmi.net.au",
+          "image": "images/2026-12-07-06.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.acmi.net.au/whats-on/acmi-x-screen-industry-works-in-progress-night/december-2026-showcase-acmi-works-in-progress-night/",
+            "sourceUrl": "https://acmi-website-media-prod.s3.amazonaws.com/media/images/WIP_09_Dec_Header_Image_-_Echoes_of_Mending.original.png",
+            "kind": "installation",
+            "credit": "Jit Thong Ng · Image courtesy of ACMI",
+            "caption": "Echoes of Mending 진행 중 설치 이미지. ACMI 2026.12.09 시연 페이지의 작품 이미지.",
+            "checkedAt": "2026-12-07T19:22:00+09:00",
+            "usageBasis": "공식 작품 자료의 출처와 크레딧을 유지한 비평용 프리뷰. 별도 공개 라이선스로 간주하지 않음.",
+            "alt": "작은 인형집 내부에 분홍색 가구와 파란 벽이 프로젝션 매핑으로 나타나는 모습"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": null,
+            "researchedAt": "2026-12-07T19:22:00+09:00",
+            "identity": "Echoes of Mending",
+            "evidence": [
+              "https://www.acmi.net.au/whats-on/acmi-x-screen-industry-works-in-progress-night/december-2026-showcase-acmi-works-in-progress-night/",
+              "https://jitthongng.framer.website/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작연도 미확인·진행 중 작업 · ACMI 2026.12.09 시연 예정",
+            "identityRationale": "ACMI 공식 참가작 설명과 작품 제목이 명시된 이미지가 인형집의 촉각 입력·프로젝션 매핑을 확인한다. 아직 시연 전이며 제작연도는 미확인으로 남긴다."
+          }
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "풍경을 보는 일과 방송을 듣는 일을 분리해 기록한다",
+        "keywords": [
+          "진먼 제도",
+          "방송 인프라",
+          "화면 글자"
+        ],
+        "sections": [
+          {
+            "heading": "두 종류의 역사가 한 화면에 들어온다",
+            "body": "Tiffany Sia의 Overt Listening은 진먼 제도의 벙커와 해안, 박물관 전시를 오가며 공식 기록과 구술사를 화면 글자로 엮는다. 전시 핸드아웃은 작품이 내레이션 대신 글자를 사용한다고 설명한다. 화면의 풍경만 따라가면 해안은 정적이지만, 글자는 그 장소에 남은 군사적 시간을 호출한다."
+          },
+          {
+            "heading": "소리는 배경음이 아닌 자료다",
+            "body": "기관은 라디오 방송, 전파 방해 신호, 대중음악이 정치적 역사를 운반한다고 설명한다. 영상의 소리를 감정 유도용 배경으로만 처리하면 방송이 어느 공간을 지나 누구에게 닿았는지라는 질문이 사라진다. 관객은 화면에 보이는 시설과 들리는 송신의 출처를 병행해 추적하게 된다."
+          },
+          {
+            "heading": "공식 스틸의 범위를 정확히 둔다",
+            "body": "이번에 사용한 이미지는 Kunsthalle Wien이 Overt Listening (still), 2026으로 직접 표시한 영화 스틸이다. 안개 낀 연안과 작은 배가 보이지만 이 한 장면만으로 영화 전체의 장소, 인터뷰, 정치적 입장을 대표하지 않는다. 설치 전경의 다른 작품 Nothing Really Happens와 혼동하지 않고 정확한 스틸을 선택했다."
+          },
+          {
+            "heading": "연출에 옮길 때 출처를 남긴다",
+            "body": "한 화면에 문장·풍경·방송음을 동시에 밀어 넣기보다 세 층이 서로 다른 시간에 도착하도록 설계할 수 있다. 같은 호의 Volcano and Pencak Silat는 기록 영상, 현재 촬영, AI 생성 이미지를 마주 세운다. 두 작품 모두 이미지가 담은 사실과 이미지가 만든 추론을 분리하게 한다. 단, Overt Listening 소개 자료만으로 모든 사료의 원출처가 확인된 것은 아니므로 세부 사실을 추가하지 않는다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Kunsthalle Wien 공식 전시 페이지 — 2026 영화·전시 기간·공식 스틸 캡션",
+            "url": "https://kunsthallewien.at/en/exhibition/tiffany-sia-overt-listening"
+          },
+          {
+            "label": "Kunsthalle Wien 전시 핸드아웃 — 화면 글자, 방송·전파 방해·음악의 역할",
+            "url": "https://kunsthallewien.at/assets/exhibitions/2026-11-tiffany-sia/KHW_Tiffany-Sia_Handout_EN_digital.pdf"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "Overt Listening은 방송과 풍경을, Volcano and Pencak Silat는 기록과 생성 이미지를 나란히 둔다. 두 작품을 함께 읽으면 매체가 보여주는 장면보다 장면의 출처와 누락된 정보를 어떻게 알리는지가 연출의 핵심이 된다.",
+        "itemIds": [
+          "2026-12-07-01",
+          "2026-12-07-04"
+        ]
+      }
+    },
+    {
       "date": "2026-12-06",
       "title": "감각의 경계와 다시 쓰이는 기억",
       "summary": "빈에서는 화산섬의 비가청 생명을 향한 영화가 개막했고, 서울의 SF 영상은 해녀 아카이브와 생명공학 연구소를 교차한다. 청주에서는 2023년 실시간 시뮬레이션이 다시 공개되고, 멜버른의 신작은 감시 영상과 돌봄의 안무를 묻는다. 덴버에서는 2004년 영상 작품이 곧 재전시될 예정이다. 제작연도와 현재·예정 전시를 분리했다.",
@@ -34265,7 +34693,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-06T08:52:00+09:00",
+  "generatedAt": "2026-12-07T19:22:00+09:00",
   "schemaVersion": 2,
   "editorialPolicy": {
     "strictFrom": "2026-10-20",
