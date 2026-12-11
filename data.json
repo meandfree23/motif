@@ -1,6 +1,436 @@
 {
   "issues": [
     {
+      "date": "2026-12-12",
+      "title": "장치가 시선과 몸의 시간을 다시 편성할 때",
+      "summary": "멜버른의 느린 폭발과 물질 영상, 뉴욕의 기이한 루프 영화, 광주의 미디어 벽, 린츠의 가상 인플루언서와 로봇 협상을 살핀다. 각 작품의 제작 시기와 현재 재전시·상영·아카이브를 분리하고 이미지의 정체성과 출처를 대조한다.",
+      "items": [
+        {
+          "id": "2026-12-12-01",
+          "originalTitle": "Birdcage",
+          "creator": "David Claerbout",
+          "title": "정원의 폭발을 오래 바라보게 하는 시간의 영화",
+          "publishedAt": "2023 작품 · NGV Triennial 2026.12.13 개막 예정",
+          "url": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/david-claerbout/",
+          "description": "David Claerbout의 96분 단일 채널 영상은 평화로운 정원에서 일어나는 폭발을 길고 절제된 시선으로 보여준다. 작가의 작품 설명은 폭발의 중심에서 주변부와 새의 반응으로 시선을 옮긴다고 밝힌다. NGV의 공식 설치 사진은 화면에 폭발 장면이 걸린 전시장 모습을 확인시킨다.",
+          "insight": {
+            "mechanism": "긴 단일 채널 투사와 스테레오 음향 속에서 격렬한 사건을 느린 관찰의 대상으로 바꾼다. 중심의 폭발과 가장자리의 새를 오가며 관객이 시간을 조립하게 한다.",
+            "whyNow": "2023년 작품이 12월 13일 개막 예정인 NGV Triennial에 다시 소개된다. 제작과 재전시의 시점을 분리한다.",
+            "directorPoint": "폭발을 즉각적인 컷으로 소비하지 않고 정원의 정지감, 사건, 주변부의 반응을 한 화면 안의 지속으로 배열할 수 있다.",
+            "critique": "작가가 말한 지각의 변화를 모든 관객이 동일하게 경험한다고 단정할 수 없다. 사진 한 장으로 96분 영상의 시간 구조를 대신할 수도 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "프로젝션"
+            ],
+            "theme": [
+              "지각·감각",
+              "시간·기억",
+              "비인간·생태"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "오세아니아",
+            "venue": "NGV International, 멜버른, 호주"
+          },
+          "host": "ngv.vic.gov.au",
+          "image": "images/2026-12-12-01.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/david-claerbout/",
+            "sourceUrl": "https://content.ngv.vic.gov.au/col-images/api/INST067225/1280",
+            "kind": "installation",
+            "credit": "© David Claerbout · NGV 설치 사진 Jack Carlin",
+            "caption": "Birdcage, 2023, NGV Triennial 공식 설치 사진. 2026.12.13 개막 예정.",
+            "checkedAt": "2026-12-11T23:37:54.914133Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "전시장 대형 영상 화면에 정원 건물 앞에서 폭발이 일어나는 장면이 보인다"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2023,
+            "researchedAt": "2026-12-11T23:37:54.914133Z",
+            "identity": "Birdcage",
+            "evidence": [
+              "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/david-claerbout/",
+              "https://davidclaerbout.com/Birdcage-2023"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2023 작품 · NGV Triennial 2026.12.13 개막 예정",
+            "identityRationale": "NGV의 작가 페이지는 제목·연도·해당 설치 사진과 재전시를 연결하고, 작가의 작품 페이지는 단일 채널 영상·96분·시선의 이동을 직접 설명한다."
+          }
+        },
+        {
+          "id": "2026-12-12-02",
+          "originalTitle": "Spaghetti Blockchain",
+          "creator": "Mika Rottenberg",
+          "title": "스파게티 구조로 디지털 자본주의의 물질감을 뒤집다",
+          "publishedAt": "2019 작품 · NGV Triennial 2026.12.13 개막 예정",
+          "url": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/mika-rottenberg/",
+          "description": "Mika Rottenberg의 2019년 다채널 4K 영상 설치는 목 노래, CERN의 대형 강입자 충돌기, 음식과 신체를 이어 붙인다. 작품명은 생스파게티와 마시멜로로 만든 블록체인 같은 구조에서 나왔다. NGV가 게시한 스틸은 손이 인공적인 물체를 누르는 화면을 정확히 해당 작품으로 표기한다.",
+          "insight": {
+            "mechanism": "연관성이 멀어 보이는 이미지와 소리를 다채널 영상·7.1 채널 음향으로 연결한다. 추상적인 디지털 교환을 음식과 손의 촉감으로 끌어내린다.",
+            "whyNow": "2019년 작품이 2026년 NGV Triennial에서 재소개된다. 이 작업의 제작연도와 이번 전시 예정일을 혼동하지 않는다.",
+            "directorPoint": "서로 다른 생산 현장의 클로즈업을 소리와 리듬으로 연결해 관객이 물질의 흐름을 감각적으로 따라가도록 설계할 수 있다.",
+            "critique": "작품은 연상과 병치를 사용한다. 화면의 특정 재료가 실제 블록체인 기술을 설명한다고 읽으면 은유를 기술적 사실로 바꾸는 오류가 생긴다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "촉각"
+            ],
+            "tech": [
+              "영상·필름",
+              "공간음향"
+            ],
+            "theme": [
+              "노동·경제",
+              "지각·감각",
+              "기술·권력"
+            ],
+            "scale": "공간·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "오세아니아",
+            "venue": "NGV International, 멜버른, 호주"
+          },
+          "host": "ngv.vic.gov.au",
+          "image": "images/2026-12-12-02.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/mika-rottenberg/",
+            "sourceUrl": "https://content.ngv.vic.gov.au/col-images/api/EXHI074885/1280",
+            "kind": "film-still",
+            "credit": "© Mika Rottenberg · Courtesy the artist and Hauser & Wirth · 사진 Museum Tinguely Basel / Gina Folly",
+            "caption": "Spaghetti Blockchain, 2019, 공식 작품 스틸. NGV Triennial 2026 수록 예정.",
+            "checkedAt": "2026-12-11T23:37:54.914133Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "영상 스틸에서 붉은 손톱의 손이 청록색 원형 물체를 누른다"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2019,
+            "researchedAt": "2026-12-11T23:37:54.914133Z",
+            "identity": "Spaghetti Blockchain",
+            "evidence": [
+              "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/mika-rottenberg/",
+              "https://www.hauserwirth.com/ursula/26406-travels-mika-rottenbergs-spaghetti-blockchain/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2019 작품 · NGV Triennial 2026.12.13 개막 예정",
+            "identityRationale": "NGV의 작품 페이지가 다채널 영상, 음향, 제작연도와 스틸을 연결하고 작가 갤러리 자료가 같은 작품의 영상 설치 형식을 확인한다."
+          }
+        },
+        {
+          "id": "2026-12-12-03",
+          "originalTitle": "Krapfen",
+          "creator": "Diego Marcon",
+          "title": "움직이는 의상이 아이에게 음식을 강요하는 불편한 뮤지컬",
+          "publishedAt": "2025 작품 · New Museum 전시 2026.09.25–2027.01.31",
+          "url": "https://www.newmuseum.org/exhibition/diego-marcon-arrivederci-piggies/",
+          "description": "Diego Marcon의 2025년 짧은 루프 영화는 어린 주인공과 움직이는 옷가지의 기이한 만남을 뮤지컬과 애니메이션의 언어로 만든다. 공동 제작 기관 Fondazione Sandretto Re Rebaudengo는 디지털 영상·CGI 애니메이션·색·소리·4분 44초 루프라고 기록한다. New Museum은 이 작품의 정확한 스틸을 전시 대표 이미지로 사용한다.",
+          "insight": {
+            "mechanism": "실사 인물, 의인화된 의상, CGI 애니메이션과 노래를 짧은 루프에 결합한다. 친숙한 동화의 표면이 강압적인 관계를 품는다.",
+            "whyNow": "2025년 공동 커미션 작품이 2026년 New Museum 뉴욕 개인전의 중심 영화로 재소개된다.",
+            "directorPoint": "따뜻한 색의 방과 낯선 요구를 한 장면에 놓아 관객의 정서적 확신을 흔드는 방식이 있다. 루프의 끝과 시작이 다시 만나는 지점을 설계할 수 있다.",
+            "critique": "공식 스틸 한 장은 영화의 움직임·노래·루프를 보여주지 않는다. 인물의 감정과 서사를 장면 밖에서 확정해 설명하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "애니메이션"
+            ],
+            "theme": [
+              "신체·정체성",
+              "지각·감각",
+              "시간·기억"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "New Museum, 뉴욕, 미국"
+          },
+          "host": "newmuseum.org",
+          "image": "images/2026-12-12-03.png",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.newmuseum.org/exhibition/diego-marcon-arrivederci-piggies/",
+            "sourceUrl": "https://admin.newmuseum.org/wp-content/uploads/2026/06/krapfen-crop.png",
+            "kind": "film-still",
+            "credit": "© Diego Marcon · Courtesy the artist, Sadie Coles HQ, Galerie Buchholz · 공동 제작 Fondazione Sandretto Re Rebaudengo, Lafayette Anticipations, New Museum, Renaissance Society, Vega Foundation",
+            "caption": "Krapfen, 2025, New Museum 공식 작품 스틸.",
+            "checkedAt": "2026-12-11T23:37:54.914133Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "노란 방의 침대에 짧은 머리의 어린 인물이 기대 앉아 있다"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2025,
+            "researchedAt": "2026-12-11T23:37:54.914133Z",
+            "identity": "Krapfen",
+            "evidence": [
+              "https://www.newmuseum.org/exhibition/diego-marcon-arrivederci-piggies/",
+              "https://fsrr.org/mostre-category/diego-marcon-krapfen/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2025 작품 · New Museum 전시 2026.09.25–2027.01.31",
+            "identityRationale": "New Museum의 전시 페이지가 Krapfen의 제작·전시·공식 스틸을 명시하고 공동 제작 재단이 매체와 4분 44초 루프 형식을 확인한다."
+          }
+        },
+        {
+          "id": "2026-12-12-04",
+          "originalTitle": "Vein of Patterns",
+          "creator": "Jialong Guo (Zspaixs)",
+          "title": "잎맥 같은 패턴을 공공 미디어 벽의 짧은 시간으로 옮기다",
+          "publishedAt": "제작연도 미확인 · ACC Media Façade 2026.10.23–12.31 상영",
+          "url": "https://www.acc.go.kr/main/event.do?PID=031406&action=Read&bnkey=EM_0000010065",
+          "description": "ACC는 Jialong Guo(Zspaixs)의 Vein of Patterns를 1분 25초짜리 미디어 파사드 작품으로 명시한다. 작품명 바로 옆 공식 이미지는 검정 배경 앞의 푸른 반투명 잎맥 형상을 보여준다. 이 이미지는 ACC 건물 외벽에서 매일 16–17시에 상영되는 15개 선정작 중 한 작품의 스틸이다. 작품의 제작연도와 생성 기술은 출처에 없어 단정하지 않는다.",
+          "insight": {
+            "mechanism": "짧은 영상 이미지를 건축 외벽의 시간표에 편성해 지나가는 관객이 패턴을 공공 공간에서 마주하게 한다. 구체적인 생성 알고리즘은 확인되지 않았다.",
+            "whyNow": "ACC 미디어 파사드의 2026년 첫 회차가 12월 31일까지 매일 상영 중이다. 제작연도는 공식 페이지에서 확인되지 않는다.",
+            "directorPoint": "한 형상의 반복과 변화가 건물 표면에서 멀리서 읽히도록 하는 타이밍을 살펴볼 수 있다. 정지 이미지만으로 실제 운동 방향을 추정하지 않는다.",
+            "critique": "공식 자료는 제목·작가·길이·상영 맥락만 준다. 이미지의 잎맥 같은 형상이 생물 데이터나 생성 AI의 결과라는 증거는 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "공간감",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "프로젝션"
+            ],
+            "theme": [
+              "공간·장소",
+              "비인간·생태",
+              "지각·감각"
+            ],
+            "scale": "건축·파사드"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "ACC 아시아문화광장 미디어 월, 광주, 한국"
+          },
+          "host": "acc.go.kr",
+          "image": "images/2026-12-12-04.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.acc.go.kr/main/event.do?PID=031406&action=Read&bnkey=EM_0000010065",
+            "sourceUrl": "https://www.acc.go.kr/resources/upload/2362/9056104o130es4t.jpg",
+            "kind": "artwork",
+            "credit": "© Jialong Guo (Zspaixs) · 이미지/상영 정보 ACC",
+            "caption": "Vein of Patterns, ACC 공식 작품 목록의 개별 이미지. 제작연도 미확인.",
+            "checkedAt": "2026-12-11T23:37:54.914133Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "검은 배경에 푸른 반투명 잎 모양 패턴이 줄지어 선 영상 스틸"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": null,
+            "researchedAt": "2026-12-11T23:37:54.914133Z",
+            "identity": "Vein of Patterns",
+            "evidence": [
+              "https://www.acc.go.kr/main/exhibition.do?PID=0204&action=Read&bnkey=EM_0000010183",
+              "https://www.acc.go.kr/en/exhibition.do?PID=0203&action=Read&bnkey=EM_0000010206"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작연도 미확인 · ACC Media Façade 2026.10.23–12.31 상영",
+            "identityRationale": "ACC의 현재 미디어 파사드 개별 작품 목록은 작가·제목·길이와 해당 이미지를 이어 보여준다. 한국어 ACC 기록은 원제와 한글 제목을 교차 확인한다. 제작연도와 구체 기술은 미확인이다."
+          }
+        },
+        {
+          "id": "2026-12-12-05",
+          "originalTitle": "Qwen Stefani Against Techfascism",
+          "creator": "!Mediengruppe Bitnik",
+          "title": "가상 인플루언서가 교회의 스크린을 점유하다",
+          "publishedAt": "제작연도 미확인 · Ars Electronica Festival 2026.09.09–13 전시 기록",
+          "url": "https://ars.electronica.art/negotiatinghumanity/en/view/qwen-stefani-against-techfascism-39a38ddb450c813ab64cfa42b2dcc425/",
+          "description": "그룹 !Mediengruppe Bitnik의 다채널 영상 설치는 가상 인플루언서 Qwen Stefani를 통해 알고리즘의 통제와 저항을 다룬다. Ars Electronica의 2026년 작품 페이지는 교회 공간에 배열된 여러 스크린의 설치 사진을 해당 작품으로 명시한다. 사진 속 눈과 입이 분할된 얼굴은 종교 공간의 기존 이미지와 맞선다.",
+          "insight": {
+            "mechanism": "가상 인플루언서의 발화와 여러 스크린을 교회의 공간·도상과 겹친다. 온라인 영향력의 형식을 물리적 장소로 옮긴다.",
+            "whyNow": "2026년 9월 Ars Electronica Festival의 기록을 다시 읽는 아카이브 항목이다. 현재 진행 중인 전시라고 쓰지 않는다.",
+            "directorPoint": "화면을 한 면에 모으지 않고 기존 장소의 상징과 마주 보게 배치하면 디지털 발화의 권위를 질문할 수 있다.",
+            "critique": "작품의 저항 전략을 실제 정치적 효과로 단정할 수 없다. 공식 설명의 시사적 주장 역시 별도 검증 없이 일반 사실로 확장하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "언어",
+              "공간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "네트워크·웹"
+            ],
+            "theme": [
+              "기술·권력",
+              "권력·감시",
+              "언어·번역"
+            ],
+            "scale": "공간·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "Ars Electronica Festival, 린츠, 오스트리아"
+          },
+          "host": "ars.electronica.art",
+          "image": "images/2026-12-12-05.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://ars.electronica.art/negotiatinghumanity/en/view/qwen-stefani-against-techfascism-39a38ddb450c813ab64cfa42b2dcc425/",
+            "sourceUrl": "https://ars.electronica.art/negotiatinghumanity/files/2026/07/m_kho_geister_mediengr-bitnik_ansichten_web-26.jpg",
+            "kind": "installation",
+            "credit": "© !Mediengruppe Bitnik · Ars Electronica 설치 사진 Tom Mesic",
+            "caption": "Qwen Stefani Against Techfascism, 2026 Ars Electronica Festival 설치 사진. 제작연도 미확인.",
+            "checkedAt": "2026-12-11T23:37:54.914133Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "분홍빛 교회 안에 가상 인물의 눈·입이 나뉜 화면 설치가 놓이고 관객 둘이 서 있다"
+          },
+          "researchMeta": {
+            "kind": "archive",
+            "workYear": null,
+            "researchedAt": "2026-12-11T23:37:54.914133Z",
+            "identity": "Qwen Stefani Against Techfascism",
+            "evidence": [
+              "https://ars.electronica.art/negotiatinghumanity/en/view/qwen-stefani-against-techfascism-39a38ddb450c813ab64cfa42b2dcc425/",
+              "https://ars.electronica.art/negotiatinghumanity/en/recap2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작연도 미확인 · Ars Electronica Festival 2026.09.09–13 전시 기록",
+            "identityRationale": "Ars Electronica의 개별 작품 설명은 다채널 영상과 가상 캐릭터를 확인하고 2026 공식 회고 사진은 실제 전시 설치를 확인한다."
+          }
+        },
+        {
+          "id": "2026-12-12-06",
+          "originalTitle": "The Bias of Creation: Embodied Aesthetic Negotiation",
+          "creator": "HaoChen Li, Jian Deng",
+          "title": "기계가 미적 판단에 이견을 내는 조형 협상",
+          "publishedAt": "제작연도 미확인 · Ars Electronica Festival 2026.09.09–13 전시 기록",
+          "url": "https://ars.electronica.art/negotiatinghumanity/en/view/the-bias-of-creation-embodied-aesthetic-negotiation-37c38ddb450c81e8b52bfe08abf3915f/",
+          "description": "HaoChen Li와 Jian Deng의 설치는 LLM으로 구동되는 로봇팔이 방문객과 대화하며 3D 프린트 추상 형태를 조립하고 인간의 선택에 이견을 내도록 한다. 공식 Ars Electronica 사진은 장치를 마주한 관객과 빛나는 조형물을 보여준다. 사진의 EXIF에는 CC BY-NC-ND 4.0이 표시되어 원본 파일을 변형 없이 사용하고 크레딧을 명시한다.",
+          "insight": {
+            "mechanism": "대화형 언어 모델과 로봇팔의 물리적 개입이 방문객의 조형 선택과 부딪힌다. 미적 기준을 단순 결과물이 아닌 협상 과정으로 만든다.",
+            "whyNow": "2026년 9월 Ars Electronica Festival의 기록을 다시 검토한다. 제작연도는 공식 페이지에서 확인되지 않는다.",
+            "directorPoint": "관객의 제안과 기계의 반론을 시간 순으로 보여준 뒤 결과물의 형태보다 결정이 수정되는 순간을 강조할 수 있다.",
+            "critique": "공식 설명의 ‘기계 미학’은 장치가 설계한 발화와 동작을 가리킨다. 시스템이 독립적 취향이나 의식을 지녔다고 단정하지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "신체·움직임",
+              "언어"
+            ],
+            "tech": [
+              "AI·생성",
+              "로보틱스",
+              "센서·인터랙션"
+            ],
+            "theme": [
+              "AI·저자성",
+              "인간-기계 관계",
+              "지각·감각"
+            ],
+            "scale": "공간·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "Ars Electronica Festival, 린츠, 오스트리아"
+          },
+          "host": "ars.electronica.art",
+          "image": "images/2026-12-12-06.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://ars.electronica.art/negotiatinghumanity/en/view/the-bias-of-creation-embodied-aesthetic-negotiation-37c38ddb450c81e8b52bfe08abf3915f/",
+            "sourceUrl": "https://ars.electronica.art/negotiatinghumanity/files/2026/07/m_ac4.jpg",
+            "kind": "installation",
+            "credit": "© HaoChen Li · Jian Deng · Ars Electronica 사진 vog.photo · 파일 EXIF CC BY-NC-ND 4.0",
+            "caption": "The Bias of Creation: Embodied Aesthetic Negotiation, 2026 Ars Electronica Festival 공식 사진. 원본 파일 무변형.",
+            "checkedAt": "2026-12-11T23:37:54.914133Z",
+            "usageBasis": "공식 Ars Electronica 작품 사진의 원본 EXIF에 CC BY-NC-ND 4.0이 명시됨. 비상업 비평용 미리보기로 무변형 사용하며 작가·촬영자·출처를 표기.",
+            "alt": "머리 착용 장치를 쓴 관객이 빛나는 추상 조형물 앞에 앉아 있다"
+          },
+          "researchMeta": {
+            "kind": "archive",
+            "workYear": null,
+            "researchedAt": "2026-12-11T23:37:54.914133Z",
+            "identity": "The Bias of Creation: Embodied Aesthetic Negotiation",
+            "evidence": [
+              "https://ars.electronica.art/negotiatinghumanity/en/view/the-bias-of-creation-embodied-aesthetic-negotiation-37c38ddb450c81e8b52bfe08abf3915f/",
+              "https://ars.electronica.art/negotiatinghumanity/en/recap2026/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "제작연도 미확인 · Ars Electronica Festival 2026.09.09–13 전시 기록",
+            "identityRationale": "Ars Electronica 개별 작품 페이지가 작가·LLM 로봇팔·관객 조립·사진을 연결한다. 공식 회고가 전시 현장을 확인한다. 원본 이미지의 ND 라이선스에 맞춰 변형하지 않는다."
+          }
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "폭발의 중심보다 주변을 오래 바라보는 영상",
+        "keywords": [
+          "시간 지각",
+          "폭발의 주변부",
+          "느린 영상"
+        ],
+        "sections": [
+          {
+            "heading": "정원 한복판의 사건을 길게 붙든다",
+            "body": "David Claerbout의 Birdcage는 2023년 제작된 96분 단일 채널 영상 투사다. 작가의 설명에 따르면 평온한 정원을 폭발이 가르지만, 사건은 빠른 액션의 편집으로 소진되지 않는다. NGV가 공개한 사진은 대형 화면이 전시장에 놓인 모습을 보여준다. 이번 NGV Triennial은 12월 13일 개막 예정이므로 오늘의 신작 발표로 소개하지 않는다."
+          },
+          {
+            "heading": "시선은 폭발에서 새와 주변부로 옮겨간다",
+            "body": "작가는 이 작품이 중심에서 주변부로 역할을 옮긴다고 설명한다. 반짝이는 찌르레기와 노래하는 지빠귀는 배경 소품이 아니라 사건의 전후를 감지하는 존재로 등장한다. NGV의 설명은 목가적 풍경과 폭력의 충돌을 강조한다. 두 공식 자료는 같은 작품을 다루지만 각각 작가의 지각 구상과 재전시 맥락이라는 다른 역할을 한다."
+          },
+          {
+            "heading": "사건보다 오래 남는 것은 관객의 시간이다",
+            "body": "긴 화면에서 관객은 폭발 장면을 본 뒤 그 앞의 고요함과 뒤의 변화를 다시 연결한다. 작가는 기억이 지각을 완성한다고 말한다. 작품의 이 논리를 실제 관객의 심리 효과로 계량한 연구처럼 소개할 수는 없다. 영상의 스테레오 음향과 지속 시간도 한 장의 설치 사진으로는 전달되지 않는다."
+          },
+          {
+            "heading": "연출은 충격 뒤의 빈 시간을 설계한다",
+            "body": "이 작품이 주는 구체적 수법은 충격을 더 크게 만드는 편집이 아니라 충격 이후 주변부를 오래 보게 하는 화면이다. 같은 호의 Mika Rottenberg가 재료의 촉감을 소리와 클로즈업으로 연결한다면 Claerbout은 사건 뒤의 정적과 시선 이동으로 몸의 시간을 바꾼다. 둘 다 기술의 화려함보다 감각이 조직되는 순서를 보여준다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "David Claerbout 작가 공식 작품 페이지 — 제작연도·매체·길이와 작가의 시선/시간 설명",
+            "url": "https://davidclaerbout.com/Birdcage-2023"
+          },
+          {
+            "label": "NGV Triennial 개별 작품 페이지 — 재전시 일정·작품 설명·설치 사진",
+            "url": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/david-claerbout/"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "Claerbout의 긴 폭발 장면은 관객의 시선을 중심에서 주변으로 옮기고, HaoChen Li와 Jian Deng의 로봇팔 설치는 관객의 미적 선택을 기계와 협상하게 한다. 한쪽은 보는 시간, 다른 쪽은 결정하는 순서를 바꾼다.",
+        "itemIds": [
+          "2026-12-12-01",
+          "2026-12-12-06"
+        ]
+      }
+    },
+    {
       "date": "2026-12-11",
       "title": "화면과 장치가 관객의 시간을 바꾸는 방법",
       "summary": "멜버른의 알고리즘 배달과 카르멘 영화, 맨체스터의 야간 영화, 린츠의 펌프 설치, 광주의 오염 데이터, 뉴욕의 사진 부스를 본다. 작품의 제작 시기와 지금의 전시·아카이브 상태를 분리하고, 영상·센서·아날로그 장치가 몸과 공간의 관계를 바꾸는 방식을 비교한다.",
@@ -36394,7 +36824,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-11T01:23:31Z",
+  "generatedAt": "2026-12-11T23:37:54.914133Z",
   "schemaVersion": 2,
   "editorialPolicy": {
     "strictFrom": "2026-10-20",
