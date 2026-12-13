@@ -1,6 +1,431 @@
 {
   "issues": [
     {
+      "date": "2026-12-14",
+      "title": "화면 밖의 그림과 움직이는 사물",
+      "summary": "그림 대신 관객의 대화를 기록한 세 화면, 관객 입력을 이미지로 번역하는 설치, 방송과 조각을 다시 움직이게 한 영상들을 제작 시점과 현재 전시 맥락에 맞춰 읽는다.",
+      "items": [
+        {
+          "originalTitle": "Night Watching",
+          "creator": "Rineke Dijkstra",
+          "title": "그림 대신 관객의 얼굴을 보여주는 세 화면",
+          "publishedAt": "2019 작품 · NGV Triennial 2026 재전시",
+          "url": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/rineke-dijkstra/",
+          "description": "Rineke Dijkstra의 세 채널 영상 Night Watching은 렘브란트의 〈야경〉을 바라보는 열네 관람객 그룹의 대화와 얼굴을 기록한다. 정작 원작 그림은 영상에 직접 나타나지 않는다. NGV 공식 설치 사진에서는 세 화면에 같은 그룹의 서로 다른 얼굴과 시선이 펼쳐진다.",
+          "id": "2026-12-14-01",
+          "insight": {
+            "mechanism": "그림을 화면 밖에 두고 보는 사람을 세 화면의 주인공으로 삼아 해석과 사회적 관계 자체를 영상의 사건으로 만든다.",
+            "whyNow": "2019년 암스테르담 국립미술관 의뢰작이 NGV Triennial 2026에서 재전시 중이다.",
+            "directorPoint": "대상을 설명하는 컷보다 대상을 보는 사람들의 표정과 대화를 병렬로 배치하면 보이지 않는 대상의 의미가 관객 사이에서 구성된다.",
+            "critique": "영상 속 열네 그룹의 발화를 사회 전체의 반응으로 일반화할 수 없다. 설치 사진으로 35분 작품의 대화 리듬을 대신할 수도 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "카메라·촬영"
+            ],
+            "theme": [
+              "지각·감각",
+              "사회·정치"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "오세아니아",
+            "venue": "NGV International, 멜버른, 호주"
+          },
+          "host": "ngv.vic.gov.au",
+          "image": "images/2026-12-14-01.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/rineke-dijkstra/",
+            "sourceUrl": "https://content.ngv.vic.gov.au/col-images/api/INST066926/1280",
+            "kind": "installation",
+            "credit": "© Rineke Dijkstra 및 Marian Goodman Gallery · NGV 설치 사진 Hamish McLaren",
+            "caption": "Night Watching, 2019. NGV Triennial 2026 공식 설치 사진.",
+            "checkedAt": "2026-12-13T23:34:01.251611Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "어두운 전시실의 세 영상 화면에 렘브란트 그림을 바라보며 이야기하는 여성들의 얼굴이 보인다"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2019,
+            "researchedAt": "2026-12-13T23:34:01.251611Z",
+            "identity": "Night Watching",
+            "evidence": [
+              "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/rineke-dijkstra/",
+              "https://www.rijksmuseum.nl/nl/collectie/object/Night-Watching--7a89ff795933fe2b3e8ebe5686e2d203",
+              "https://www.mariangoodman.com/exhibitions/rineke-dijkstra-london-2020"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2019 작품 · NGV Triennial 2026 재전시",
+            "identityRationale": "NGV가 작품명·재전시·해당 설치 사진을, 원 의뢰기관인 Rijksmuseum이 2019년 제작을, 작가 갤러리가 촬영 방식과 14개 그룹을 확인한다."
+          }
+        },
+        {
+          "originalTitle": "I Am Hymns of the New Temples",
+          "creator": "Wael Shawky",
+          "title": "폼페이 유적 위에 다시 쓰는 신화의 영상",
+          "publishedAt": "2023 작품 · NGV Triennial 2026 재상영",
+          "url": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/wael-shawky/",
+          "description": "Wael Shawky의 영화 I Am Hymns of the New Temples는 폼페이 유적에서 가면과 동물을 동원해 이시스 신화가 그리스와 기독교 도상으로 변하는 경로를 재구성한다. NGV가 공개한 해당 작품 스틸은 유적 사이를 걸어가는 가면 쓴 인물들을 보여준다.",
+          "id": "2026-12-14-02",
+          "insight": {
+            "mechanism": "실제 고고학 장소와 연출된 가면극을 한 프레임에 결합해 역사 자료와 허구적 재연이 서로를 비추게 한다.",
+            "whyNow": "2023년 영화가 NGV Triennial 2026에서 재상영된다. 제작연도와 전시연도를 구분한다.",
+            "directorPoint": "실제 장소의 흔적을 배경에 남긴 채 인물의 의상과 동작을 인공적으로 설계하면 기록과 신화의 시간층을 한 장면에서 충돌시킬 수 있다.",
+            "critique": "신화 간 관계를 영화의 연출로 읽어야 하며 역사적 사실의 직접 증거처럼 소개할 수 없다. 정지 스틸은 영화의 전체 서사를 보여주지 않는다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "카메라·촬영"
+            ],
+            "theme": [
+              "시간·기억",
+              "사회·정치"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "오세아니아",
+            "venue": "NGV International, 멜버른, 호주"
+          },
+          "host": "ngv.vic.gov.au",
+          "image": "images/2026-12-14-02.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/wael-shawky/",
+            "sourceUrl": "https://content.ngv.vic.gov.au/col-images/api/EXHI075025/1280",
+            "kind": "film-still",
+            "credit": "© Wael Shawky · 작가 및 Lisson Gallery 제공 · Pompeii Archaeological Park 의뢰",
+            "caption": "I Am Hymns of the New Temples, 2023. NGV Triennial 공식 영화 스틸.",
+            "checkedAt": "2026-12-13T23:34:01.251611Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "폼페이의 오래된 벽과 기둥 사이로 색색의 옷과 가면을 쓴 인물들이 걸어간다"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2023,
+            "researchedAt": "2026-12-13T23:34:01.251611Z",
+            "identity": "I Am Hymns of the New Temples",
+            "evidence": [
+              "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/wael-shawky/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2023 작품 · NGV Triennial 2026 재상영",
+            "identityRationale": "NGV의 개별 작가·작품 페이지가 제작연도, 폼페이 촬영, 영화의 신화 구조와 이 작품에 해당하는 공식 스틸을 함께 명시한다."
+          }
+        },
+        {
+          "originalTitle": "Transactions of Desire",
+          "creator": "Yeongju Yang (양영주)",
+          "title": "입력된 욕망이 화면과 소리로 번지는 설치",
+          "publishedAt": "2025 작품 · ZKM Silver Egg 2026–2027 재전시",
+          "url": "https://yangyeongju.com/works/transactions-of-desire.html",
+          "description": "양영주의 Transactions of Desire는 관객의 언어 입력을 16개 욕망 범주로 분류해 실시간 이미지와 2채널 소리로 바꾸는 참여형 설치다. 작가 페이지는 모니터·프로젝션과 YouTube API의 스트리밍 데이터를 매체로 밝힌다. 공식 사진에서는 관객이 입력 장치 앞에 앉고 색점들이 벽에 투사된다.",
+          "id": "2026-12-14-03",
+          "insight": {
+            "mechanism": "자연어 입력을 분류·시각화하고 외부 스트리밍 데이터를 더해 개인의 욕망이 집단적 패턴으로 변하는 과정을 공개한다.",
+            "whyNow": "2025년 제작한 작업이 ZKM의 Silver Egg 전시에서 2027년 2월까지 재전시 중이다.",
+            "directorPoint": "관객이 적은 문장이 분류·영상·소리로 바뀌는 중간 단계를 보이게 하면 참여가 단순 버튼 반응을 넘어 해석의 문제로 드러난다.",
+            "critique": "16개 범주는 시스템의 분류 방식이지 사람의 욕망을 객관적으로 판정한 결과가 아니다. 외부 데이터와 생성 이미지의 인과를 사진만으로 확인할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "신체·움직임"
+            ],
+            "tech": [
+              "센서·인터랙션",
+              "생성AI",
+              "사운드·음악"
+            ],
+            "theme": [
+              "기술·권력",
+              "지각·감각"
+            ],
+            "scale": "공간·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "ZKM Silver Egg, 카를스루에, 독일"
+          },
+          "host": "yangyeongju.com",
+          "image": "images/2026-12-14-03.webp",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://yangyeongju.com/works/transactions-of-desire.html",
+            "sourceUrl": "https://yangyeongju.com/assets/img/media/transactions-of-desire/01.webp",
+            "kind": "installation",
+            "credit": "© 양영주 · 작가 공식 작품 페이지 이미지(촬영자 미표기)",
+            "caption": "Transactions of Desire, 2025. 작가 공식 작품 페이지의 설치 사진.",
+            "checkedAt": "2026-12-13T23:34:01.251611Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "어두운 방에서 관객이 컴퓨터에 입력하고 벽에는 연결된 색점들이 투사된다"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 2025,
+            "researchedAt": "2026-12-13T23:34:01.251611Z",
+            "identity": "Transactions of Desire",
+            "evidence": [
+              "https://yangyeongju.com/works/transactions-of-desire.html",
+              "https://zkm.de/en/2026/07/silver-egg-the-eros-of-media-art"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2025 작품 · ZKM Silver Egg 2026–2027 재전시",
+            "identityRationale": "작가 공식 페이지가 작품명·매체·입력/분류 구조·ZKM 재전시와 사진을, ZKM 전시 페이지가 현재 전시 일정을 확인한다."
+          }
+        },
+        {
+          "originalTitle": "TV Interruptions (7 TV Pieces)",
+          "creator": "David Hall",
+          "title": "방송 틈을 작품의 상영 시간으로 만든 비디오",
+          "publishedAt": "1971 작품 · ZKM Hidden on Tape 2026 재전시",
+          "url": "https://zkm.de/en/press/hidden-on-tape-early-video-art-in-europe",
+          "description": "David Hall의 TV Interruptions는 1971년 스코틀랜드 텔레비전의 프로그램 사이에 예고 없이 끼어든 짧은 영상들이다. ZKM은 일곱 작품의 23분 14초 영상 버전을 2026년 유럽 초기 비디오아트 전시에서 다시 소개한다. 공식 스틸에는 풀밭의 텔레비전 수상기 안에서 불이 타는 장면이 보인다.",
+          "id": "2026-12-14-04",
+          "insight": {
+            "mechanism": "정규 방송의 흐름 속에 짧은 영상 개입을 넣어 시청자가 프로그램의 연속성과 수상기의 물리성을 새로 인식하게 한다.",
+            "whyNow": "1971년의 선구적 방송 개입이 ZKM의 2026–2027년 아카이브 전시에서 재조명된다. 당시 방송판과 전시용 일곱 작품 버전을 구분한다.",
+            "directorPoint": "광고나 프로그램 사이의 익숙한 틈에 예상하지 못한 시각적 사건을 넣으면 화면 매체 자체가 메시지가 된다.",
+            "critique": "1971년 방송 당시의 시청 경험은 현재 미술관의 설치 감상과 다르다. 공식 스틸 하나를 일곱 편 모두의 내용으로 일반화할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "시간감"
+            ],
+            "tech": [
+              "영상·필름",
+              "방송·네트워크"
+            ],
+            "theme": [
+              "기술·권력",
+              "시간·기억"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "유럽",
+            "venue": "ZKM Hidden on Tape, 카를스루에, 독일"
+          },
+          "host": "zkm.de",
+          "image": "images/2026-12-14-04.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://zkm.de/en/press/hidden-on-tape-early-video-art-in-europe",
+            "sourceUrl": "https://zkm.de/system/files/field_media_image/2023/02/23/101414/s021201.jpg",
+            "kind": "film-still",
+            "credit": "© David Hall · ZKM 공식 작품 스틸",
+            "caption": "TV Interruptions (7 TV Pieces), 1971. ZKM 공식 작품 스틸.",
+            "checkedAt": "2026-12-13T23:34:01.251611Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "흑백 영상에서 풀밭의 텔레비전 수상기 안에 불이 타오른다"
+          },
+          "researchMeta": {
+            "kind": "reexhibition",
+            "workYear": 1971,
+            "researchedAt": "2026-12-13T23:34:01.251611Z",
+            "identity": "TV Interruptions (7 TV Pieces)",
+            "evidence": [
+              "https://zkm.de/en/press/hidden-on-tape-early-video-art-in-europe",
+              "https://lux.org.uk/work/002613-tv-interruptions-7-tv-pieces/"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "1971 작품 · ZKM Hidden on Tape 2026 재전시",
+            "identityRationale": "ZKM 전시 자료가 작품명·연도·상영 버전·공식 스틸을, 배급기관 LUX가 원 방송 개입의 제작 맥락을 기록한다."
+          }
+        },
+        {
+          "originalTitle": "The Party",
+          "creator": "Alex Da Corte",
+          "title": "조각의 연회가 90분 스톱모션 오페라로 움직이다",
+          "publishedAt": "2026 신작 · Buffalo AKG 2026.12.11 세계 초연",
+          "url": "https://buffaloakg.org/art/exhibitions/alex-da-corte-party",
+          "description": "Alex Da Corte의 The Party는 마리솔의 1965–66년 조각 연회에서 출발한 90분 스톱모션 오페라다. 버펄로 AKG 공식 작품 스틸에는 가면처럼 보이는 얼굴과 나무 몸체를 가진 인물들이 방 안에 모여 있다. 영상과 작가가 설계한 전시 캐비닛이 함께 제시된다.",
+          "id": "2026-12-14-05",
+          "insight": {
+            "mechanism": "정지한 조각을 스톱모션 인물과 오페라의 시간으로 옮겨 관객이 사물과 캐릭터 사이를 오가며 보게 한다.",
+            "whyNow": "12월 11일 Buffalo AKG에서 세계 초연한 2026년 신작이다.",
+            "directorPoint": "정지 조각의 표면과 비율을 유지한 채 프레임 단위로 움직임을 주면 원본을 알아보는 순간과 새 서사가 시작되는 순간이 겹친다.",
+            "critique": "스틸은 인형과 무대의 시각적 관계만 보여준다. 90분의 음악·서사를 사진으로 대신하거나 원작 조각의 의미를 단순히 애니메이션으로 환원할 수 없다."
+          },
+          "tags": {
+            "sense": [
+              "시각",
+              "청각",
+              "시간감"
+            ],
+            "tech": [
+              "애니메이션",
+              "영상·필름"
+            ],
+            "theme": [
+              "시간·기억",
+              "지각·감각"
+            ],
+            "scale": "스크린·영상"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "북미",
+            "venue": "Buffalo AKG Art Museum, 버펄로, 미국"
+          },
+          "host": "buffaloakg.org",
+          "image": "images/2026-12-14-05.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://buffaloakg.org/art/exhibitions/alex-da-corte-party",
+            "sourceUrl": "https://www.buffaloakg.org/sites/default/files/styles/1800w/public/2026-10/promo_05.jpg?itok=gsvYFM7U",
+            "kind": "film-still",
+            "credit": "© Alex Da Corte · 작가 제공 · Buffalo AKG 공식 영화 스틸",
+            "caption": "The Party, 2026. Buffalo AKG 공식 영화 스틸.",
+            "checkedAt": "2026-12-13T23:34:01.251611Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "나무 몸체와 가면 같은 얼굴을 한 인물들이 그림이 걸린 방에서 모여 있다"
+          },
+          "researchMeta": {
+            "kind": "new-work",
+            "workYear": 2026,
+            "researchedAt": "2026-12-13T23:34:01.251611Z",
+            "identity": "The Party",
+            "evidence": [
+              "https://buffaloakg.org/art/exhibitions/alex-da-corte-party",
+              "https://buffaloakg.org/news/buffalo-akg-art-museum-announces-alex-da-corte-party"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 신작 · Buffalo AKG 2026.12.11 세계 초연",
+            "identityRationale": "Buffalo AKG의 개별 작품 페이지와 초연 보도자료가 90분 스톱모션 오페라, 마리솔의 조각과의 관계, 해당 작품 스틸 및 개막을 확인한다."
+          }
+        },
+        {
+          "originalTitle": "The Wanderers Taught Me Longing, the Mystics Taught Me Lament",
+          "creator": "Zahra Malkani",
+          "title": "항구의 고철 그네에 영상의 노래를 매달다",
+          "publishedAt": "2026 작품 · 부산비엔날레 2026 종료 전시 기록",
+          "url": "https://busanbiennale2026.com/en/artworks/zahra-malkani",
+          "description": "Zahra Malkani의 20분 10초 영상은 카라치 조선소의 고철로 만든 그네와 함께 설치됐다. 공식 설명은 세 언어의 자장가와 애도 노래, 실종자의 기억을 영상에 엮는다고 밝힌다. 공식 설치 사진은 왼쪽의 영상과 오른쪽의 매달린 그네가 하나의 어두운 방에 놓인 모습을 보여준다.",
+          "id": "2026-12-14-06",
+          "insight": {
+            "mechanism": "영상의 노래와 실제로 흔들리는 그네를 한 공간에 배치해 소리가 관객의 몸과 거리 감각에 닿도록 만든다.",
+            "whyNow": "2026 부산비엔날레 종료 후 남은 공식 작품 기록을 아카이브 항목으로 읽는다.",
+            "directorPoint": "영상 바깥에 영상의 리듬을 받는 사물을 두면 관객은 화면의 이야기와 자신의 몸을 같은 공간에서 비교하게 된다.",
+            "critique": "그네의 움직임이 모든 관객에게 같은 감정을 만든다고 단정할 수 없다. 실종과 애도의 개별 증언을 설치 효과로 소비하지 않도록 출처의 범위를 지킨다."
+          },
+          "tags": {
+            "sense": [
+              "청각",
+              "시각",
+              "신체·움직임"
+            ],
+            "tech": [
+              "영상·필름",
+              "사운드·음악"
+            ],
+            "theme": [
+              "시간·기억",
+              "사회·정치"
+            ],
+            "scale": "공간·설치"
+          },
+          "origin": {
+            "artistBase": null,
+            "region": "동아시아",
+            "venue": "2026 부산비엔날레, 부산, 한국"
+          },
+          "host": "busanbiennale2026.com",
+          "image": "images/2026-12-14-06.jpg",
+          "grounded": true,
+          "imageMeta": {
+            "sourcePage": "https://busanbiennale2026.com/en/artworks/zahra-malkani",
+            "sourceUrl": "https://busanbiennale2026.com/media/pages/artworks/zahra-malkani/a6b2736a72-1789283038/jakpum-chuga101-1600x.jpg",
+            "kind": "installation",
+            "credit": "© Zahra Malkani · 부산비엔날레 2026 공식 설치 사진(촬영자 미표기)",
+            "caption": "The Wanderers Taught Me Longing, the Mystics Taught Me Lament, 2026. 부산비엔날레 공식 설치 사진.",
+            "checkedAt": "2026-12-13T23:34:01.251611Z",
+            "usageBasis": "공식 작가·기관의 해당 작품 자료에 실린 이미지를 출처·저작권·크레딧과 함께 비상업 비평용 미리보기로 사용. 별도 공개 라이선스나 재사용 허락으로 해석하지 않음.",
+            "alt": "어두운 전시장 왼쪽의 영상 화면과 오른쪽의 관객이 앉은 고철 그네가 보인다"
+          },
+          "researchMeta": {
+            "kind": "archive",
+            "workYear": 2026,
+            "researchedAt": "2026-12-13T23:34:01.251611Z",
+            "identity": "The Wanderers Taught Me Longing, the Mystics Taught Me Lament",
+            "evidence": [
+              "https://busanbiennale2026.com/en/artworks/zahra-malkani"
+            ],
+            "regionBasis": "documented-presentation-or-commission",
+            "temporalDisclosure": "2026 작품 · 부산비엔날레 2026 종료 전시 기록",
+            "identityRationale": "부산비엔날레 공식 개별 작품 페이지가 제목·제작연도·20분 10초 길이·영상과 카라치 조선소 고철 그네의 관계 및 설치 사진을 확인한다."
+          }
+        }
+      ],
+      "focus": {
+        "itemIndex": 0,
+        "headline": "보이지 않는 그림 앞에서 관객이 작품이 된다",
+        "keywords": [
+          "세 채널 영상",
+          "관객의 대화",
+          "보이지 않는 대상"
+        ],
+        "sections": [
+          {
+            "heading": "그림은 화면 밖에 남는다",
+            "body": "Rineke Dijkstra의 Night Watching은 2019년 Rijksmuseum의 의뢰로 제작된 세 채널 영상이다. 작가는 렘브란트의 〈야경〉을 보는 열네 그룹의 사람들을 촬영했다. 영상에는 그림을 직접 보여주는 대신 그 앞의 관객 얼굴과 대화가 등장한다. NGV Triennial 2026은 이 작품을 재전시하며 공식 설치 사진으로 세 화면의 배치를 보여준다."
+          },
+          {
+            "heading": "한 그림에서 여러 초상이 생긴다",
+            "body": "그룹들은 눈에 띄는 세부를 묘사하고 그림의 제작을 추측하거나 오늘의 삶과 연결한다. 대화에서 드러나는 것은 원작에 대한 단일한 정답이 아니라 각자가 보는 방식이다. Rijksmuseum의 제작 기록은 작품의 2019년 출발점을, NGV의 페이지는 지금의 전시 맥락을 제공한다. 서로 다른 기관의 기록을 섞어 오늘의 신작이라고 소개하지 않는다."
+          },
+          {
+            "heading": "시선이 이동하는 곳은 그림과 사람 사이",
+            "body": "NGV 사진에서 세 화면은 한 벽에 나란히 놓인다. 관객은 화면 속 인물들의 말과 표정을 따라가며 화면 바깥의 원작을 상상한다. 작가 갤러리는 원작 앞에서 여러 그룹을 촬영한 방식을 설명한다. 다만 사진 한 장은 35분 영상의 실제 컷과 말의 타이밍을 보여주지 못하고, 참여자들의 해석을 모든 관람객의 반응으로 일반화할 수도 없다."
+          },
+          {
+            "heading": "연출은 대상을 감추고 반응을 남긴다",
+            "body": "이 작품에서 옮겨 볼 만한 수법은 중요한 대상을 계속 제시하는 대신 그 앞에서 반응하는 사람을 병렬로 찍는 것이다. 같은 호의 Wael Shawky는 실제 폼페이 유적 앞에 가면을 쓴 인물을 놓아 기록과 재연을 충돌시킨다. Dijkstra는 보이지 않는 그림으로, Shawky는 남아 있는 유적으로 관객이 이미지의 바깥을 생각하게 한다."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Rijksmuseum 공식 소장품 기록 — 2019년 제작·의뢰",
+            "url": "https://www.rijksmuseum.nl/nl/collectie/object/Night-Watching--7a89ff795933fe2b3e8ebe5686e2d203"
+          },
+          {
+            "label": "NGV Triennial 공식 작품 페이지 — 현재 재전시·14개 그룹·설치 사진",
+            "url": "https://www.ngv.vic.gov.au/triennial-2026/artists-designers/rineke-dijkstra/"
+          },
+          {
+            "label": "Marian Goodman Gallery 작품 전시 기록 — 촬영 방식과 영상 맥락",
+            "url": "https://www.mariangoodman.com/exhibitions/rineke-dijkstra-london-2020"
+          }
+        ]
+      },
+      "crosscurrent": {
+        "note": "Dijkstra는 그림을 보여주지 않고 관객의 얼굴과 대화를 세 화면에 놓는다. 양영주는 관객의 언어 입력을 분류해 이미지와 소리로 다시 돌려준다. 두 작품은 감상자를 기록의 대상과 데이터의 입력으로 각각 바꾸며 보는 행위의 권한을 묻는다.",
+        "itemIds": [
+          "2026-12-14-01",
+          "2026-12-14-03"
+        ]
+      }
+    },
+    {
       "date": "2026-12-13",
       "title": "만들어진 기억, 이동하는 청취",
       "summary": "세 화면의 생성 영상, 종이 조각의 투사, 공간을 도는 소리와 역사 증언을 각 작품의 구체적 매체와 전시 시점에 맞춰 읽는다. 오늘 개막한 전시와 진행 중인 상영, 종료 전시의 기록을 구분했다.",
@@ -37241,7 +37666,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-13T07:26:43.485193Z",
+  "generatedAt": "2026-12-13T23:34:01.251611Z",
   "schemaVersion": 2,
   "editorialPolicy": {
     "strictFrom": "2026-10-20",
