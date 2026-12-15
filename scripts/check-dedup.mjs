@@ -29,7 +29,15 @@ const allowed = (a, b) => allow.some(x => Array.isArray(x.ids) && x.ids.includes
 const norm = (s) => String(s || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 const urlKey = (u) => {
   if (!u) return '';
-  try { const x = new URL(u); return (x.hostname.replace(/^www\./, '') + decodeURIComponent(x.pathname).replace(/\/+$/, '')).toLowerCase(); }
+  try {
+    const x = new URL(u);
+    const path = decodeURIComponent(x.pathname).replace(/\/+$/, '');
+    // MMCA reuses one detail endpoint for different exhibitions. Its exhId is
+    // the stable record identity; ignoring it marks unrelated works as copies.
+    const recordId = /(^|\.)mmca\.go\.kr$/i.test(x.hostname) && /exhibitionsDetail\.do$/i.test(path)
+      ? `?exhId=${x.searchParams.get('exhId') || ''}` : '';
+    return (x.hostname.replace(/^www\./, '') + path + recordId).toLowerCase();
+  }
   catch { return String(u).toLowerCase(); }
 };
 // "Creator — Work (2024)" -> "work"; strips credit prefix, year suffix, festival prefix.
